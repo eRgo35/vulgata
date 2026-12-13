@@ -82,7 +82,7 @@ function writeTexts(dist, canon, counts) {
       write(`${book.id}.json`, verses);
       if (strata[id]) write(`strata/${book.id}.json`, strata[id](book.id));
     }
-    return { id, name, lang, bytes, books, strata: id in strata };
+    return { id, name, lang, bytes, books };
   });
   const entries = canon.map(({ id, abbr, abbrPl, name, testament, section }) => ({
     id,

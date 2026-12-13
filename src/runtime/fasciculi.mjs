@@ -7,9 +7,10 @@ export async function wireFasciculi({ document, navigator, caches }) {
   const { texts } = await loadCatalog();
   for (const button of buttons) {
     const { id, books } = texts.find((text) => text.id === button.dataset.fasciculus);
+    const files = [id, `${id}/strata`].flatMap((folder) => books.map((book) => [folder, book]));
     const countSaved = async () => (await (await caches.open(`pack-${id}`)).keys()).length;
     const showState = async () => {
-      const isSaved = (await countSaved()) >= books.length;
+      const isSaved = (await countSaved()) >= files.length;
       button.textContent = isSaved ? "Depositum ✓" : "Depone";
       button.disabled = isSaved;
     };
@@ -22,9 +23,9 @@ export async function wireFasciculi({ document, navigator, caches }) {
       button.disabled = true;
       try {
         await navigator.serviceWorker.ready;
-        for (const [index, book] of books.entries()) {
-          button.textContent = `${index + 1} / ${books.length}`;
-          await loadBook(id, book);
+        for (const [index, [folder, book]] of files.entries()) {
+          button.textContent = `${index + 1} / ${files.length}`;
+          await loadBook(folder, book);
         }
         await showState();
       } catch {

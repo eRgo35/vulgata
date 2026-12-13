@@ -162,12 +162,17 @@ const LOCUS = `<aside class="locus" aria-label="Versus electus"><p class="locus-
 <div class="locus-corpus" hidden>
 <div class="locus-caput"><strong role="status" data-nomen></strong><button type="button" data-actio="claude" aria-label="Claude">✕</button></div>
 <div class="locus-pagina" data-pagina="signa" hidden><div class="signa" role="group" aria-label="Color signaculi">${SIGNA.map(([color, label]) => `<button type="button" data-color="${color}" aria-pressed="false" aria-label="${label}"></button>`).join("")}<button type="button" data-color="" aria-pressed="true" aria-label="Sine signaculo">∅</button></div><label>Nota<textarea rows="3"></textarea></label></div>
+<div class="locus-pagina" data-pagina="verbum" hidden></div>
 <div class="locus-pagina" data-pagina="compara" hidden></div>
 <p class="locus-nuntius" role="status" data-nuntius></p>
 <div class="locus-actiones"><button type="button" data-actio="signa" aria-expanded="false">Signa</button><button type="button" data-actio="exscribe">Exscribe</button><button type="button" data-actio="communica">Communica</button><button type="button" data-actio="compara" aria-expanded="false">Compara</button></div>
 </div></aside>`;
 
 function renderThumbbar({ label, prev, next }) {
+  const greek =
+    prev || next
+      ? `<button class="thumb-graece" type="button" data-gradus="0" aria-label="Textus Graecus"><span lang="grc">Ελ</span><i></i></button>`
+      : "";
   const arrow = (path) =>
     `<svg class="control-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="${path}"></path></svg>`;
   const previous = prev
@@ -176,7 +181,7 @@ function renderThumbbar({ label, prev, next }) {
   const following = next
     ? `<a class="thumb-next" href="${next.href}" aria-label="Caput sequens">${arrow("M9 5l7 7-7 7")}</a>`
     : "";
-  return `<nav class="thumbbar" aria-label="Navigatio"><button class="thumb-libri" type="button" popovertarget="libri"><span>${escapeHtml(label)}</span><small class="thumb-label" aria-hidden="true">Vulgata ▴</small></button>${previous}${following}</nav>`;
+  return `<nav class="thumbbar" aria-label="Navigatio">${greek}<button class="thumb-libri" type="button" popovertarget="libri"><span>${escapeHtml(label)}</span><small class="thumb-label" aria-hidden="true">Vulgata ▴</small></button>${previous}${following}</nav>`;
 }
 
 export function renderPage({
@@ -229,6 +234,7 @@ export function renderQuaere(texts) {
     "radio",
     [
       ["verba", "Verba exacta"],
+      ["formae", "Omnes formae (Graece)"],
       ["locutio", "Locutio"],
     ],
     ["verba"],

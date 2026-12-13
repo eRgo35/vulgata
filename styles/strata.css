@@ -1,0 +1,208 @@
+/* Layer keys */
+.strata {
+  display: flex;
+  border: 3px double var(--color-rule);
+}
+
+.strata button {
+  flex: 1;
+  min-height: 2.5rem;
+  padding-inline: 0.7rem;
+  border: 0;
+  background: var(--color-raised);
+  color: var(--color-text);
+}
+
+.strata button + button {
+  border-left: 1px solid var(--color-rule-soft);
+}
+
+.strata [aria-pressed="true"] {
+  background: var(--color-accent);
+  color: var(--color-raised);
+}
+
+.libri-foot .strata {
+  flex: 1 1 100%;
+}
+
+.libri-foot .strata button {
+  min-height: 2.75rem;
+}
+
+.thumbbar .thumb-graece {
+  flex-direction: column;
+  gap: 0.3rem;
+  width: 64px;
+  color: var(--color-accent);
+  font-family: "GFS Didot", serif;
+  line-height: 1;
+}
+
+/* Two dots that fill with each step. */
+.thumb-graece i {
+  width: 1.2rem;
+  height: 0.4rem;
+  background:
+    radial-gradient(circle, var(--dot-1, var(--color-rule-soft)) 0.17rem, transparent 0.2rem) 0 0 /
+    50% 100% no-repeat,
+    radial-gradient(circle, var(--dot-2, var(--color-rule-soft)) 0.17rem, transparent 0.2rem) 100% 0
+    / 50% 100% no-repeat;
+}
+
+.thumb-graece:is([data-gradus="1"], [data-gradus="2"]) {
+  --dot-1: var(--color-accent);
+}
+
+.thumb-graece[data-gradus="2"] {
+  --dot-2: var(--color-accent);
+}
+
+.header-strata {
+  display: none;
+  align-items: center;
+  gap: 0.8rem;
+  padding: 0.4rem 1.2rem;
+  border-bottom: 1px solid var(--color-rule-soft);
+  color: var(--color-muted);
+  font-style: italic;
+}
+
+.header-strata .strata {
+  margin-right: 1.2rem;
+}
+
+.header-strata .strata button {
+  flex: none;
+  min-height: 2.75rem;
+}
+
+@media (min-width: 72rem) {
+  .header-strata {
+    display: flex;
+  }
+}
+
+/* Stacks: the Latin is first in the document and drawn at the bottom. */
+.w {
+  display: inline-flex;
+  flex-direction: column-reverse;
+  align-items: center;
+  max-width: 100%;
+  padding-inline: 0.12em;
+  line-height: 1.35;
+  vertical-align: bottom;
+}
+
+.w-stratum {
+  color: var(--color-muted);
+  font-size: 0.72em;
+  text-align: center;
+}
+
+.w-graece,
+:lang(grc) {
+  font-family: "GFS Didot", var(--font-prayer);
+}
+
+.w-graece {
+  color: var(--color-accent);
+}
+
+.w-stratum.w-graece {
+  font-size: 0.82em;
+}
+
+.w-translitteratio {
+  font-style: italic;
+}
+
+.stratificatus .textus p,
+.stratificatus .verse:has(.line) {
+  text-align: start;
+  hyphens: none;
+}
+
+.stratificatus .textus p {
+  line-height: 2.1;
+}
+
+.stratificatus .verse:has(.initial) {
+  display: inline;
+}
+
+.stratificatus .line {
+  padding-left: 0;
+  text-indent: 0;
+}
+
+.stratificatus .vn {
+  vertical-align: 0.25em;
+}
+
+.stratificatus .verse:has(.line) > .vn {
+  top: auto;
+}
+
+.stratum-versus {
+  display: block;
+  margin-block: 0.3rem 0.9rem;
+  padding-left: 0.8rem;
+  border-left: 2px solid var(--color-rule-soft);
+  line-height: 1.55;
+}
+
+.stratum-versus > span {
+  display: block;
+  font-size: 0.88em;
+}
+
+.stratum-versus .w-translitteratio {
+  color: var(--color-muted);
+}
+
+.stratificatus .electus :is(.vt, .vp) {
+  background: none;
+  box-shadow: none;
+}
+
+.stratificatus .electus :is(.w, .stratum-versus) {
+  background: var(--color-active);
+}
+
+.verse .electum {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 1px;
+}
+
+/* Word card */
+.locus-pagina .verbum-graecum {
+  margin-top: 0.3rem;
+  font-size: 1.25rem;
+}
+
+.verbum-graecum i {
+  color: var(--color-muted);
+  font-size: 0.8em;
+}
+
+.verbum-notae {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 0.1rem 0.8rem;
+  margin: 0 0 0.6rem;
+}
+
+.verbum-notae dt {
+  color: var(--color-muted);
+  font-style: italic;
+}
+
+.verbum-notae dd {
+  margin: 0;
+}
+
+.verbum-notae a {
+  display: inline-block;
+  min-height: 1.75rem;
+}

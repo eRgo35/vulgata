@@ -1,12 +1,16 @@
-import { findVerses, highlight } from "../shared/search.mjs";
+import { findLemma, findVerses, highlight } from "../shared/search.mjs";
 import { findReference, referencePath } from "./locus.mjs";
 import { loadBook, loadCatalog } from "./texts.mjs";
 
 const PAGE = 100;
 
+async function loadBooks(folder, books) {
+  const chapters = await Promise.all(books.map((book) => loadBook(folder, book)));
+  return Object.fromEntries(books.map((book, index) => [book, chapters[index]]));
+}
+
 async function loadText({ id, lang, books }) {
-  const chapters = await Promise.all(books.map((book) => loadBook(id, book)));
-  return { id, lang, books: Object.fromEntries(books.map((book, i) => [book, chapters[i]])) };
+  return { id, lang, books: await loadBooks(id, books) };
 }
 
 // One entry per verse, in canonical order, with the texts that matched.
@@ -16,7 +20,7 @@ function mergeHits(results, order) {
     for (const hit of hits) {
       const key = `${hit.book}/${hit.chapter}/${hit.verse}`;
       if (!verses.has(key)) verses.set(key, { ...hit, texts: [] });
-      verses.get(key).texts.push(text);
+      verses.get(key).texts.push({ text, forms: hit.forms });
     }
   }
   return [...verses.values()].sort(
@@ -43,11 +47,20 @@ export async function wireQuaere({ document, location, history }) {
   const order = new Map(canon.map((book, index) => [book.id, index]));
   const books = new Map(canon.map((book) => [book.id, book]));
   const loaded = new Map();
+  let lemmas;
   let hits = [];
   let shown = 0;
   let query = "";
   let mode = "verba";
   let run = 0;
+
+  function loadLemmas({ id, books: all }) {
+    lemmas ??= loadBooks(
+      `${id}/strata`,
+      all.filter((book) => books.get(book).testament === "novum"),
+    );
+    return lemmas;
+  }
 
   function card(hit) {
     const { abbr, name } = books.get(hit.book);
@@ -61,9 +74,9 @@ export async function wireQuaere({ document, location, history }) {
       { className: "eventus" },
       element(document, "p", { className: "eventus-caput" }, link, ` ${name}`),
     );
-    for (const text of hit.texts) {
+    for (const { text, forms } of hit.texts) {
       const verse = text.books[hit.book][hit.chapter - 1][hit.verse - 1];
-      const parts = highlight(verse, query, mode, text.lang).map((part) =>
+      const parts = highlight(verse, forms ?? query, mode, text.lang).map((part) =>
         part.hit ? element(document, "mark", { textContent: part.text }) : part.text,
       );
       article.append(element(document, "p", { lang: text.lang }, ...parts));
@@ -99,7 +112,10 @@ export async function wireQuaere({ document, location, history }) {
     query = data.get("q").trim();
     mode = data.get("modus");
     const testament = data.get("testamentum");
-    const chosen = texts.filter((text) => data.getAll("textus").includes(text.id));
+    // Only the Greek New Testament carries lemmas and Strong's numbers.
+    const chosen = texts.filter((text) =>
+      mode === "formae" ? text.id === "graece" : data.getAll("textus").includes(text.id),
+    );
     const section = data.get("pars");
     history.replaceState(null, "", `/quaere/?${new URLSearchParams(data)}`);
 
@@ -125,7 +141,11 @@ export async function wireQuaere({ document, location, history }) {
       results = await Promise.all(
         chosen.map(async (text) => {
           if (!loaded.has(text.id)) loaded.set(text.id, await loadText(text));
-          return { text: loaded.get(text.id), hits: findVerses(loaded.get(text.id), query, mode) };
+          const found =
+            mode === "formae"
+              ? findLemma(await loadLemmas(text), query)
+              : findVerses(loaded.get(text.id), query, mode);
+          return { text: loaded.get(text.id), hits: found };
         }),
       );
     } catch {

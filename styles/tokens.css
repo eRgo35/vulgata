@@ -30,6 +30,14 @@
   src: url("/fonts/SourceSerif4-It.ttf") format("truetype");
 }
 
+@font-face {
+  font-family: "GFS Didot";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("/fonts/GFSDidot-Regular.ttf") format("truetype");
+}
+
 :root {
   color-scheme: light;
   --font-ui-classic: "Playfair Display", "Times New Roman", Georgia, serif;

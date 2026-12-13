@@ -5,7 +5,15 @@ export function copyText(texts, reference) {
 }
 
 // Selecting a verse opens the panel: bookmark and note, copy, share, compare.
-export function wireVersus({ document, window, navigator, history, notae, onChange }) {
+export function wireVersus({
+  document,
+  window,
+  navigator,
+  history,
+  notae,
+  onChange,
+  describeWord,
+}) {
   const article = document.querySelector(".lectio");
   const panel = document.querySelector(".locus");
   if (!article || !panel) return;
@@ -15,6 +23,7 @@ export function wireVersus({ document, window, navigator, history, notae, onChan
   const message = panel.querySelector("[data-nuntius]");
   const note = panel.querySelector("textarea");
   const comparison = panel.querySelector("[data-pagina='compara']");
+  const card = panel.querySelector("[data-pagina='verbum']");
   const isWide = window.matchMedia("(min-width: 80rem)");
   let selected = null;
   let loci = new Map();
@@ -110,6 +119,7 @@ export function wireVersus({ document, window, navigator, history, notae, onChan
   }
 
   function select(verse) {
+    article.querySelector(".electum")?.classList.remove("electum");
     selected?.classList.remove("electus");
     selected = verse;
     selected?.classList.add("electus");
@@ -124,13 +134,25 @@ export function wireVersus({ document, window, navigator, history, notae, onChan
     history.replaceState(null, "", `#${selected.id}`);
   }
 
+  function selectWord(word) {
+    const verse = word.closest(".verse");
+    const isAgain = word.classList.contains("electum");
+    select(isAgain ? null : verse);
+    if (isAgain) return;
+    word.classList.add("electum");
+    card.replaceChildren(...describeWord(word));
+    showPage("verbum");
+  }
+
   function visibleTexts() {
     return [...selected.querySelectorAll(".vt, .vp")]
       .filter((part) => part.getClientRects().length && !part.classList.contains("deest"))
       .map((part) => {
         const copy = part.cloneNode(true);
         // The initial is drawn twice: once for the eye, once for screen readers.
-        for (const drawn of copy.querySelectorAll("[aria-hidden]")) drawn.remove();
+        for (const drawn of copy.querySelectorAll("[aria-hidden], .w-stratum, .stratum-versus")) {
+          drawn.remove();
+        }
         return copy.textContent;
       });
   }
@@ -168,7 +190,9 @@ export function wireVersus({ document, window, navigator, history, notae, onChan
     if (!verse || event.ctrlKey || event.metaKey || event.shiftKey) return;
     if (window.getSelection().toString()) return;
     event.preventDefault();
-    select(verse === selected ? null : verse);
+    const word = event.target.closest(".w");
+    if (word) selectWord(word);
+    else select(verse === selected ? null : verse);
   });
   panel.addEventListener("click", (event) => {
     const button = event.target.closest("button");

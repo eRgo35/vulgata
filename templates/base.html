@@ -23,6 +23,7 @@
     <link rel="stylesheet" href="/styles/textus.css">
     <link rel="stylesheet" href="/styles/quaere.css">
     <link rel="stylesheet" href="/styles/notae.css">
+    <link rel="stylesheet" href="/styles/strata.css">
     <script type="module" src="/runtime/entry.mjs"></script>
   </head>
   <body>
@@ -34,12 +35,17 @@
           <nav class="switcher" aria-label="Opera"><a href="https://ecclesia.c2yz.com/">Ecclesia</a> <span aria-current="page">Vulgata</span></nav>
           <form class="quaestio" action="/quaere/" role="search"><input type="search" name="q" aria-label="Quaere" placeholder="Quaere… vel locum: Lc 1,28" autocomplete="off" enterkeyhint="search"></form>
           <div class="controls">
-            <select class="pill" data-textus-choice aria-label="Textus"><option value="vulgata">Vulgata</option><option value="wujek">Wujek (1923)</option><option value="parallelus">Vulgata | Wujek</option></select>
             <a class="pill" href="/fontes/">Fontes</a>
             <button class="pill" type="button" data-control="thema"><span data-control-label>Thema: Systema</span></button>
             <button class="pill" type="button" data-control="modus"><span data-control-label>Modus: Clarus</span></button>
           </div>
         </header>
+        <div class="header-strata">
+          <span>Strata super textum</span>
+          <div class="strata" role="group" aria-label="Strata super textum"><button type="button" data-stratum="graece" aria-pressed="false">Graece</button><button type="button" data-stratum="translitteratio" aria-pressed="false">Translit.</button><button type="button" data-stratum="wujek" aria-pressed="false">Wujek</button></div>
+          <span>Textus</span>
+          <select class="pill" data-textus-choice aria-label="Textus"><option value="vulgata">Vulgata</option><option value="wujek">Wujek (1923)</option><option value="parallelus">Vulgata | Wujek</option></select>
+        </div>
         <p class="running" aria-hidden="true">{{running}}</p>
         <div class="work">
           <nav class="libri" id="libri" popover aria-label="Libri">
@@ -50,6 +56,7 @@
             <form class="quaestio" action="/quaere/" role="search"><input type="search" name="q" aria-label="Quaere" placeholder="Verba vel locus…" autocomplete="off" enterkeyhint="search"></form>
             {{libri}}
             <div class="libri-foot">
+              <div class="strata" role="group" aria-label="Strata super textum"><button type="button" data-stratum="graece" aria-pressed="false">Graece</button><button type="button" data-stratum="translitteratio" aria-pressed="false">Translit.</button><button type="button" data-stratum="wujek" aria-pressed="false">Wujek</button></div>
               <select class="pill" data-textus-choice aria-label="Textus"><option value="vulgata">Vulgata</option><option value="wujek">Wujek (1923)</option><option value="parallelus">Vulgata | Wujek</option></select>
               <button class="pill" type="button" data-control="thema"><span data-control-label>Thema: Systema</span></button>
               <button class="pill" type="button" data-control="modus"><span data-control-label>Modus: Clarus</span></button>
