@@ -1,4 +1,4 @@
-import { readFileSync } from "node:fs";
+import { existsSync, readFileSync } from "node:fs";
 
 // Source markers: "/" ends a poetic line, "[" and "]" bound poetry, "\" ends a
 // paragraph and "<X>" labels the speaker or acrostic letter of the line it starts.
@@ -36,7 +36,9 @@ export function parseLat(buffer) {
   return chapters;
 }
 
+// Returns null for a book the edition lacks.
 export function loadText(textId, bookId) {
   const path = new URL(`../../content/texts/${textId}/${bookId}.json`, import.meta.url);
+  if (!existsSync(path)) return null;
   return JSON.parse(readFileSync(path, "utf8")).chapters;
 }

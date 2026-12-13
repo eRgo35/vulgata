@@ -7,3 +7,13 @@
   license: Public domain
   attribution: Clementine Vulgate Project (vulsearch.sourceforge.net)
   texts: [vulgata]
+- id: wujek-1923
+  name: Biblia Wujka (wyd. 1923)
+  edition: >-
+    Biblia, to jest Księgi Starego i Nowego Testamentu, tłum. Jakub Wujek,
+    Brytyjskie i Zagraniczne Towarzystwo Biblijne, Warszawa 1923. Without the
+    deuterocanonical books. Verse numbers in Psalms and Daniel 3–4 moved to the Vulgate count.
+  url: https://pl.wikisource.org/wiki/Biblia_Wujka_(1923)
+  license: Public domain text; Wikisource transcription CC BY-SA 4.0
+  attribution: Wikiźródła (pl.wikisource.org), contributors to „Biblia Wujka (1923)”
+  texts: [wujek]

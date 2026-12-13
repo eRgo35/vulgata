@@ -1,0 +1,4769 @@
+{
+  "book": "1par",
+  "source": "wujek-1923",
+  "chapters": [
+    [
+      {
+        "lines": [
+          "Adam, Seth, Enos."
+        ]
+      },
+      {
+        "lines": [
+          "Kainan, Malaleel, Jared."
+        ]
+      },
+      {
+        "lines": [
+          "Henoch, Methusale, Lamech."
+        ]
+      },
+      {
+        "lines": [
+          "Noe, Sem, Cham i Japhet."
+        ]
+      },
+      {
+        "lines": [
+          "Synowie Japhet: Gomer i Magog i Madai i Jawan, Thubal, Mosoch, Thiras."
+        ]
+      },
+      {
+        "lines": [
+          "A synowie Gomer: Ascenes i Ryphat i Thogorma."
+        ]
+      },
+      {
+        "lines": [
+          "A synowie Jawan: Eliza i Tharsys, Cethim i Dodanim."
+        ]
+      },
+      {
+        "lines": [
+          "Synowie Cham: Chus i Mesraim i Phut i Chanaan."
+        ]
+      },
+      {
+        "lines": [
+          "A synowie Chus: Saba i Hewila, Sabbatha i Regma i Sabbathacha. A synowie Regmy: Saba i Dadan."
+        ]
+      },
+      {
+        "lines": [
+          "Chus lepak zrodził Nemrod: ten począł być możny na ziemi."
+        ]
+      },
+      {
+        "lines": [
+          "A Mesraim zrodził Ludym i Ananim i Laabim i Nephtuim,"
+        ]
+      },
+      {
+        "lines": [
+          "Phetrusym téż i Kasluim, z których wyszli Philistynowie i Kaphtorymowie."
+        ]
+      },
+      {
+        "lines": [
+          "Chanaan zaś zrodził Sydona, pierworodnego swego: Hetejczyka téż;"
+        ]
+      },
+      {
+        "lines": [
+          "I Jebuzejczyka i Amorrejczyka i Gergezejczyka:"
+        ]
+      },
+      {
+        "lines": [
+          "I Hewejczyka i Aracejczyka i Synejczyka."
+        ]
+      },
+      {
+        "lines": [
+          "Aradyczyka téż i Samarajczyka i Hamathejczyka."
+        ]
+      },
+      {
+        "lines": [
+          "Synowie Sem: Elam i Assur i Arphaxad i Lud i Aram i Hus i Hul i Gether i Mosoch."
+        ]
+      },
+      {
+        "lines": [
+          "A Arphaxad zrodził Sale, który téż zrodził Heber."
+        ]
+      },
+      {
+        "lines": [
+          "A Heberowi urodzili się dwaj synowie, imię jednemu Phaleg, iż za czasów jego rozdzielona jest ziemia, a imię brata jego Jektan."
+        ]
+      },
+      {
+        "lines": [
+          "A Jektan zrodził Elmodad i Saleph i Asarmoth i Jare,"
+        ]
+      },
+      {
+        "lines": [
+          "Adoram téż i Huzal i Dekla."
+        ]
+      },
+      {
+        "lines": [
+          "Hebal téż i Abimael i Saba."
+        ]
+      },
+      {
+        "lines": [
+          "I Ophir i Hewila i Jobab. Ci wszyscy synowie Jektan."
+        ]
+      },
+      {
+        "lines": [
+          "Sem, Arphaxad, Sale."
+        ]
+      },
+      {
+        "lines": [
+          "Heber, Phaleg, Ragau."
+        ]
+      },
+      {
+        "lines": [
+          "Sarug, Nachor, Thare."
+        ]
+      },
+      {
+        "lines": [
+          "Abram, ten jest Abraham."
+        ]
+      },
+      {
+        "lines": [
+          "A synowie Abrahamowi: Izaak i Ismahel."
+        ]
+      },
+      {
+        "lines": [
+          "A te rodzaje ich: Pierworodny Ismahelów Nabajoth i Cedar i Adbeel, Mabsan:"
+        ]
+      },
+      {
+        "lines": [
+          "I Masma i Duma, Massa, Hadad i Thema,"
+        ]
+      },
+      {
+        "lines": [
+          "Jetur, Naphis, Kedma. Ci są, synowie Ismahelowi."
+        ]
+      },
+      {
+        "lines": [
+          "A synowie Cetury, nałożnice Abrahamowéj, które porodziła: Zamran, Jeksan, Madan, Madyan, Jesbok i Sue. A synowie Jeksanowi: Saba i Dadan. A synowie Dadan: Assurym i Latusym i Laomim."
+        ]
+      },
+      {
+        "lines": [
+          "Synowie lepak Madyan: Epha i Epher i Henoch i Abida i Eldaa. Ci wszyscy synowie Cetury."
+        ]
+      },
+      {
+        "lines": [
+          "A zrodził Abraham Izaaka, którego byli synowie: Ezaw i Izrael."
+        ]
+      },
+      {
+        "lines": [
+          "Synowie Ezawowi: Eliphaz, Rahuel, Jehus, Ihelom i Kore."
+        ]
+      },
+      {
+        "lines": [
+          "Synowie Eliphaz: Thenan, Omar, Sephi, Gathan, Cenez, z Thamny Amalek."
+        ]
+      },
+      {
+        "lines": [
+          "Synowie Rahuelowi: Nahath, Zara, Samma, Meza."
+        ]
+      },
+      {
+        "lines": [
+          "Synowie Seir: Lotan, Sobal, Sebeon, Ana, Dyson, Eser, Dysan."
+        ]
+      },
+      {
+        "lines": [
+          "Synowie Lotan: Hory, Homam. A siostra Lotan była Thamna."
+        ]
+      },
+      {
+        "lines": [
+          "Synowie Sobal: Alian i Manabath i Ebal, Sephi i Onam. Synowie Sebeon: Aja i Ana. Synowie Ana: Dyson."
+        ]
+      },
+      {
+        "lines": [
+          "Synowie Dyson: Hamdan i Eseban i Jethran i Charan."
+        ]
+      },
+      {
+        "lines": [
+          "Synowie Eser: Balaan i Zawan i Akan. Synowie Dysan: Hus i Aran."
+        ]
+      },
+      {
+        "lines": [
+          "Ci są królowie, którzy rozkazowali w ziemi Edom, przedtem niźli był król nad synmi Izrael: Bale, syn Beor: a imię miasta jego Denaba."
+        ]
+      },
+      {
+        "lines": [
+          "A umarł Bale, i królował miasto niego Jobab, syn Zare, z Bosra."
+        ]
+      },
+      {
+        "lines": [
+          "A gdy i Jobab umarł, królował miasto niego Husam z ziemie Themanów."
+        ]
+      },
+      {
+        "lines": [
+          "Umarł téż i Husam, a królował miasto niego Adad, syn Badad, który poraził Madyan w ziemi Moab: a imię miasta jego Awith."
+        ]
+      },
+      {
+        "lines": [
+          "A gdy i Adad umarł, królował po nim Semla z Masreki."
+        ]
+      },
+      {
+        "lines": [
+          "Ale i Semla umarł, i królował miasto niego Saul z Rohoboth, które leży nad rzeką."
+        ]
+      },
+      {
+        "lines": [
+          "A gdy umarł Saul, królował miasto niego Balanan, syn Achobor."
+        ]
+      },
+      {
+        "lines": [
+          "Ale i ten umarł, i królował miasto niego Adad, którego miasta imię było Phau, a żonę jego zwano Meetabel, córka Metred, córki Mezaab."
+        ]
+      },
+      {
+        "lines": [
+          "Lecz po śmierci Adad książęta miasto królów w Edom być poczęli: książę Thamna, książę Alua, książę Jethet."
+        ]
+      },
+      {
+        "lines": [
+          "Książę Oolibama, książę Ela, książę Phinon."
+        ]
+      },
+      {
+        "lines": [
+          "Książę Kenez, książę Theman, książę Mabsar."
+        ]
+      },
+      {
+        "lines": [
+          "Książę Magdyel, książę Hiram: te książęta Edom."
+        ]
+      }
+    ],
+    [
+      {
+        "lines": [
+          "A synowie Izraelowi: Ruben, Symeon, Lewi, Juda, Issachar i Zabulon."
+        ]
+      },
+      {
+        "lines": [
+          "Dan, Józeph, Benjamin, Nephthali, Gad i Aser."
+        ]
+      },
+      {
+        "lines": [
+          "Synowie Judowi: Her, Onan i Sela. Ci trzéj urodzili się mu z córki Sue Chananitki. A był Her, pierworodny Judy, zły przed Panem: i zabił go."
+        ]
+      },
+      {
+        "lines": [
+          "Lecz Thamar, niewiastka jego, urodziła mu Phares i Zara. A tak wszystkich synów Juda pięć."
+        ]
+      },
+      {
+        "lines": [
+          "A synowie Phares; Hesron i Hamul."
+        ]
+      },
+      {
+        "lines": [
+          "Synowie téż Zary: Zambry i Ethan i Eman, Chalchal téż i Dara, pospołu pięć."
+        ]
+      },
+      {
+        "lines": [
+          "Synowie Charmi: Achan, który strwożył Izraela, i zgrzeszył kradzieżą rzeczy przeklętych."
+        ]
+      },
+      {
+        "lines": [
+          "Synowie Ethan: Azaryasz."
+        ]
+      },
+      {
+        "lines": [
+          "A synowie Hesron, którzy się mu urodzili: Jerameel i Ram i Kalubi."
+        ]
+      },
+      {
+        "lines": [
+          "Ale Ram zrodził Aminadab: a Aminadab zrodził Nahasson, książę synów Juda."
+        ]
+      },
+      {
+        "lines": [
+          "A Nahasson téż zrodził Salmona, z którego poszedł Booz."
+        ]
+      },
+      {
+        "lines": [
+          "Booz lepak zrodził Obed, który téż zrodził Izai."
+        ]
+      },
+      {
+        "lines": [
+          "A Izai zrodził pierworodnego Eliaba, wtórego Aminadaba, trzeciego Symaa,"
+        ]
+      },
+      {
+        "lines": [
+          "Czwartego Nathanaela, piątego Raddaja,"
+        ]
+      },
+      {
+        "lines": [
+          "Szóstego Asoma, siódmego Dawida."
+        ]
+      },
+      {
+        "lines": [
+          "Którego siostry były Sarwia i Abigail. Synowie Sarwii: Abisai, Joab i Asael, trzéj."
+        ]
+      },
+      {
+        "lines": [
+          "Abigail zaś urodziła Amasę, którego ojciec był Jether, Ismaelczyk."
+        ]
+      },
+      {
+        "lines": [
+          "A Kaleb, syn Hesron, wziął żonę imieniem Azuba, z któréj zrodził Jeryothę. A synowie jéj byli: Jaser i Sobab i Ardon."
+        ]
+      },
+      {
+        "lines": [
+          "A gdy umarła Azuba, pojął Kaleb żonę Ephratę: która mu urodziła Hur."
+        ]
+      },
+      {
+        "lines": [
+          "Hur lepak zrodził Ury, a Ury zrodził Bezeleela."
+        ]
+      },
+      {
+        "lines": [
+          "Potem wszedł Hesron do córki Machira, ojca Galaad, i pojął ją, gdy mu było sześćdziesiąt lat: która mu urodziła Seguba."
+        ]
+      },
+      {
+        "lines": [
+          "Ale i Segub zrodził Jaira, a osiadł dwadzieścia i trzy miasta w ziemi Galaad."
+        ]
+      },
+      {
+        "lines": [
+          "I wziął Gessur i Aran, miasteczka Jair, i Kanath i wsi jego, sześćdziesiąt miast: wszyscy ci synowie Machira, ojca Galaad."
+        ]
+      },
+      {
+        "lines": [
+          "A gdy umarł Hesron, wszedł Kaleb do Ephraty. Miał téż Hesron żonę Abią, która mu urodziła Assura, ojca Thekui."
+        ]
+      },
+      {
+        "lines": [
+          "A narodzili się synowie Jerameela, pierworodnego Hesron: Ram pierworodny jego i Buna i Aram i Asom i Achia."
+        ]
+      },
+      {
+        "lines": [
+          "Pojął téż drugą żonę Jerameel, imieniem Atarę, która była matka Onam."
+        ]
+      },
+      {
+        "lines": [
+          "Ale i synowie Ram, pierworodnego Jerameel, byli Moos, Jamin i Achar."
+        ]
+      },
+      {
+        "lines": [
+          "A Onam miał syny: Semei i Jada. A synowie Semei: Nadab i Abisur."
+        ]
+      },
+      {
+        "lines": [
+          "A imię żony Abisur, Abihail, która mu urodziła Ahobbana i Molida."
+        ]
+      },
+      {
+        "lines": [
+          "A synowie Nadabowi byli: Saled i Apphaim: lecz Saled umarł bez dziatek."
+        ]
+      },
+      {
+        "lines": [
+          "A syn Apphaimów, Jesy: który Jesy zrodził Sesan: a Sesan zrodził Oholaj."
+        ]
+      },
+      {
+        "lines": [
+          "A synowie Jady, brata Semei: Jether i Jonathan: lecz i Jether umarł bez synów."
+        ]
+      },
+      {
+        "lines": [
+          "A Jonathan zrodził Phaleth i Zyza. Cić byli synowie Jerameel."
+        ]
+      },
+      {
+        "lines": [
+          "A Sesan nie miał synów, ale córki, a służebnika Egiptyanina, imieniem Jeraa."
+        ]
+      },
+      {
+        "lines": [
+          "I dał mu córkę swą za żonę, która mu urodziła Etheja."
+        ]
+      },
+      {
+        "lines": [
+          "A Ethej zrodził Nathana, a Nathan zrodził Zabada."
+        ]
+      },
+      {
+        "lines": [
+          "Zabad téż zrodził Ophiala, a Ophial zrodził Obeda."
+        ]
+      },
+      {
+        "lines": [
+          "Obed zrodził Jehua, Jehu zrodził Azaryasza."
+        ]
+      },
+      {
+        "lines": [
+          "Azaryasz zrodził Hellesa, a Helles zrodził Elasa."
+        ]
+      },
+      {
+        "lines": [
+          "Elas zrodził Sysamoj, Sysamoj zrodził Sellum."
+        ]
+      },
+      {
+        "lines": [
+          "Sellum zrodził Ikamią, Ikamia zrodził Elisama,"
+        ]
+      },
+      {
+        "lines": [
+          "A synowie Kaleb, brata Jerameela: Mesa, pierworodny jego, ten jest ojciec Zyph i synów Maresa, ojca Hebron."
+        ]
+      },
+      {
+        "lines": [
+          "A synowie Hebron: Kore i Thaphua i Recem i Samma."
+        ]
+      },
+      {
+        "lines": [
+          "A Samma zrodził Rahama, ojca Jerkaam, a Recem zrodził Samai."
+        ]
+      },
+      {
+        "lines": [
+          "Syn Samai, Maon: a Maon ojciec Bethsur."
+        ]
+      },
+      {
+        "lines": [
+          "A Epha, nałożnica Kaleb, urodziła Haran i Mosa i Gezez. A Haran zrodził Gezez."
+        ]
+      },
+      {
+        "lines": [
+          "A synowie Jahaddai: Regom i Joathan i Gesan i Phalet i Epha i Saaph."
+        ]
+      },
+      {
+        "lines": [
+          "Nałożnica Kalebowa, Maacha urodziła Saber i Tharana."
+        ]
+      },
+      {
+        "lines": [
+          "A Saaph, ojciec Madmena, zrodził Suę, ojca Machbena i ojca Gabaa: a córka Kalebowa była Achsa."
+        ]
+      },
+      {
+        "lines": [
+          "Ci byli synowie Kaleb, syna Hur, pierworodnego Ephrata: Sobal, ojciec Karyathyarym."
+        ]
+      },
+      {
+        "lines": [
+          "Salma, ojciec Bethlehem, Haryph, ojciec Bethgader."
+        ]
+      },
+      {
+        "lines": [
+          "A byli synowie Sobala, ojca Karyathyarym, który doglądał połowicę odpoczynków."
+        ]
+      },
+      {
+        "lines": [
+          "A z rodu Karyathyarym, Jetrejowie i Aphuthejowie i Semathejowie i Maserejowie. Z tych wyszli Saraitowie i Esthaolitowie."
+        ]
+      },
+      {
+        "lines": [
+          "Synowie Salmy: Bethlehem i Netophaty, korony domu Joabowego, a połowica odpoczynku Sarai."
+        ]
+      },
+      {
+        "lines": [
+          "Rodziny téż pisarzów mieszkających w Jabes, śpiewający i brzmiący i w namieciech mieszkający. Ci są Cyneowie, którzy poszli od ciepła ojca domu Rechab."
+        ]
+      }
+    ],
+    [
+      {
+        "lines": [
+          "A Dawid miał te syny, którzy się mu urodzili w Hebron: Pierworodnego Amnona z Achinoam, Jezrahelitki, wtórego Daniela z Abigail, Karmelitki."
+        ]
+      },
+      {
+        "lines": [
+          "Trzeciego Absaloma, syna Maachy, córki Tholmaja, króla Gessur: czwartego Adoniasza, syna Aggithy."
+        ]
+      },
+      {
+        "lines": [
+          "Piątego Saphatyasza z Abitale: szóstego Jethrahama z Egle, żony jego."
+        ]
+      },
+      {
+        "lines": [
+          "A tak sześć mu się urodziło w Hebronie, gdzie królował siedm lat i sześć miesięcy. A trzydzieści i trzy lata królował w Jeruzalem."
+        ]
+      },
+      {
+        "lines": [
+          "A w Jeruzalem urodzili mu się synowie: Symmaa i Sobab i Nathan i Salomon, czteréj z Bethsabee, córki Amielowéj."
+        ]
+      },
+      {
+        "lines": [
+          "Jebaar téż i Elisama"
+        ]
+      },
+      {
+        "lines": [
+          "I Eliphaleth i Noge i Nepheg i Japhia."
+        ]
+      },
+      {
+        "lines": [
+          "I Elisama i Eliada i Elipheleth, dziewięć."
+        ]
+      },
+      {
+        "lines": [
+          "Ci wszyscy synowie Dawidowi, oprócz synów nałożnic: a mieli siostrę Thamar."
+        ]
+      },
+      {
+        "lines": [
+          "A syn Salomonów Roboam, którego syn Abia zrodził Asę. Z tego téż zrodził się Jozaphat,"
+        ]
+      },
+      {
+        "lines": [
+          "Ojciec Joram: który Joram zrodził Ochozyasza, z którego poszedł Joas."
+        ]
+      },
+      {
+        "lines": [
+          "A tego syn Amazyasz zrodził Azaryasza. A Joathan, syn Azaryaszów,"
+        ]
+      },
+      {
+        "lines": [
+          "Zrodził Achaza, ojca Ezechiaszowego, z którego urodził się Manasses."
+        ]
+      },
+      {
+        "lines": [
+          "Ale i Manasses zrodził Amona, ojca Jozyaszowego."
+        ]
+      },
+      {
+        "lines": [
+          "A synowie Jozyaszowi byli: pierworodny Johanan, wtóry Joakim, trzeci Sedecyasz, czwarty Sellum."
+        ]
+      },
+      {
+        "lines": [
+          "Z Joakim urodził się Jechoniasz i Sedecyasz."
+        ]
+      },
+      {
+        "lines": [
+          "Synowie Jechoniaszowi byli: Asyr, Salathiel,"
+        ]
+      },
+      {
+        "lines": [
+          "Melchiram, Phadaja, Senneser i Jecemia, Sama i Nadabia."
+        ]
+      },
+      {
+        "lines": [
+          "Z Phadaja poszli Zorobabel i Semei. Zorobabel zrodził Mosollama, Hananiasza i Salomitę, siostrę ich:"
+        ]
+      },
+      {
+        "lines": [
+          "Hasabana téż i Ohola i Barachiana i Hasadyana i Josabheseda, piąci."
+        ]
+      },
+      {
+        "lines": [
+          "A syn Hananiaszów: Phaltyas, ojciec Jesejaszów, którego syn Raphaja. Tego téż syn, Arnan, z którego poszedł Obdya, którego syn był Secheniasz."
+        ]
+      },
+      {
+        "lines": [
+          "Syn Secheniaszów, Semeja: którego synowie Hattus i Jegaal i Barya i Naarya i Saphat, liczbą sześć."
+        ]
+      },
+      {
+        "lines": [
+          "Syny Naaryaszowe: Elioenaj i Ezechiasz i Ezrykam, trzéj."
+        ]
+      },
+      {
+        "lines": [
+          "Synowie Elioenaj: Odwia i Eliasub i Pheleja i Akkub i Johanan i Dalaja i Anani, siedm."
+        ]
+      }
+    ],
+    [
+      {
+        "lines": [
+          "Synowie Judowi: Phares, Hesron i Charmi i Hur i Sobal."
+        ]
+      },
+      {
+        "lines": [
+          "A Raja, syn Sobalów, zrodził Johatha, z którego poszli Ahumaj i Laad. Te rodzaje Sarathi."
+        ]
+      },
+      {
+        "lines": [
+          "To téż pokolenie Etam: Jezrahel i Jesema i Jedebos. A imię siostry ich Asalelphuni."
+        ]
+      },
+      {
+        "lines": [
+          "A Phanuel, ojciec Gedor, a Ezer, ojciec Hosa: ci są synowie Hur, pierworodnego Ephrata, ojca Bethlehem."
+        ]
+      },
+      {
+        "lines": [
+          "Assur lepak, ojciec Thekui, miał dwie żony, Halaa i Naara."
+        ]
+      },
+      {
+        "lines": [
+          "I urodziła mu Naara, Oozama i Hephera i Themani i Ahastary: ci są synowie Naary."
+        ]
+      },
+      {
+        "lines": [
+          "A synowie Halai: Sereth, Isaar i Ethnan."
+        ]
+      },
+      {
+        "lines": [
+          "Kos lepak zrodził Anoba i Soboba, i naród Aharchela, syna Arum."
+        ]
+      },
+      {
+        "lines": [
+          "Lecz Jabes był zacniejszy nad bracią swą, a matka jego dała mu imię Jabes, mówiąc: Iżem go w boleści porodziła."
+        ]
+      },
+      {
+        "lines": [
+          "I wzywał Jabes Boga Izraelskiego, mówiąc: Jeźli błogosławiąc błogosławić mi będziesz i rozszerzysz granice moje, a ręka twoja będzie ze mną, a uczynisz, że mię złość nie potłumi. I dał Bóg, o co prosił."
+        ]
+      },
+      {
+        "lines": [
+          "A Kaleb, brat Sue, zrodził Machira, który był ojcem Esthon."
+        ]
+      },
+      {
+        "lines": [
+          "Esthon lepak zrodził Betrapha i Phesse i Tehinna, ojca miasta Naas: ci są mężowie Recha."
+        ]
+      },
+      {
+        "lines": [
+          "A synowie Cenez: Othoniel i Saraja: synowie Othonielowi: Hathath i Maonathi."
+        ]
+      },
+      {
+        "lines": [
+          "Maonathi zrodził Ophra: a Saraja zrodził Joaba, ojca doliny rzemieślników; bo tam rzemieślnicy byli."
+        ]
+      },
+      {
+        "lines": [
+          "A synowie Kaleba, syna Jephone: Hir i Ela i Naham: synowie téż Ele: Cenez."
+        ]
+      },
+      {
+        "lines": [
+          "A synowie Jaleleel: Zyph i Zypha, Thirya i Asrael."
+        ]
+      },
+      {
+        "lines": [
+          "A synowie Ezra: Jether i Mered i Epher i Jalon: I urodziła Maryą i Sammaja i Jesba, ojca Esthamo."
+        ]
+      },
+      {
+        "lines": [
+          "Żona téż jego Judaja urodziła Jared, ojca Gedo, i Hebera, ojca Socho, i Ikuthiela, ojca Zanoe. A to synowie Bethii, córki Pharaonowéj, którą był pojął Mered."
+        ]
+      },
+      {
+        "lines": [
+          "A synowie żony Odaje, siostry Nahama, ojca Ceili: Garmi i Estham, który był z Machaty."
+        ]
+      },
+      {
+        "lines": [
+          "Synowie téż Symonowi: Amnon i Rynna, syn Hanan, i Thilon. A synowie Jesy: Zoheth i Benzoheth."
+        ]
+      },
+      {
+        "lines": [
+          "Synowie Sele, syna Juda: Her, ojciec Lechy, i Laada, ojciec Maresy: i rodzaje domu robiących około bisioru w domu przysięgi."
+        ]
+      },
+      {
+        "lines": [
+          "I który zastanowił słońce, i mężowie kłamstwa, i Bezpieczny i Rozpalający, którzy byli książęty w Moab i którzy się wrócili do Lahem. A to słowa stare."
+        ]
+      },
+      {
+        "lines": [
+          "Ci są garncarze, mieszkający w sadziech i między płoty, przy królu, około robót jego: i mieszkali tam."
+        ]
+      },
+      {
+        "lines": [
+          "Synowie Symeonowi: Namuel i Jamin, Jaryb, Zara, Saul."
+        ]
+      },
+      {
+        "lines": [
+          "Sellum, syn jego: Mabsan, syn jego, Masma, syn jego."
+        ]
+      },
+      {
+        "lines": [
+          "Synowie Masma: Hamuel, syn jego, Zachur, syn jego, Semei, syn jego."
+        ]
+      },
+      {
+        "lines": [
+          "Synów Semei szesnaście, a córek sześć: ale bracia jego nie mieli synów wiele, a wszystek rodzaj nie mógł zrównać z liczbą synów Juda."
+        ]
+      },
+      {
+        "lines": [
+          "A mieszkali w Bersabee i Molada i Hasarsual."
+        ]
+      },
+      {
+        "lines": [
+          "I w Bala i w Asom i w Tholad."
+        ]
+      },
+      {
+        "lines": [
+          "I w Bathuel i w Horma i w Syceleg."
+        ]
+      },
+      {
+        "lines": [
+          "I w Bethmarchaboth i w Hasarsusym i w Bethberai i w Saarym. Te miasta ich aż do króla Dawida."
+        ]
+      },
+      {
+        "lines": [
+          "Wsi téż ich: Etam i Aen, Remmon i Thochen i Asan, miast pięć."
+        ]
+      },
+      {
+        "lines": [
+          "I wszystkie wioski ich około tych miast aż do Baal: to jest mieszkanie ich i rozdział osiadłości."
+        ]
+      },
+      {
+        "lines": [
+          "Mosobab téż i Jemlech i Josa, syn Amazyaszów,"
+        ]
+      },
+      {
+        "lines": [
+          "I Joel i Jehu, syn Josabiei, syna Saraja, syna Asyel."
+        ]
+      },
+      {
+        "lines": [
+          "I Elioenaj i Jakóba i Isuhaja i Asaja i Adyel i Ismiel i Banaja."
+        ]
+      },
+      {
+        "lines": [
+          "Zyza téż, syn Sepheja, syna Allon, syna Idaja, syna Semry, syna Samaja."
+        ]
+      },
+      {
+        "lines": [
+          "Teć są mianowane książęta w rodziech ich, i w domu powinowactw swoich wielce się rozmnożyli."
+        ]
+      },
+      {
+        "lines": [
+          "I ruszyli się, aby weszli do Gador, aż na wschód słońca doliny, i żeby szukali paszy trzodom swoim."
+        ]
+      },
+      {
+        "lines": [
+          "I naleźli pasze obfite i bardzo dobre i ziemię szeroką i spokojną i rodzajną, w któréj pierwéj mieszkali z rodu Cham."
+        ]
+      },
+      {
+        "lines": [
+          "Ci tedy przyszli, któreśmy mianowicie wyżéj opisali, za czasu Ezechyasza, króla Judzkiego: i porazili namioty ich i obywatele, które tam naleźli: i wygładzili je aż do dnia dzisiejszego, i mieszkali miasto nich, iż tamże bardzo obfite pasze naleźli."
+        ]
+      },
+      {
+        "lines": [
+          "Z synów téż Symeon szli na górę Seir mężów pięć set, mając książęta Phaltyasza i Naaryasza i Raphajasza i Ozyel, syny Jesy."
+        ]
+      },
+      {
+        "lines": [
+          "I wybili ostatki, które były mogły ujść, z Amalekitów, i mieszkali tam miasto nich, aż po dziś dzień."
+        ]
+      }
+    ],
+    [
+      {
+        "lines": [
+          "Synowie téż Ruben, pierworodnego syna Izraelowego; (ten bowiem był pierworodny jego: ale gdy zgwałcił łoże ojca swego, dano pierworództwo jego synom Józepha, syna Izraelowego, a onego nie poczytano za pierworodnego."
+        ]
+      },
+      {
+        "lines": [
+          "Lecz Judas, który był najmocniejszy między bracią swą; z plemienia jego książęta się rodziły: ale pierworództwo było poczytane Józephowi.)"
+        ]
+      },
+      {
+        "lines": [
+          "Synowie tedy Ruben pierworodnego Izraelowego: Enoch i Phallu, Esron i Charmi."
+        ]
+      },
+      {
+        "lines": [
+          "Synowie Joel: Samia, syn jego: Gog, syn jego: Semei, syn jego."
+        ]
+      },
+      {
+        "lines": [
+          "Micha, syn jego: Reja, syn jego, Baal, syn jego."
+        ]
+      },
+      {
+        "lines": [
+          "Beera, syn jego, którego wziął w niewolą Theglath Phalasar, król Assyryjski: a był książęciem w pokoleniu Ruben."
+        ]
+      },
+      {
+        "lines": [
+          "A bracia jego i wszystek ród jego, gdy ich policzano według familii ich, mieli książęta Jehiela i Zacharyasza."
+        ]
+      },
+      {
+        "lines": [
+          "A Bala, syn Azaz, syna Summa, syna Joel, ten mieszkał w Aroer, aż do Nebo i Beelmeon."
+        ]
+      },
+      {
+        "lines": [
+          "Na wschodnią téż stronę mieszkał aż do wejścia w puszczą i do rzeki Euphrates; bo wielką liczbę mieli dobytków w ziemi Galaad."
+        ]
+      },
+      {
+        "lines": [
+          "A za czasów Saula walczyli z Agarejczykami i pobili je, i mieszkali miasto nich w ich przybytkach, na wszystkiéj stronie, która patrzy na wschód słońca Galaad."
+        ]
+      },
+      {
+        "lines": [
+          "A synowie Gad mieszkali przeciwko im w ziemi Bazan, aż do Selcha."
+        ]
+      },
+      {
+        "lines": [
+          "Joel na przodku, a Saphan wtóry: a Janai i Saphat w Bazan."
+        ]
+      },
+      {
+        "lines": [
+          "A bracia ich według domów rodzajów ich: Michael i Mosollam i Sebei i Jorai i Jacham i Zye i Heber, siedm."
+        ]
+      },
+      {
+        "lines": [
+          "Ci synowie Abihail, syna Hury, syna Jara, syna Galaad, syna Michael, syna Jesesy, syna Jeddo, syna Buz."
+        ]
+      },
+      {
+        "lines": [
+          "Bracia téż syna Abdyel, syna Guni, książęta domu w familiach ich,"
+        ]
+      },
+      {
+        "lines": [
+          "I mieszkali w Galaad i w Bazan i w miasteczkach jego i we wszech przedmieściach Saron, aż do granic."
+        ]
+      },
+      {
+        "lines": [
+          "Ci wszyscy byli policzeni za dni Joathana, króla Judzkiego, i za dni Jeroboama, króla Izraelskiego."
+        ]
+      },
+      {
+        "lines": [
+          "Synowie Ruben i Gad i pół pokolenia Manasse, mężowie waleczni, noszący tarcze i miecze, i ciągnący łuk, i wyćwiczeni ku bojowi, czterdzieści i cztery tysiące i siedmset i sześćdziesiąt wychodzących ku bitwie."
+        ]
+      },
+      {
+        "lines": [
+          "Wiedli wojnę przeciw Agarejczykom: a Iturejczycy i Naphis i Nodab"
+        ]
+      },
+      {
+        "lines": [
+          "Dodali im pomocy: i przyszli w ręce ich Agarejczycy i wszyscy, którzy z nimi byli; bo wzywali Boga, gdy się potykali: i wysłuchał ich przeto, iż wierzyli weń."
+        ]
+      },
+      {
+        "lines": [
+          "I pobrali wszystko, co mieli, wielbłądów pięćdziesiąt tysięcy, a owiec dwakroć sto tysięcy i pięćdziesiąt tysięcy, i osłów dwa tysiące, i dusz człowieczych sto tysięcy."
+        ]
+      },
+      {
+        "lines": [
+          "Wiele téż rannych poległo; bo była Pańska wojna. I mieszkali miasto nich aż do przeniesienia."
+        ]
+      },
+      {
+        "lines": [
+          "Synowie téż pół pokolenia Manasse posiedli ziemię od granic Bazan aż do Baal Hermon i Sanir i góry Hermon; bo wielka liczba była."
+        ]
+      },
+      {
+        "lines": [
+          "I te były książęta domu rodu ich: Epher i Jesy i Eliel i Ezryel i Jeremia i Odoja i Jedyel, mężowie bardzo mocni i możni, i sławni wodzowie w familiach ich."
+        ]
+      },
+      {
+        "lines": [
+          "A opuścili Boga ojców swych, i cudzołożyli z bogami ludzi ziemie, które zniósł Bóg przed nimi."
+        ]
+      },
+      {
+        "lines": [
+          "I pobudził Bóg Izraelów ducha Phula, króla Assyryjskiego, i ducha Theglath Phalasara, króla Assur, i przeniósł Ruben i Gad i pół pokolenia Manasse, i zaprowadził je do Lahela i do Habor i do Ara i rzeki Gozan, aż do dnia tego."
+        ]
+      }
+    ],
+    [
+      {
+        "lines": [
+          "Synowie Lewi: Gerson, Kaath i Merary."
+        ]
+      },
+      {
+        "lines": [
+          "Synowie Kaath: Amram, Isaar, Hebron i Ozyel."
+        ]
+      },
+      {
+        "lines": [
+          "Synowie Amramowi: Aaron, Mojżesz i Marya. Synowie Aaronowi: Nadab i Abiu, Eleazar i Ithamar."
+        ]
+      },
+      {
+        "lines": [
+          "Eleazar zrodził Phinees, a Phinees zrodził Abisue."
+        ]
+      },
+      {
+        "lines": [
+          "A Abisue zaś zrodził Bokcy, a Bokcy zrodził Ozy."
+        ]
+      },
+      {
+        "lines": [
+          "Ozy zrodził Zaraję, a Zarajas zrodził Merajoth."
+        ]
+      },
+      {
+        "lines": [
+          "Merajoth lepak zrodził Amaryasza, Amaryasz zrodził Achitoba."
+        ]
+      },
+      {
+        "lines": [
+          "Achitob zrodził Sadoka, a Sadok zrodził Achimaasa."
+        ]
+      },
+      {
+        "lines": [
+          "Achimaas zrodził Azaryasza, Azaryasz zrodził Johanana,"
+        ]
+      },
+      {
+        "lines": [
+          "Johanan zrodził Azaryasza: tenci jest, który kapłański urząd odprawował w domu, który zbudował Salomon w Jeruzalem."
+        ]
+      },
+      {
+        "lines": [
+          "A Azaryasz zrodził Amaryasza, a Amaryasz zrodził Achitoba,"
+        ]
+      },
+      {
+        "lines": [
+          "Achitob zrodził Sadoka, a Sadok zrodził Selluma."
+        ]
+      },
+      {
+        "lines": [
+          "Sellum zrodził Helkiasza, a Helkiasz zrodził Azaryasza."
+        ]
+      },
+      {
+        "lines": [
+          "Azaryasz zrodził Sarajasza, a Sarajasz zrodził Josedeka."
+        ]
+      },
+      {
+        "lines": [
+          "Josedek lepak wyszedł, kiedy Pan przeniósł Judę i Jeruzalem przez ręce Nabuchodonozora."
+        ]
+      },
+      {
+        "lines": [
+          "A tak synowie Lewi: Gerson, Kaath i Merary."
+        ]
+      },
+      {
+        "lines": [
+          "A te imiona synów Gersonowych: Lobni i Semei."
+        ]
+      },
+      {
+        "lines": [
+          "Synowie Kaathowi: Amram i Isaar i Hebron i Ozyel."
+        ]
+      },
+      {
+        "lines": [
+          "Synowie Merarego: Moholi i Musy. A te są rodzaje Lewi według domów ich."
+        ]
+      },
+      {
+        "lines": [
+          "Gerson: Lobni, syn jego: Jahath, syn jego: Zamma, syn jego:"
+        ]
+      },
+      {
+        "lines": [
+          "Joah, syn jego: Addo, syn jego: Zara, syn jego: Jetraj syn jego."
+        ]
+      },
+      {
+        "lines": [
+          "Synowie Kaathowi: Aminadab, syn jego: Kore, syn jego: Asyr, syn jego,"
+        ]
+      },
+      {
+        "lines": [
+          "Elkana, syn jego: Abiasaph, syn jego: Asyr, syn jego."
+        ]
+      },
+      {
+        "lines": [
+          "Thahath, syn jego: Uryel, syn jego: Ozyasz, syn jego: Saul, syn jego."
+        ]
+      },
+      {
+        "lines": [
+          "Synowie Elkanowi: Amasai i Achimoth,"
+        ]
+      },
+      {
+        "lines": [
+          "I Elkana: Synowie Elkanowi: Sophai, syn jego: Nahath, syn jego:"
+        ]
+      },
+      {
+        "lines": [
+          "Eliab, syn jego: Jeroham, syn jego: Elkana, syn jego."
+        ]
+      },
+      {
+        "lines": [
+          "Synowie Samuelowi: pierworodny Phasseni i Abia."
+        ]
+      },
+      {
+        "lines": [
+          "A synowie Merarego: Moholi; Lobni, syn jego: Semei, syn jego: Oza, syn jego."
+        ]
+      },
+      {
+        "lines": [
+          "Sammaa, syn jego: Haggia, syn jego: Asaja, syn jego."
+        ]
+      },
+      {
+        "lines": [
+          "Ci są, które postanowił Dawid nad śpiewaki domu Pańskiego, od tego czasu, gdy tam była skrzynia postanowiona."
+        ]
+      },
+      {
+        "lines": [
+          "I służyli przed przybytkiem świadectwa śpiewając, aż Salomon zbudował dom Pański w Jeruzalem a stali według rzędu swego na służbie."
+        ]
+      },
+      {
+        "lines": [
+          "A którzy stali z synmi swoimi, ci są, z synów Kaathowych: Hemam śpiewak, syn Johela, syna Samuelowego,"
+        ]
+      },
+      {
+        "lines": [
+          "Syna Elkana, syna Jerohama, syna Eliela, syna Thohu,"
+        ]
+      },
+      {
+        "lines": [
+          "Syna Suph, syna Elkana, syna Mahatha, syna Amasai,"
+        ]
+      },
+      {
+        "lines": [
+          "Syna Elkana, syna Johela, syna Azaryasza, syna Sophoniasza,"
+        ]
+      },
+      {
+        "lines": [
+          "Syna Thahatha, syna Asyra, syna Abiasapha, syna Korego, syna Isaara, syna Kaatha, syna Lewiego, syna Izraelowego."
+        ]
+      },
+      {
+        "lines": [
+          "A brat jego Asaph, który stał po prawicy jego. Asaph, syn Barachiasza, syna Samaa,"
+        ]
+      },
+      {
+        "lines": [
+          "Syna Michaelowego, syna Basajowego, syna Melchie,"
+        ]
+      },
+      {
+        "lines": [
+          "Syna Athanai, syna Zare, syna Adai,"
+        ]
+      },
+      {
+        "lines": [
+          "Syna Ethan, syna Zamma, syna Semei,"
+        ]
+      },
+      {
+        "lines": [
+          "Syna Jetho, syna Gerson, syna Lewi."
+        ]
+      },
+      {
+        "lines": [
+          "A synowie Merary, bracia ich, po lewéj stronie:"
+        ]
+      },
+      {
+        "lines": [
+          "Ethan, syn Kusy, syna Abdy, syna Maloch,"
+        ]
+      },
+      {
+        "lines": [
+          "Syna Hasabie, syna Amasyego, syna Helkiego,"
+        ]
+      },
+      {
+        "lines": [
+          "Syna Amasai, syna Boni, syna Somer,"
+        ]
+      },
+      {
+        "lines": [
+          "Syna Moholi, syna Musy, syna Merary, syna Lewi."
+        ]
+      },
+      {
+        "lines": [
+          "Bracia téż ich Lewitowie, którzy postawieni są do wszelakiéj służby przybytku domu Pańskiego."
+        ]
+      },
+      {
+        "lines": [
+          "Aaron lepak i synowie jego zapalili kadzidło na ołtarzu całopalenia i na ołtarzu kadzenia, ku wszystkiéj posłudze świętego świętych: ażeby się modlili za Izraela wedle wszego, co rozkazał Mojżesz, sługa Boży."
+        ]
+      },
+      {
+        "lines": [
+          "A synowie Aaronowi ci są: Eleazar, syn jego: Phinees, syn jego: Abisue, syn jego:"
+        ]
+      },
+      {
+        "lines": [
+          "Bokcy, syn jego: Ozy, syn jego: Zarahia, syn jego."
+        ]
+      },
+      {
+        "lines": [
+          "Merajoth, syn jego: Amaryasz, syn jego: Achitob, syn jego."
+        ]
+      },
+      {
+        "lines": [
+          "Sadok, syn jego: Achimaas, syn jego."
+        ]
+      },
+      {
+        "lines": [
+          "A te mieszkania ich po wsiach i granicach, to jest synów Aaronowych, według rodów Kaathitów; bo się im były losem dostały."
+        ]
+      },
+      {
+        "lines": [
+          "A tak dali im Hebron w ziemi Judzkiéj i przedmieścia jego wokoło."
+        ]
+      },
+      {
+        "lines": [
+          "A pola miejskie i wsi Kalebowi, synowi Jephone."
+        ]
+      },
+      {
+        "lines": [
+          "A synom Aaronowym dali miasta na ucieczkę Hebron i Lobna i przedmieścia jéj."
+        ]
+      },
+      {
+        "lines": [
+          "Jether téż i Esthemo z przedmieściami ich."
+        ]
+      },
+      {
+        "lines": [
+          "Asan téż i Bethsemes i przedmieścia ich."
+        ]
+      },
+      {
+        "lines": [
+          "A z pokolenia Benjamin, Gabee i przedmieścia jéj i Almathę z przedmieściami jéj i Anathoth z przedmieściami swemi, wszystkich miast trzynaście, według rodzajów ich."
+        ]
+      },
+      {
+        "lines": [
+          "A drugim synom Kaathowym z rodzaju swego dali od połowice pokolenia Manasse w osiadłość miast dziesięć."
+        ]
+      },
+      {
+        "lines": [
+          "A synom Gersonowym według rodzajów ich od pokolenia Issachar i od pokolenia Aser i od pokolenia Nephthali i od pokolenia Manasse w Bazan miast trzynaście."
+        ]
+      },
+      {
+        "lines": [
+          "A synom zaś Merary według rodzajów ich od pokolenia Ruben i od pokolenia Gad i od pokolenia Zabulon, dali losem miast dwanaście."
+        ]
+      },
+      {
+        "lines": [
+          "Dali téż synowie Izraelowi Lewitom miasta i przedmieścia ich."
+        ]
+      },
+      {
+        "lines": [
+          "A dali losem z pokolenia synów Juda i z pokolenia synów Symeon i z pokolenia synów Benjamin te miasta, które nazwali imiony swemi."
+        ]
+      },
+      {
+        "lines": [
+          "I tym, którzy byli z rodu synów Kaath, (i były miasta w granicach ich od pokolenia Ephraim.)"
+        ]
+      },
+      {
+        "lines": [
+          "A tak dali im miasta do ucieczki, Sychem z przedmieściami jego na górze Ephraim i Gazer z przedmieściami jego."
+        ]
+      },
+      {
+        "lines": [
+          "Jekmaę téż z przedmieściami jéj i Bethoron także."
+        ]
+      },
+      {
+        "lines": [
+          "Ktemu Helon z przedmieściami jego i Gethremmon tymże sposobem."
+        ]
+      },
+      {
+        "lines": [
+          "A od połowice pokolenia Manasse: Aner i przedmieścia jego, Balaam i przedmieścia jego: to jest tym, którzy z rodu synów Kaath zostawali."
+        ]
+      },
+      {
+        "lines": [
+          "A synom Gerson od rodu pół pokolenia Manasse, Gaulon w Bazan i przedmieścia jego i Astharoth z przedmieściami jego."
+        ]
+      },
+      {
+        "lines": [
+          "Z pokolenia Issachar: Cedes i przedmieścia jego i Dabereth z przedmieściami jego."
+        ]
+      },
+      {
+        "lines": [
+          "Ramoth téż i przedmieścia jego i Anem z przedmieściami jego."
+        ]
+      },
+      {
+        "lines": [
+          "A od pokolenia Aser: Masal z przedmieściami jego i Abadon także."
+        ]
+      },
+      {
+        "lines": [
+          "Hukak téż z przedmieściami jego i Rohob z przedmieściami jego."
+        ]
+      },
+      {
+        "lines": [
+          "A od pokolenia Nephthali: Cedes w Galilei i przedmieścia jego, Hamon z przedmieściami jego i Karyathaim i przedmieścia jego."
+        ]
+      },
+      {
+        "lines": [
+          "A ostatkowi synów Merary: z pokolenia Zabulon Remmon i przedmieścia jego i Thabor z przedmieściami jego."
+        ]
+      },
+      {
+        "lines": [
+          "Za Jordanem téż przeciw Jerycho na wschód słońca Jordana od pokolenia Ruben: Bozor w pustyni z przedmieściami jego i Jassa z przedmieściami jéj."
+        ]
+      },
+      {
+        "lines": [
+          "Kademoth téż i przedmieścia jego i Mephaat z przedmieściami jego."
+        ]
+      },
+      {
+        "lines": [
+          "Ktemu i od pokolenia Gad: Ramoth w Galaad i przedmieścia jego i Manaim z przedmieściami jego."
+        ]
+      },
+      {
+        "lines": [
+          "Ale i Hesebon z przedmieściami jego i Jezer z przedmieściami jego."
+        ]
+      }
+    ],
+    [
+      {
+        "lines": [
+          "A synowie Issachar: Thola i Phua, Jasub i Symeron, czteréj."
+        ]
+      },
+      {
+        "lines": [
+          "Synowie Thole: Ozy i Raphaja i Jeryel i Jemaj i Jebsem i Samuel, przedniejsi wedle domów rodzin swoich. Z rodzaju Thole mężów walecznych naliczono za dni Dawidowych dwadzieścia i dwa tysiące sześćset."
+        ]
+      },
+      {
+        "lines": [
+          "Synowie Ozy: Izrahia, z którego poszli Michael i Obadya i Joel: i Jesya, pięć, wszyscy książęta."
+        ]
+      },
+      {
+        "lines": [
+          "A z nimi według domów i narodów ich, przepasani na wojnę, mężów bardzo mocnych, trzydzieści i sześć tysięcy; bo mieli wiele żon i synów."
+        ]
+      },
+      {
+        "lines": [
+          "Braci téż ich według wszech rodzin Issachar dużych do bitwy, ośmdziesiąt i siedm tysięcy naliczono."
+        ]
+      },
+      {
+        "lines": [
+          "Synowie Benjamin; Bela i Bechor i Jadyel, trzéj."
+        ]
+      },
+      {
+        "lines": [
+          "Synowie Bele: Esbon i Ozy i Ozyel i Jerymoth i Urai, pięć książąt domów i do boju bardzo mocnych: a poczet ich dwadzieścia dwa tysiące i czteréj a trzydzieści."
+        ]
+      },
+      {
+        "lines": [
+          "A synowie Bechorowi: Zamira i Joas i Eliezer i Elioenaj i Amry i Jerymoth i Abia i Anathoth i Almath: ci wszyscy synowie Bechor."
+        ]
+      },
+      {
+        "lines": [
+          "A naliczono wedle domów ich z książąt rodów ich na wojnę bardzo mocnych dwadzieścia tysięcy i dwieście."
+        ]
+      },
+      {
+        "lines": [
+          "A synowie Jadyel: Balan; a synowie Balan: Jehus i Benjamin i Aod i Chanana i Zethan i Tharsys i Ahisahar."
+        ]
+      },
+      {
+        "lines": [
+          "Ci wszyscy synowie Jadyel, książęta rodów swych, męże bardzo mocni, siedmnaście tysięcy i dwieście na wojnę wychodzących."
+        ]
+      },
+      {
+        "lines": [
+          "Sepham téż i Hapham, synowie Hir: i Hasym, synowie Aher."
+        ]
+      },
+      {
+        "lines": [
+          "A synowie Nephthali: Jasyel i Guni i Jeser i Sellum, synowie Bale."
+        ]
+      },
+      {
+        "lines": [
+          "A syn Manasse: Esryel: a nałożnica jego Syryanka urodziła Machyra, ojca Galaad."
+        ]
+      },
+      {
+        "lines": [
+          "Machyr lepak wziął żony synom swym Haphim i Saphan: a miał siostrę imieniem Maachę: imię zaś wtórego, Salphaad, i urodziły się córki Salphaadowi."
+        ]
+      },
+      {
+        "lines": [
+          "I porodziła Maacha, żona Machyr, syna i nazwała imię jego Phares: a imię brata jego Zares: a synowie jego, Ulam i Recem."
+        ]
+      },
+      {
+        "lines": [
+          "A syn Ulam: Badan. Ci są synowie Galaad, syna Machyr, syna Manasse."
+        ]
+      },
+      {
+        "lines": [
+          "A siostra jego, królowa, urodziła męża pięknego i Abiezera i Mohola."
+        ]
+      },
+      {
+        "lines": [
+          "A byli synowie Semida: Ahin i Sechem i Lecy i Aniam."
+        ]
+      },
+      {
+        "lines": [
+          "A synowie Ephraim: Suthala: Bared, syn jego: Thahath, syn jego: Elada, syn jego: Thahath, syn jego: tego syn Zabad,"
+        ]
+      },
+      {
+        "lines": [
+          "A tego syn Suthala, a tego syn Ezer i Elad. Pobili je mężowie Geth obywatele, iż byli wtargnęli, aby byli najechali majętności ich."
+        ]
+      },
+      {
+        "lines": [
+          "Przetóż Ephraim, ojciec ich, płakał przez wiele dni, i przychodzili bracia jego, aby go cieszyli."
+        ]
+      },
+      {
+        "lines": [
+          "I wszedł do żony swéj, która poczęła i porodziła syna, i nazwał imię jego Berya, przeto że się urodził w utrapieniu domu jego."
+        ]
+      },
+      {
+        "lines": [
+          "A córka jego była Sara, która zbudowała Bethoron niższy i wyższy, i Ozensara."
+        ]
+      },
+      {
+        "lines": [
+          "A syn jego Bapha i Reseph i Thale, z którego poszedł Thaan."
+        ]
+      },
+      {
+        "lines": [
+          "Który zrodził Laadana: tego téż syn Ammiud, który zrodził Elisam,"
+        ]
+      },
+      {
+        "lines": [
+          "Z którego poszedł Nun, który miał syna Jozue."
+        ]
+      },
+      {
+        "lines": [
+          "A osiadłość ich i mieszkanie, Bethel z córkami jego, a na wschód Noram, a na zachód Gazer i córki jego, aż do Gazy z córkami jego."
+        ]
+      },
+      {
+        "lines": [
+          "A podle synów Manasse, Bethsan i córki jego, Thanach i córki jego, Mageddo i córki jego, Dor i córki jego: w tych mieszkali synowie Józepha, syna Izrael."
+        ]
+      },
+      {
+        "lines": [
+          "Synowie Aser: Jemna i Jesua i Jesui i Barya i Sara, siostra ich."
+        ]
+      },
+      {
+        "lines": [
+          "A synowie Barya: Heber i Melchiel: ten jest ojciec Barsaith."
+        ]
+      },
+      {
+        "lines": [
+          "A Heber zrodził Jephlath i Somor i Hotham i Suę, siostrę ich."
+        ]
+      },
+      {
+        "lines": [
+          "Synowie Jephlath: Phosech i Chamaal i Asoth: ci synowie Jephlath."
+        ]
+      },
+      {
+        "lines": [
+          "A synowie Somor: Ahi i Roaga i Haba i Aram."
+        ]
+      },
+      {
+        "lines": [
+          "A synowie Helem, brata jego: Supha i Jemna i Selles i Amal."
+        ]
+      },
+      {
+        "lines": [
+          "Synowie Supha: Sue, Harnapher i Sual i Bery i Jamra."
+        ]
+      },
+      {
+        "lines": [
+          "Bosor i Hod i Sama i Salusa i Jethran i Bera."
+        ]
+      },
+      {
+        "lines": [
+          "Synowie Jether: Jephone i Phaspha i Ara."
+        ]
+      },
+      {
+        "lines": [
+          "A synowie Olle: Aree i Haniel i Resya."
+        ]
+      },
+      {
+        "lines": [
+          "Ci wszyscy synowie Aser, książęta rodów, przebrani i najmocniejsi wodzowie wodzów: a liczba ich ku bitwie sposobnych, dwadzieścia i sześć tysięcy."
+        ]
+      }
+    ],
+    [
+      {
+        "lines": [
+          "A Benjamin zrodził Balę, pierworodnego swego, Asbela wtórego, Aharę trzeciego,"
+        ]
+      },
+      {
+        "lines": [
+          "Nohaa czwartego i Rapha piątego."
+        ]
+      },
+      {
+        "lines": [
+          "A byli synowie Bale, Addar i Gera i Abiud."
+        ]
+      },
+      {
+        "lines": [
+          "Abisue téż i Naaman i Ahoe."
+        ]
+      },
+      {
+        "lines": [
+          "I Gera i Sephuphan i Huram."
+        ]
+      },
+      {
+        "lines": [
+          "Ci są synowie Achod, książęta rodów mieszkających w Gabaa, którzy przeniesieni są do Manachath."
+        ]
+      },
+      {
+        "lines": [
+          "A Naaman i Achia i Gera: ten je przeprowadził i zrodził Oza i Abiud."
+        ]
+      },
+      {
+        "lines": [
+          "Lecz Saharaim zrodził w krainie Moabskiéj, odprawiwszy Husym i Barę, żony swe."
+        ]
+      },
+      {
+        "lines": [
+          "A zrodził z Hodes, żony swéj, Jobaba i Sebia i Mosa i Molchoma."
+        ]
+      },
+      {
+        "lines": [
+          "Jehusa i Sechia i Marma. Ci są synowie jego, książęta w domiech ich."
+        ]
+      },
+      {
+        "lines": [
+          "A z Husym zrodził Abitob i Elphaal."
+        ]
+      },
+      {
+        "lines": [
+          "A synowie Elphaal: Heber i Misaam i Samad: ten zbudował Ono i Lod i córki jego."
+        ]
+      },
+      {
+        "lines": [
+          "Barya lepak i Sama książęta rodów mieszkających w Ajalon: ci wygnali obywatele Geth."
+        ]
+      },
+      {
+        "lines": [
+          "I Ahio i Sesak i Jerymoth,"
+        ]
+      },
+      {
+        "lines": [
+          "I Zabadya i Arod i Heder,"
+        ]
+      },
+      {
+        "lines": [
+          "Michael téż i Jespha i Josa, synowie Barya."
+        ]
+      },
+      {
+        "lines": [
+          "I Zabadya i Mosollam i Hezecy i Heber,"
+        ]
+      },
+      {
+        "lines": [
+          "I Jesamary i Jezlia i Jobab, synowie Elphaal,"
+        ]
+      },
+      {
+        "lines": [
+          "I Jacym i Zechry i Zabdy,"
+        ]
+      },
+      {
+        "lines": [
+          "I Elioenaj i Selethaj i Eliel,"
+        ]
+      },
+      {
+        "lines": [
+          "I Adaja i Baraja i Samarath, synowie Semei."
+        ]
+      },
+      {
+        "lines": [
+          "I Jespham i Heber i Eliel,"
+        ]
+      },
+      {
+        "lines": [
+          "I Abdon i Zechry i Hanan,"
+        ]
+      },
+      {
+        "lines": [
+          "I Hanania i Elam i Anathothia,"
+        ]
+      },
+      {
+        "lines": [
+          "I Jephdaja i Phanuel, synowie Sesak."
+        ]
+      },
+      {
+        "lines": [
+          "I Samsary i Sohorya i Otholia,"
+        ]
+      },
+      {
+        "lines": [
+          "I Jersya i Elia i Zechry, synowie Jeroham."
+        ]
+      },
+      {
+        "lines": [
+          "Ci Patryarchowie i książęta rodów, którzy mieszkali w Jeruzalem."
+        ]
+      },
+      {
+        "lines": [
+          "A w Gabaon mieszkali Abigabaon, a imię żony jego Maacha."
+        ]
+      },
+      {
+        "lines": [
+          "A syn jego pierworodny Abdon, i Sur i Cys i Baal i Nadab."
+        ]
+      },
+      {
+        "lines": [
+          "Gedor téż i Ahio i Zacher i Macelloth."
+        ]
+      },
+      {
+        "lines": [
+          "A Macelloth zrodził Samaa: i mieszkali przeciwko braci swojéj w Jeruzalem z bracią swą."
+        ]
+      },
+      {
+        "lines": [
+          "Ner lepak zrodził Cys, a Cys zrodził Saula: Saul zaś zrodził Jonathana i Melchisuę, Abniadaba i Esbaala."
+        ]
+      },
+      {
+        "lines": [
+          "A syn Jonathanów Merybbaal, a Merybbaal spłodził Micha."
+        ]
+      },
+      {
+        "lines": [
+          "Synowie Micha: Phiton i Melech i Tharaa i Ahaz."
+        ]
+      },
+      {
+        "lines": [
+          "A Ahaz zrodził Joada, a Joada zrodził Alamath i Azmoth i Zamry: Zamry lepak zrodził Mosę."
+        ]
+      },
+      {
+        "lines": [
+          "A Mosa zrodził Banaa, którego syn był Rapha, z którego poszedł Elasa, który zrodził Asel."
+        ]
+      },
+      {
+        "lines": [
+          "A Asel miał sześci synów tych imion, Ezrykam, Bokru, Ismahel, Sarya, Obdya i Hanan: ci wszyscy synowie Asel."
+        ]
+      },
+      {
+        "lines": [
+          "A synowie Esek, brata jego: Ulam pierworodny, a Jehus wtóry, a Eliphaleth trzeci."
+        ]
+      },
+      {
+        "lines": [
+          "A byli synowie Ulam mężowie bardzo duży i wielką mocą łuk ciągnący: i mający wiele synów i wnuków, aż do stu i piącidziesiąt. Ci wszyscy synowie Benjamin."
+        ]
+      }
+    ],
+    [
+      {
+        "lines": [
+          "Wszystek tedy lud Izraelski policzon jest: a summa ich napisana jest w księgach królów Izraelskich i Judzkich: a byli przeniesieni do Babilonu dla przestępstwa swego."
+        ]
+      },
+      {
+        "lines": [
+          "Lecz którzy pierwsi mieszkali w osiadłościach, w mieściech swoich, Izrael i kapłani i Lewitowie i Nathynejczykowie."
+        ]
+      },
+      {
+        "lines": [
+          "Mieszkali w Jeruzalem z synów Juda i z synów Benjamin, z synów téż Ephraim i Manasse."
+        ]
+      },
+      {
+        "lines": [
+          "Othej, syn Ammiud, syna Amry, syna Omraj, syna Bonni, z synów Phares, syna Juda."
+        ]
+      },
+      {
+        "lines": [
+          "A z Sylon: Asaja, pierworodny i synowie jego."
+        ]
+      },
+      {
+        "lines": [
+          "A z synów Zare: Jehuel i bracia ich, sześćset i dziewięćdziesiąt."
+        ]
+      },
+      {
+        "lines": [
+          "A z synów Benjamin: Salo, syn Mosollam, syna Odwia, syna Asana."
+        ]
+      },
+      {
+        "lines": [
+          "I Jobania, syn Jeroham, i Ela, syn Ozy, syna Mochory, i Mosollam, syn Saphatyasza, syna Rachuel, syna Jebaniasza."
+        ]
+      },
+      {
+        "lines": [
+          "I bracia ich według domów ich dziewięćset pięćdziesiąt i sześć. Ci wszyscy książęta rodów wedle domów ojców swych."
+        ]
+      },
+      {
+        "lines": [
+          "Z kapłanów lepak: Jedaja, Jojaryb i Jachin."
+        ]
+      },
+      {
+        "lines": [
+          "Azaryasz téż, syn Helcyasza, syna Moholam, syna Sadok, syna Marajoth, syna Achitob, kapłan wielki domu Bożego."
+        ]
+      },
+      {
+        "lines": [
+          "A Adajas, syn Jeroham, syna Phassur, syna Melchiasza, i Maasaj, syn Adyel, syna Jezra, syna Mosollam, syna Mosolamith, syna Emer."
+        ]
+      },
+      {
+        "lines": [
+          "Braci téż ich, książąt wedle domów ich, tysiąc siedmset i sześćdziesiąt, bardzo mocnych siłą ku odprawowaniu dzieła posługi w domu Bożym."
+        ]
+      },
+      {
+        "lines": [
+          "A z Lewitów: Semeja, syn Hassub, syna Esrykam, syna Hasebia, z synów Merary."
+        ]
+      },
+      {
+        "lines": [
+          "Bakbakar téż, cieśla, i Galal i Mathania, syn Micha, syna Zechry, syna Asaph."
+        ]
+      },
+      {
+        "lines": [
+          "I Obdya, syn Semejasza, syna Galal, syna Idythun, i Barahia, syn Asa, syna Elkana, który mieszkał w sieniach Nethophaty."
+        ]
+      },
+      {
+        "lines": [
+          "A odźwierni: Sellum i Akkub i Thelmon i Ahimam i brat ich Sellum, przedniejszy,"
+        ]
+      },
+      {
+        "lines": [
+          "Aż do onego czasu w bramie królewskiéj na wschód słońca strzegali na przemiany swe z synów Lewi."
+        ]
+      },
+      {
+        "lines": [
+          "A Sellum, syn Kore, syna Abiasaph, syna Kore, z bracią swą i z domem ojca swego, ci są Korytowie, nad sprawą służby, stróże sieni przybytku: a familie ich na przemiany strzegące wejścia obozu Pańskiego."
+        ]
+      },
+      {
+        "lines": [
+          "A Phinees, syn Eleazarów, był książęciem ich przed Panem."
+        ]
+      },
+      {
+        "lines": [
+          "Zacharyasz lepak, syn Mosollama, odźwierny drzwi przybytku świadectwa."
+        ]
+      },
+      {
+        "lines": [
+          "Ci wszyscy wybrani za odźwierne u drzwi, dwieście i dwanaście: i popisani we wsiach własnych, których postanowili Dawid i Samuel, widzący, w wierności ich."
+        ]
+      },
+      {
+        "lines": [
+          "Tak same, jako i syny ich, we drzwiach domu Pańskiego i w przybytku na przemianach swoich."
+        ]
+      },
+      {
+        "lines": [
+          "Wedle czterech wiatrów byli odźwierni: to jest na wschód i na zachód i na północy i na południe."
+        ]
+      },
+      {
+        "lines": [
+          "A bracia ich mieszkali we wsiach i przychodzili na soboty swoje od czasu aż do czasu."
+        ]
+      },
+      {
+        "lines": [
+          "Tym czterzem Lewitom zwierzony był wszystek poczet odźwiernych, a byli nad gmachami i nad skarby domu Pańskiego."
+        ]
+      },
+      {
+        "lines": [
+          "Około kościoła téż Pańskiego mieszkali na strażach swych, żeby czasu swego otwarzali rano drzwi."
+        ]
+      },
+      {
+        "lines": [
+          "Z tych téż rodzaju byli nad naczyniem służby; bo pod liczbą naczynie i wnoszono i wynoszono."
+        ]
+      },
+      {
+        "lines": [
+          "Z tychże i którzy mieli powierzone naczynia świątnice, mieli w mocy białą mąkę i wino i oliwę i kadzidło i wonności."
+        ]
+      },
+      {
+        "lines": [
+          "A synowie kapłanów olejki z wonnych rzeczy sprawowali."
+        ]
+      },
+      {
+        "lines": [
+          "A Mathathiasz Lewit, pierworodny Sellum, Koryt, przełożony nad temi rzeczami, które w panwiach smażono."
+        ]
+      },
+      {
+        "lines": [
+          "A z synów Kaath, braci ich, byli nad chleby pokładnymi, aby zawsze świeże na każdą sobotę gotowali."
+        ]
+      },
+      {
+        "lines": [
+          "Ci są książęta śpiewaków wedle domów Lewitów, którzy w gmachach mieszkali, aby we dnie i w nocy ustawicznie swéj posłudze dosyć czynili."
+        ]
+      },
+      {
+        "lines": [
+          "Głowy Lewitów, wedle domów swych przedniejsi, mieszkali w Jeruzalem."
+        ]
+      },
+      {
+        "lines": [
+          "A w Gabaonie mieszkali ojciec Gabaon, Jehiel, a imię żony jego Maacha."
+        ]
+      },
+      {
+        "lines": [
+          "Syn pierworodny jego Abdon, i Sur i Cys i Baal i Ner i Nadab,"
+        ]
+      },
+      {
+        "lines": [
+          "Gedor téż i Ahio i Zacharyasz i Macelloth."
+        ]
+      },
+      {
+        "lines": [
+          "Macelloth zrodził Samaan: ci mieszkali naprzeciwko braci swéj w Jeruzalem, z bracią swą."
+        ]
+      },
+      {
+        "lines": [
+          "A Ner zrodził Cys, a Cys zrodził Saula, a Saul zrodził Jonathana i Melchisua i Abinadab i Esbaal."
+        ]
+      },
+      {
+        "lines": [
+          "A syn Jonathanów Merybbaal: a Merybbaal zrodził Micha."
+        ]
+      },
+      {
+        "lines": [
+          "Synowie zaś Micha: Phithon i Melech i Tharaa i Ahaz."
+        ]
+      },
+      {
+        "lines": [
+          "Ahaz lepak zrodził Jarę, a Jara zrodził Alamath i Asmoth i Zamry: a Zamry zrodził Mosę."
+        ]
+      },
+      {
+        "lines": [
+          "Mosa lepak zrodził Banaa, którego syn Raphaja zrodził Elasa, z którego poszedł Asel."
+        ]
+      },
+      {
+        "lines": [
+          "A Asel miał sześci synów temi imiony: Ezrykam, Bokru, Ismael, Sarya, Obdya i Hanan. Ci są synowie Asel."
+        ]
+      }
+    ],
+    [
+      {
+        "lines": [
+          "A Philistynowie walczyli przeciw Izrael, i uciekli mężowie Izraelscy przed Philistyny i polegli zranieni na górze Gelboe."
+        ]
+      },
+      {
+        "lines": [
+          "A gdy się przybliżali Philistynowie goniąc Saula i syny jego, zabili Jonathana i Abinadaba i Melchisua, syny Saulowe."
+        ]
+      },
+      {
+        "lines": [
+          "I zmocniła się bitwa przeciw Saul, i naleźli go strzelcy i zranili strzałami."
+        ]
+      },
+      {
+        "lines": [
+          "I rzekł Saul do giermka swego: Dobądź miecza twego a zabij mię, aby snadź nie przyszli ci nieobrzezańcy a nie śmiali się ze mnie. A giermek jego uczynić tego nie chciał, bojaźnią przestraszony: a tak porwał miecz Saul i padł nań."
+        ]
+      },
+      {
+        "lines": [
+          "Co ujrzawszy giermek jego, to jest, że umarł Saul, padł téż sam na swój miecz i umarł."
+        ]
+      },
+      {
+        "lines": [
+          "A tak zginął Saul i trzéj synowie jego, i wszystek dom jego zaraz upadł."
+        ]
+      },
+      {
+        "lines": [
+          "Co gdy ujrzeli mężowie Izraelscy, którzy mieszkali na polach, pouciekali: a po śmierci Saulowéj i synów jego opuścili miasta swe i rozpierzchnęli się tam i sam: i przyszli Philistynowie i mieszkali w nich."
+        ]
+      },
+      {
+        "lines": [
+          "A drugiego dnia zwłócząc Philistynowie łupy z pobitych, naleźli Saula i syny jego, leżące na górze Gelboe."
+        ]
+      },
+      {
+        "lines": [
+          "I zewlókłszy go i głowę mu uciąwszy i zbroję zdjąwszy, posłali do ziemie swéj, aby go obnoszono i okazowano zborom bałwańskim i ludziom."
+        ]
+      },
+      {
+        "lines": [
+          "A zbroję jego poświęcili we zborze boga swego, a głowę zawiesili we zborze Dagon."
+        ]
+      },
+      {
+        "lines": [
+          "Co gdy usłyszeli mężowie Jabes Galaad, to jest, wszystko, co byli Philistynowie nad Saulem uczynili,"
+        ]
+      },
+      {
+        "lines": [
+          "Wstał każdy z mężów mocnych i wzięli ciała Saulowe i synów jego i przynieśli je do Jabes i pogrzebli kości ich pod dębem, który był w Jabes, i pościli siedm dni."
+        ]
+      },
+      {
+        "lines": [
+          "A tak umarł Saul dla nieprawości swoich, przeto iż przestąpił przykazanie Pańskie, które był przykazał, a nie zachował go, ale nad to jeszcze radził się Pythonki:"
+        ]
+      },
+      {
+        "lines": [
+          "A nie miał nadzieje w Panu: Dlaczego zabił go i przeniósł królestwo jego do Dawida, syna Isai."
+        ]
+      }
+    ],
+    [
+      {
+        "lines": [
+          "Zebrał się tedy wszystek Izrael do Dawida w Hebron, mówiąc: Jesteśmy kość twoja i ciało twoje."
+        ]
+      },
+      {
+        "lines": [
+          "Wczoraj téż i dziś trzeci dzień, gdy jeszcze królował Saul, tyś był, któryś wywodził i wwodził Izraela; bo tobie rzekł Pan, Bóg twój: Ty będziesz pasł lud mój Izraelski i ty będziesz książęciem nad nim."
+        ]
+      },
+      {
+        "lines": [
+          "Przyszli tedy wszyscy starsi Izraelscy do króla do Hebron. I uczynił z nimi Dawid przymierze przed Panem: i pomazali go za króla nad Izraelem według słowa Pańskiego, które powiedział w ręce Samuela."
+        ]
+      },
+      {
+        "lines": [
+          "Jechał téż Dawid i wszystek Izrael do Jeruzalem, to jest Jebus, gdzie byli Jebuzejczycy obywatele ziemie."
+        ]
+      },
+      {
+        "lines": [
+          "I mówili, którzy mieszkali w Jebus, do Dawida: Nie wnidziesz sam. Ale Dawid wziął zamek Syon, który jest miastem Dawidowem."
+        ]
+      },
+      {
+        "lines": [
+          "I rzekł: Każdy, ktoby najpierwéj pobił Jebuzejczyki, ten będzie książęciem i hetmanem. Wstąpił tedy pierwszy Joab, syn Sarwii, i został hetmanem."
+        ]
+      },
+      {
+        "lines": [
+          "A Dawid mieszkał na zamku, i przeto nazwano go miastem Dawidowem."
+        ]
+      },
+      {
+        "lines": [
+          "I zbudował miasto wokoło od Mella aż wokrąg: a Joab ostatek miasta pobudował."
+        ]
+      },
+      {
+        "lines": [
+          "A Dawid pomnażał się postępując i rosnąc, a Pan zastępów był z nim."
+        ]
+      },
+      {
+        "lines": [
+          "Ci przedniejsi mężów mocnych Dawid, którzy mu pomogli, aby był królem nade wszystkim Izraelem, według słowa Pańskiego, które mówił do Izraela."
+        ]
+      },
+      {
+        "lines": [
+          "I ten poczet mocarzów Dawidowych: Jesbaam, syn Hachamoni, przedniejszy między trzydziestą: ten podniósł oszczep swój na trzysta ranionych jednym razem."
+        ]
+      },
+      {
+        "lines": [
+          "A po nim Eleazar, syn stryja jego, Ahohitczyk, który był między trzema potężnymi."
+        ]
+      },
+      {
+        "lines": [
+          "Ten był z Dawidem w Phesdomim, gdy się Philistynowie byli zgromadzili na ono miejsce ku bitwie: a było pole onéj dziedziny pełne jęczmienia, a lud był uciekł przed obliczem Philistynów."
+        ]
+      },
+      {
+        "lines": [
+          "Ci stanęli w pośród pola i obronili go: a gdy porazili Philistyny, dał Pan zbawienie wielkie ludowi swemu."
+        ]
+      },
+      {
+        "lines": [
+          "I przyszli trzéj ze trzydziestu przedniejszych na skałę, na któréj był Dawid, do jaskinie Odollam, gdy Philistynowie obozem leżeli w dolinie Raphaim."
+        ]
+      },
+      {
+        "lines": [
+          "A Dawid był na twierdzy, a stanie Philistynów w Bethlehem."
+        ]
+      },
+      {
+        "lines": [
+          "Pragnął tedy Dawid i rzekł: Oby mi kto dał wody z studnie Bethlehem, która jest u bramy."
+        ]
+      },
+      {
+        "lines": [
+          "A tak ci trzéj szli przez pośród obozu Philistynów i naczerpnęli wody z studnie Bethlehem, która była u bramy, i przynieśli do Dawida, żeby pił: który nie chciał, ale raczéj ofiarował ją Panu,"
+        ]
+      },
+      {
+        "lines": [
+          "Mówiąc: Zachowaj, Boże, żebym przed oblicznością Boga mego to miał uczynić i krew tych mężów pić; bo z niebezpieczeństwem dusz swoich przynieśli mi wody. I dla téj przyczyny pić nie chciał. To uczynili trzéj bardzo mocni."
+        ]
+      },
+      {
+        "lines": [
+          "Abisai téż, brat Joabów, ten był czelniejszy między trzema: i ten podniósł oszczep swój na trzysta rannych, i ten był między trzema najsławniejszy."
+        ]
+      },
+      {
+        "lines": [
+          "I między trzema wtórymi znakomitszy i książęciem ich: wszakże onych trzech pierwszych nie doszedł."
+        ]
+      },
+      {
+        "lines": [
+          "Banajas, syn Jojady, męża bardzo mocnego, który wiele rzeczy dokazował, z Kabseel: ten zabił dwu Azyel Moab, i tenże zszedł i zabił lwa w pośrodku studnie czasu śniegu."
+        ]
+      },
+      {
+        "lines": [
+          "Tenże téż zabił męża Egiptyanina, którego wzrost był na piąci łokci, a miał oszczep jako nawój tkacki, a tak stąpił do niego z laską i wyrwał oszczep, który trzymał w ręce, i zabił go oszczepem jego."
+        ]
+      },
+      {
+        "lines": [
+          "To uczynił Banajas, syn Jojady, który był między trzema mocnymi najsławniejszy,"
+        ]
+      },
+      {
+        "lines": [
+          "Pierwszy między trzydziestą, wszakże aż do onych trzech nie doszedł był: i postawił go Dawid u ucha swego."
+        ]
+      },
+      {
+        "lines": [
+          "A w wojsku co mocniejsi mężowie: Hazael, brat Joabów, i Elchanan, syn stryja jego z Bethlehem."
+        ]
+      },
+      {
+        "lines": [
+          "Sammoth Arorytczyk: Helles Phalonitczyk."
+        ]
+      },
+      {
+        "lines": [
+          "Ira, syn Akces, Thekuitczyk: Abieser Anathothczyk."
+        ]
+      },
+      {
+        "lines": [
+          "Sabbochaj Husatczyk: Ilaj Achaitczyk."
+        ]
+      },
+      {
+        "lines": [
+          "Macharaj Nethophatczyk: Helet, syn Banna, Nethophatczyk."
+        ]
+      },
+      {
+        "lines": [
+          "Ethaj, syn Rybai, z Gabaath synów Benjamin: Banaja Pharatończyk."
+        ]
+      },
+      {
+        "lines": [
+          "Hura z potoku Gaas: Abiel Arbathczyk: Azmoth Bauramitczyk, Eliaba Salabonitczyk."
+        ]
+      },
+      {
+        "lines": [
+          "Synowie Asam Gezonitczyka: Jonathan, syn Sage, Aratczyk:"
+        ]
+      },
+      {
+        "lines": [
+          "Ahiam, syn Sachar, Ararytczyk."
+        ]
+      },
+      {
+        "lines": [
+          "Eliphal, syn Ur."
+        ]
+      },
+      {
+        "lines": [
+          "Hepher Mecheratczyk: Ahia Phelonitczyk:"
+        ]
+      },
+      {
+        "lines": [
+          "Hesro Karmelitczyk: Naraj, syn Asbai."
+        ]
+      },
+      {
+        "lines": [
+          "Joel, brat Nathan: Mibahar, syn Agaraj."
+        ]
+      },
+      {
+        "lines": [
+          "Selek Ammonitczyk: Naraaj Berothczyk, giermek Joaba, syna Sarwii."
+        ]
+      },
+      {
+        "lines": [
+          "Ira Jethrejczyk: Gareb Jethrejczyk."
+        ]
+      },
+      {
+        "lines": [
+          "Uryasz Hethejczyk: Zabad, syn Oholi."
+        ]
+      },
+      {
+        "lines": [
+          "Adyna, syn Syze, Rubenitczyk, książę Rubenitów, a z nim trzydzieści."
+        ]
+      },
+      {
+        "lines": [
+          "Hanan, syn Maacha, i Jozaphat Mathanitczyk."
+        ]
+      },
+      {
+        "lines": [
+          "Ozya Astbarothczyk: Samma i Jehiel, synowie Hotham, Arorytczyka."
+        ]
+      },
+      {
+        "lines": [
+          "Jedybel, syn Samry, i Joha, brat jego, Thosajczyk."
+        ]
+      },
+      {
+        "lines": [
+          "Eliel Mahumitczyk, i Jerybai i Josaja, synowie Elnaem, i Jethma Moabitczyk: Eliel i Obed i Jasyel z Masobii."
+        ]
+      }
+    ],
+    [
+      {
+        "lines": [
+          "Ci téż przyszli do Dawida do Syceleg, gdy jeszcze uciekał przed Saulem, synem Cys, którzy byli mężni i wyborni bojownicy,"
+        ]
+      },
+      {
+        "lines": [
+          "Ciągnący łuk i obiema rękoma z proce kamienie ciskający i strzałami ugadzający: z braci Saulowéj z Benjamina."
+        ]
+      },
+      {
+        "lines": [
+          "Książę Ahiezer i Joas, synowie Samaa Gabaatczyka: i Jazyel i Phallet, synowie Azmoth, i Baracha i Jehu Anathothczyk."
+        ]
+      },
+      {
+        "lines": [
+          "Samajas téż Gabaończyk, najmocniejszy między trzydziestą i nad trzydziestą: Jeremiasz i Jehezyel i Johanan i Jezabad Gaderothczyk."
+        ]
+      },
+      {
+        "lines": [
+          "I Eluzaj i Jerymoth i Baalia i Samarya i Saphatya Haruphitczyk."
+        ]
+      },
+      {
+        "lines": [
+          "Elkana i Jesya i Azareel i Jeezer i Jesbaam z Karehim."
+        ]
+      },
+      {
+        "lines": [
+          "Joela téż i Zabadya, synowie Jerohamowi z Gedor."
+        ]
+      },
+      {
+        "lines": [
+          "Lecz i z Gaddy zbiegli do Dawida, gdy się krył na puszczy, rycerze bardzo mocni i żołnierze niepospolici, noszący tarcz i kopiją: twarze ich jako lwie twarze, a prędcy jako sarny po górach."
+        ]
+      },
+      {
+        "lines": [
+          "Ezer przedniejszy, Obdyas wtóry, Eliab trzeci."
+        ]
+      },
+      {
+        "lines": [
+          "Masmana czwarty, Jeremiasz piąty."
+        ]
+      },
+      {
+        "lines": [
+          "Ethy szósty, Eliel siódmy."
+        ]
+      },
+      {
+        "lines": [
+          "Johanan ósmy, Elzebad dziewiąty."
+        ]
+      },
+      {
+        "lines": [
+          "Jeremiasz dziesiąty, Machbanaj jedenasty."
+        ]
+      },
+      {
+        "lines": [
+          "Ci z synów Gad hetmani wojska: ostatni nad stem żołnierzów był przełożony, a największy nad tysiącem."
+        ]
+      },
+      {
+        "lines": [
+          "Ci są, którzy przeszli Jordan miesiąca pierwszego, kiedy zwykł wylewać z brzegów swoich: i wygnali wszystkie, którzy mieszkali w dolinach, na wschodnią stronę i na zachodnią."
+        ]
+      },
+      {
+        "lines": [
+          "A przyszli z Benjamin i z Juda na twierdzą, w której mieszkał Dawid."
+        ]
+      },
+      {
+        "lines": [
+          "I wyszedł Dawid przeciwko im i rzekł: Jeźliście spokojnie do mnie przyszli, abyście mię ratowali, serce moje niech się złączy z wami: ale jeźliście mi na zdradzie za nieprzyjacioły mymi, gdyż ja nie mam nieprawości w rękach moich, niech widzi Bóg ojców naszych, a niech sądzi."
+        ]
+      },
+      {
+        "lines": [
+          "A duch odział Amasai, przedniejszego między trzydziestą, i rzekł: Twoiśmy, o Dawidzie, i z tobą, synu Isai: pokój, pokój tobie, i pokój pomocnikom twoim! Bo ciebie Bóg twój wspomaga. A tak przyjął je Dawid i poczynił je przełożonymi hufcu."
+        ]
+      },
+      {
+        "lines": [
+          "A z Manasse zbiegli do Dawida, kiedy ciągnął z Philistyny przeciw Saulowi, aby walczył: i nie potykał się z nimi; bo naradziwszy się książęta Philistyńskie odesłali go, mówiąc: Z niebezpieczeństwem głów naszych wróci się do pana swego Saula."
+        ]
+      },
+      {
+        "lines": [
+          "Gdy tedy wrócił się do Syceleg, zbiegli do niego z Manasse, Ednas i Jozabad i Jedyhel i Michael i Jozabad i Eliu i Salathi, przełożeni nad tysiącmi Manasse."
+        ]
+      },
+      {
+        "lines": [
+          "Ci pomagali Dawidowi przeciw łotrzykom; bo wszyscy byli mężowie mocni, i zostali hetmany w wojsku."
+        ]
+      },
+      {
+        "lines": [
+          "Lecz i na każdy dzień ściągali się do Dawida na pomoc jemu, aż wielki poczet był, jako wojsko Boże."
+        ]
+      },
+      {
+        "lines": [
+          "Ta téż jest liczba przedniejszych wojska, którzy przyszli do Dawida, gdy był w Hebron, aby przenieśli królestwo Saulowe do niego, według słowa Pańskiego."
+        ]
+      },
+      {
+        "lines": [
+          "Synów Juda noszących tarcze i kopije, sześć tysięcy i ośmset, gotowych ku potrzebie."
+        ]
+      },
+      {
+        "lines": [
+          "Z synów Symeon, mężów mocnych ku bitwie, siedm tysięcy i sto."
+        ]
+      },
+      {
+        "lines": [
+          "Z synów Lewi, cztery tysiące i sześćset."
+        ]
+      },
+      {
+        "lines": [
+          "Jojada téż, książę z pokolenia Aaron, a z nim trzy tysiące i siedmset."
+        ]
+      },
+      {
+        "lines": [
+          "Sadok téż, młodzieniec osobliwy, i dom ojca jego, książąt dwadzieścia i dwoje."
+        ]
+      },
+      {
+        "lines": [
+          "A z synów Benjamin, bratów Saulowych, trzy tysiące; bo wielka część ich jeszcze naśladowała domu Saulowego."
+        ]
+      },
+      {
+        "lines": [
+          "A z synów Ephraim, dwadzieścia tysięcy i ośmset, siłą dużych mężów, sławnych w rodziech ich."
+        ]
+      },
+      {
+        "lines": [
+          "A z połowice pokolenia Manasse, ośmnaście tysięcy, którzy każdy wedle imion swych przyjechali, aby Dawida królem uczynili."
+        ]
+      },
+      {
+        "lines": [
+          "Z synów téż Issachar, mężowie umiejętni, którzy znali każde czasy ku rozkazowaniu, coby czynić miał Izrael, książąt dwieście: a wszystek ostatek pokolenia rady ich naśladował."
+        ]
+      },
+      {
+        "lines": [
+          "A z Zabulon, którzy wychodzili na wojnę, i stawali w szyku opatrzeni orężem wojennym, pięćdziesiąt tysięcy przyszli na pomoc, z sercem nie dwoistem."
+        ]
+      },
+      {
+        "lines": [
+          "A z Nephthali książąt tysiąc, a z nimi uzbrojeni tarczą i kopiją trzydzieści i siedm tysięcy."
+        ]
+      },
+      {
+        "lines": [
+          "Z Dan téż gotowi ku bitwie dwadzieścia ośm tysięcy i sześćset."
+        ]
+      },
+      {
+        "lines": [
+          "A z Aser wychodzących na wojnę i na czele wyzywających czterdzieści tysięcy."
+        ]
+      },
+      {
+        "lines": [
+          "A z Za-Jordania z synów Ruben i z Gad i z połowice pokolenia Manasse, opatrzonych orężem wojennym, sto i dwadzieścia tysięcy."
+        ]
+      },
+      {
+        "lines": [
+          "Ci wszyscy mężowie waleczni, sprawni ku bitwie, sercem statecznem przyszli do Hebron, aby uczynili królem Dawida nad wszystkim Izraelem: lecz i wszyscy inni z Izraela jednego serca byli, aby Dawid był królem."
+        ]
+      },
+      {
+        "lines": [
+          "I byli tam u Dawida trzy dni, jedząc i pijąc; bo im byli nagotowali bracia ich."
+        ]
+      },
+      {
+        "lines": [
+          "Lecz i którzy blisko ich byli aż do Issachar i Zabulon i Nephthali, przynosili chleb na oślech i na wielbłądziech i na mulech i na wolech ku jedzeniu: mąkę, figi, rózynki, wino, oliwę, woły i barany wielkim dostatkiem; bo była radość w Izraelu."
+        ]
+      }
+    ],
+    [
+      {
+        "lines": [
+          "A Dawid wszedł w radę z hetmany i z rotmistrzami i ze wszystkimi książęty."
+        ]
+      },
+      {
+        "lines": [
+          "I rzekł do wszystkiego zgromadzenia Izraelskiego: Jeźli się wam podoba, a jeźli od Pana, Boga naszego, pochodzi mowa, którą mówię, roześlijmy do braci naszéj innéj po wszystkich krainach Izraelskich i do kapłanów i Lewitów, którzy mieszkają po przedmieściach miejskich, aby się do nas zgromadzili:"
+        ]
+      },
+      {
+        "lines": [
+          "I żebyśmy przeprowadzili skrzynię Boga naszego do nas; bośmy jéj nie szukali za dni Saulowych."
+        ]
+      },
+      {
+        "lines": [
+          "I odpowiedziało wszystko zgromadzenie, aby się tak stało; bo się mowa wszystkiemu ludowi była podobała."
+        ]
+      },
+      {
+        "lines": [
+          "Zgromadził tedy Dawid wszystkiego Izraela od Syhor Egipskiego, aż gdy wnidziesz do Emath, aby przyprowadził skrzynię Bożą z Karyathyarym."
+        ]
+      },
+      {
+        "lines": [
+          "I wstąpił Dawid i wszystek lud Izraelski na pagórek Karyathyarym, który jest w Juda, aby ztamtąd przyniósł skrzynię Pana Boga, siedzącego nad Cherubim, gdzie wzywano jest imię jego."
+        ]
+      },
+      {
+        "lines": [
+          "I wstawili skrzynię Bożą na wóz nowy z domu Abinadab: a Oza i brat jego prowadzili wóz."
+        ]
+      },
+      {
+        "lines": [
+          "Lecz Dawid i wszystek lud Izraelski grali przed Bogiem ze wszystkiéj mocy w pieśniach i w cytrach, w arfach i bębnach i cymbałach i trąbach."
+        ]
+      },
+      {
+        "lines": [
+          "A gdy przyszli na plac Chidon, ściągnął Oza rękę swą, aby zadzierżał skrzynię; bo wół skacząc trochę nachylił ją był."
+        ]
+      },
+      {
+        "lines": [
+          "Rozgniewał się tedy Pan na Ozę i zabił go dlatego, iż się dotknął skrzynie: i umarł tam przed Panem."
+        ]
+      },
+      {
+        "lines": [
+          "I zafrasował się Dawid, przeto że Pan rozdzielił Ozę: i nazwał ono miejsce Rozdzielenie Ozy aż do dnia tego."
+        ]
+      },
+      {
+        "lines": [
+          "I ulękł się Boga na on czas, mówiąc: Jakóż mogę do siebie wprowadzić skrzynię Bożą?"
+        ]
+      },
+      {
+        "lines": [
+          "I dla téj przyczyny nie przywiózł jéj do siebie, to jest, do miasta Dawid, ale obrócił do domu Obededom, Gethejczyka."
+        ]
+      },
+      {
+        "lines": [
+          "Mieszkała tedy skrzynia Boża w domu Obededom trzy miesiące. I błogosławił Pan domowi jego i wszystkiemu, co miał."
+        ]
+      }
+    ],
+    [
+      {
+        "lines": [
+          "Posłał téż Hiram, król Tyrski, posły do Dawida i drzewa cedrowe i rzemieślniki około ścian i drzewa, żeby mu dom budowali."
+        ]
+      },
+      {
+        "lines": [
+          "I poznał Dawid, iż go Pan utwierdził królem nad Izraelem, a iż królestwo jego było wywyższone nad ludem jego Izraelskim."
+        ]
+      },
+      {
+        "lines": [
+          "Pojął téż Dawid drugie żony w Jeruzalem i zrodził syny i córki."
+        ]
+      },
+      {
+        "lines": [
+          "A te imiona tych, którzy się mu urodzili w Jeruzalem: Samua i Sobad, Nathan i Salomon,"
+        ]
+      },
+      {
+        "lines": [
+          "Jebahar i Elisua i Eliphaleth,"
+        ]
+      },
+      {
+        "lines": [
+          "Noga téż i Napheg i Japhia,"
+        ]
+      },
+      {
+        "lines": [
+          "Elisama i Baaliada i Elipheleth."
+        ]
+      },
+      {
+        "lines": [
+          "A usłyszawszy Philistynowie, że pomazano Dawida królem nad wszystkim Izraelem, wyciągnęli wszyscy, aby go szukali. Co gdy usłyszał Dawid, wyszedł przeciwko nim."
+        ]
+      },
+      {
+        "lines": [
+          "Lecz Philistynowie przyciągnąwszy, rozpostarli się w dolinie Raphaim."
+        ]
+      },
+      {
+        "lines": [
+          "I radził się Dawid Pana, mówiąc: Mamli iść na Philistyny, a podaszli je w ręce moję? I odpowiedział mu Pan: Idź, a dam je w rękę twoję."
+        ]
+      },
+      {
+        "lines": [
+          "A gdy oni ciągnęli do Baalpharasym, poraził je tam Dawid, i rzekł: Rozerwał Bóg nieprzyjacioły moje przez rękę moję, jako się rozrywają wody: i dlatego nazwano imię miejsca onego Baalpharasym."
+        ]
+      },
+      {
+        "lines": [
+          "I zostawili tam bogi swe, które Dawid kazał popalić."
+        ]
+      },
+      {
+        "lines": [
+          "Drugi raz téż przypadli Philistynowie i rozpostarli się w dolinie."
+        ]
+      },
+      {
+        "lines": [
+          "I radził się zaś Dawid Boga, i rzekł mu Bóg: Nie ciągnij za nimi, odjedź od nich, i pociągniesz przeciwko nim naprzeciwko gruszkom."
+        ]
+      },
+      {
+        "lines": [
+          "A gdy usłyszysz szum idącego po wierzchu gruszek, tedy wynidziesz ku bitwie; bo wyszedł Bóg przed tobą, aby poraził wojska Philistyńskie."
+        ]
+      },
+      {
+        "lines": [
+          "Uczynił tedy Dawid, jako mu był Bóg rozkazał, i poraził wojska Philistyńskie od Gabaon aż do Gazer."
+        ]
+      },
+      {
+        "lines": [
+          "I rozsławiło się imię Dawidowe po wszystkich krainach, a Pan dał strach jego na wszystkie narody."
+        ]
+      }
+    ],
+    [
+      {
+        "lines": [
+          "Pobudował téż sobie domy w mieście Dawidowem, i zbudował miejsce skrzyni Bożéj i rozbił jéj namiot."
+        ]
+      },
+      {
+        "lines": [
+          "Tedy rzekł Dawid: Nie godzi się, żeby lada kto nosił skrzynię Bożą jedno Lewitowie, które obrał Pan, aby ją nosili i służyli mu aż na wieki."
+        ]
+      },
+      {
+        "lines": [
+          "I zebrał wszystek lud Izraelski do Jeruzalem, aby przyniesiono skrzynię Bożą na miejsce swe, które jéj był nagotował."
+        ]
+      },
+      {
+        "lines": [
+          "Syny téż Aaronowe i Lewity."
+        ]
+      },
+      {
+        "lines": [
+          "Z synów Kaath Uryel był książęciem, a braci jego sto dwadzieścia."
+        ]
+      },
+      {
+        "lines": [
+          "Z synów Merary: Asaja książęciem, a braci jego sto dwadzieścia."
+        ]
+      },
+      {
+        "lines": [
+          "Z synów Gerson: Joel książęciem, a braci jego sto trzydzieści."
+        ]
+      },
+      {
+        "lines": [
+          "Z synów Elisaphan: Semejas książęciem, a braci jego dwieście."
+        ]
+      },
+      {
+        "lines": [
+          "Z synów Hebron: Eliel książęciem, a braci jego ośmdziesiąt."
+        ]
+      },
+      {
+        "lines": [
+          "Z synów Ozyel: Aminadab książęciem, a braci jego sto dwanaście."
+        ]
+      },
+      {
+        "lines": [
+          "I wezwał Dawid Sadoka i Abjathara, kapłanów, i Lewitów Uryela, Asaje, Joela, Semeja, Eliela i Aminadaba:"
+        ]
+      },
+      {
+        "lines": [
+          "I rzekł do nich: Wy, którzyście książęta domów Lewitskich, poświęćcie się z bracią waszą i przynieście skrzynię Pana, Boga Izraelskiego, na miejsce, które jéj zgotowane jest:"
+        ]
+      },
+      {
+        "lines": [
+          "Aby, jako z przodku, (że was nie było), skarał nas Pan, tak się i teraz nie stało, gdybyśmy co niesłusznego czynili."
+        ]
+      },
+      {
+        "lines": [
+          "Poświęcili się tedy kapłani i Lewitowie, aby nieśli skrzynię Pana, Boga Izraelskiego."
+        ]
+      },
+      {
+        "lines": [
+          "I nieśli synowie Lewi skrzynię Bożą, jako był rozkazał Mojżesz, według słowa Pańskiego ramionami swemi na drążkach."
+        ]
+      },
+      {
+        "lines": [
+          "I rzekł Dawid książętom Lewitskim, aby postanowili z braci swéj gracze na instrumenciech muzyckich, to jest na arfach i na skrzypicach i cymbalech, aby się rozlegał na wysokości głos wesela."
+        ]
+      },
+      {
+        "lines": [
+          "I postanowili Lewity Heman, syna Joel, a z braci jego Asapha, syna Barachiaszowego: a z synów Merary, braci ich, Ethan, syna Kassajowego."
+        ]
+      },
+      {
+        "lines": [
+          "A z nimi bracią ich we wtórym rzędzie: Zacharyasza i Bena i Jazyela i Semiramotha i Jahiela i Aniego, Eliaba i Banajasza i Maasyasza i Mathathiasza i Eliphalu, i Mathseniasza i Obededom i Jehiel, odźwierne."
+        ]
+      },
+      {
+        "lines": [
+          "A gracze: Heman, Asaph i Etham, na cymbalech miedzianych brząkający."
+        ]
+      },
+      {
+        "lines": [
+          "A Zacharyasz i Jazyel i Semiramoth i Jahiel i Ani i Eliab i Maasyasz i Banajasz na arfach tajemnice grali."
+        ]
+      },
+      {
+        "lines": [
+          "A Mathathias i Eliphalu i Mathsenias i Obededom i Jehiel i Ozazyasz, na cytrach na oktawę grali zwycięzką."
+        ]
+      },
+      {
+        "lines": [
+          "Choneniasz lepak, książę Lewitów, był nad proroctwem, ku zaczynaniu pieśni; bo był bardzo mądry."
+        ]
+      },
+      {
+        "lines": [
+          "A Barachiasz i Elkana byli odźwiernymi skrzynie."
+        ]
+      },
+      {
+        "lines": [
+          "A Sebeniasz i Jozaphat i Nathanael i Amasaj i Zacharyasz i Banajasz i Eliezer kapłani trąbili w trąby przed skrzynią Bożą: a Obededom i Jehiasz byli odźwiernymi skrzynie."
+        ]
+      },
+      {
+        "lines": [
+          "A tak Dawid i wszyscy starsi Izraelscy i hetmani szli, aby przynieśli skrzynię przymierza Pańskiego z domu Obededom z radością."
+        ]
+      },
+      {
+        "lines": [
+          "A gdy Bóg wspomógł Lewity, którzy nieśli skrzynię przymierza Pańskiego, ofiarowano siedm byków i siedm baranów."
+        ]
+      },
+      {
+        "lines": [
+          "A Dawid był obleczon w szatę bisiorową, i wszyscy Lewitowie, którzy nieśli skrzynię, i śpiewacy i Choneniasz, przełożony nad proroctwem między śpiewaki, a Dawid był obleczony w Ephod lniany."
+        ]
+      },
+      {
+        "lines": [
+          "A wszystek Izrael prowadził skrzynię przymierza Pańskiego z weselem i z dźwiękiem kornetu i z trąbami i z cymbały i z arfami i z cytrami, grając."
+        ]
+      },
+      {
+        "lines": [
+          "A gdy przyszła skrzynia przymierza Pańskiego aż do miasta Dawidowego, Michol, córka Saulowa, wyglądając oknem, ujrzała króla Dawida skaczącego i grającego, i wzgardziła go w sercu swojem."
+        ]
+      }
+    ],
+    [
+      {
+        "lines": [
+          "Przynieśli tedy skrzynię Bożą i postawili ją w pośród namiotu, który jéj był Dawid rozbił: i ofiarowali całopalenia i zapokojne przed Bogiem."
+        ]
+      },
+      {
+        "lines": [
+          "A gdy dokończył Dawid ofiarować całopalenia i zapokojnych, błogosławił ludowi w imię Pańskie."
+        ]
+      },
+      {
+        "lines": [
+          "I rozdał wszystkim, od męża aż do niewiasty, każdemu bochen chleba i sztukę pieczeni wołowéj i białą mąkę w oliwie smażoną."
+        ]
+      },
+      {
+        "lines": [
+          "I postanowił przed skrzynią Pańską z Lewitów, którzy by służyli i wspominali sprawy jego i wielbili a chwalili Pana, Boga Izraelowego."
+        ]
+      },
+      {
+        "lines": [
+          "Asapha przedniejszego, a wtóregopo nim Zacharyasza: a Jahiela i Semiramotha i Jehiela i Mathathiasza i Eliaba i Banaja i Obededoma: Jehiela nad instrumentami arfy i nad skrzypicami, Asapha zasię, aby na cymbalech brząkał."
+        ]
+      },
+      {
+        "lines": [
+          "Banajas lepak i Jazyel kapłani, rodów, przynoście Panu chwałę i żeby ustawicznie trąbili przed skrzynią przymierza Pańskiego."
+        ]
+      },
+      {
+        "lines": [
+          "Onego dnia uczynił Dawid książęciem na wyznawanie Panu Asapha i bracią jego."
+        ]
+      },
+      {
+        "lines": [
+          "Wyznawajcie Panu i wzywajcie imienia jego, oznajmujcie między narody wynalazki jego."
+        ]
+      },
+      {
+        "lines": [
+          "Śpiewajcie mu i grajcie mu, a opowiadajcie wszystkie dziwy jego."
+        ]
+      },
+      {
+        "lines": [
+          "Chwalcie imię święte jego, niech się weseli serce szukających Pana."
+        ]
+      },
+      {
+        "lines": [
+          "Szukajcie Pana i mocy jego: szukajcie oblicza jego zawsze."
+        ]
+      },
+      {
+        "lines": [
+          "Wspominajcie dziwy jego, które czynił, cuda jego i sądy ust jego."
+        ]
+      },
+      {
+        "lines": [
+          "Nasienie Izraela, słudzy jego, synowie Jakóbowi, wybrani jego!"
+        ]
+      },
+      {
+        "lines": [
+          "On Pan, Bóg nasz: po wszystkiéj ziemi sądy jego."
+        ]
+      },
+      {
+        "lines": [
+          "Wspominajcie wiecznie przymierze jego: mowę, którą przykazał na tysiąc pokolenia:"
+        ]
+      },
+      {
+        "lines": [
+          "Którą uczynił z Abrahamem, i przysięgę jego z Izaakiem."
+        ]
+      },
+      {
+        "lines": [
+          "I postanowił ją Jakóbowi za przykazanie, a Izraelowi za przymierze wieczne."
+        ]
+      },
+      {
+        "lines": [
+          "Mówiąc: Tobie dam ziemię Chanaan, sznur dziedzictwa waszego."
+        ]
+      },
+      {
+        "lines": [
+          "Gdy ich była liczba mała, mali i obywatele jéj:"
+        ]
+      },
+      {
+        "lines": [
+          "I przeszli od narodu do narodu, a z królestwa do innego ludu:"
+        ]
+      },
+      {
+        "lines": [
+          "Nie dopuścił żadnemu potwarzać ich, ale karał dla nich króle."
+        ]
+      },
+      {
+        "lines": [
+          "Nie tykajcie pomazańców moich, a na proroki moje nie bądźcie złośliwymi."
+        ]
+      },
+      {
+        "lines": [
+          "Śpiewajcie Panu, wszystka ziemio, opowiadajcie ode dnia do dnia zbawienie jego."
+        ]
+      },
+      {
+        "lines": [
+          "Opowiadajcie między narody chwałę jego, między wszystkimi ludźmi dziwy jego."
+        ]
+      },
+      {
+        "lines": [
+          "Bo wielki Pan i bardzo chwalebny i straszliwy nade wszystkie bogi."
+        ]
+      },
+      {
+        "lines": [
+          "Wszyscy bowiem bogowie pogańscy bałwani: a Pan niebiosa uczynił."
+        ]
+      },
+      {
+        "lines": [
+          "Wyznanie i wielmożność przed nim: moc i wesele na miejscu jego."
+        ]
+      },
+      {
+        "lines": [
+          "Przynoście Panu, familie narodów, przynoście Panu chwałę i panowanie."
+        ]
+      },
+      {
+        "lines": [
+          "Dawajcie Panu chwałę, imieniowi jego podnieście ofiarę a przyjdźcie przed oblicze jego, i kłaniajcie się Panu w ozdobie świętéj."
+        ]
+      },
+      {
+        "lines": [
+          "Niech się wzruszy od oblicza jego wszystka ziemia; on bowiem utwierdził okrąg nieporuszony."
+        ]
+      },
+      {
+        "lines": [
+          "Niech się weselą niebiosa, a niech się raduje ziemia, i niech mówią w narodziech: Pan królował."
+        ]
+      },
+      {
+        "lines": [
+          "Niech zagrzmi morze i napełnienie jego: niech się rozweselą pola i wszystko, co jest na nich."
+        ]
+      },
+      {
+        "lines": [
+          "Tedy będą chwalić drzewa leśne przed Panem, iż przyszedł sądzić ziemię."
+        ]
+      },
+      {
+        "lines": [
+          "Wyznawajcie Panu; bo dobry, bo na wieki miłosierdzie jego."
+        ]
+      },
+      {
+        "lines": [
+          "A mówcie: Zbaw nas, Boże, zbawicielu nasz, i zgromadź nas i wybaw od narodów, abyśmy wyznawali świętemu imieniowi twemu i radowali się w pieśniach twoich."
+        ]
+      },
+      {
+        "lines": [
+          "Błogosławiony Pan, Bóg Izraelów, od wieku aż do wieku; i niech mówi wszystek lud: Amen, i pieśń Panu."
+        ]
+      },
+      {
+        "lines": [
+          "Zostawił tedy tam przed skrzynią przymierza Pańskiego Asapha i bracią jego, aby służyli przed obliczem skrzynie ustawicznie na każdy dzień i na przemiany swe."
+        ]
+      },
+      {
+        "lines": [
+          "Lecz Obededoma i bracią jego, sześćdziesiąt i ośm, i Obededoma, syna Idythun, i Hosę uczynił odźwiernymi."
+        ]
+      },
+      {
+        "lines": [
+          "A Sadoka kapłanem i bracią jego kapłany przed przybytkiem Pańskim na wyżynie, która była w Gabaon,"
+        ]
+      },
+      {
+        "lines": [
+          "Aby ofiarowali całopalenia Panu na ołtarzu całopalenia ustawicznie po ranu i w wieczór według wszystkiego, co napisano jest w zakonie Pańskim, który przykazał Izraelowi."
+        ]
+      },
+      {
+        "lines": [
+          "A po nim Hemana i Idythun i inne wybrane, każdego imieniem jego, aby wyznawali Panu, iż na wieki miłosierdzie jego."
+        ]
+      },
+      {
+        "lines": [
+          "Heman téż i Idythun, trąbiący na trąbiech, i grający na cymbalech i na wszelakich naczyniach muzyckich, na śpiewanie Bogu: a syny Idythun poczynił odźwiernymi."
+        ]
+      },
+      {
+        "lines": [
+          "I wrócił się wszystek lud do domu swego: i Dawid, aby téż błogosławił domowi swemu."
+        ]
+      }
+    ],
+    [
+      {
+        "lines": [
+          "A gdy mieszkał Dawid w domu swym, rzekł do Nathana proroka: Oto ja mieszkam w domu cedrowym, a skrzynia przymierza Pańskiego jest pod skórami."
+        ]
+      },
+      {
+        "lines": [
+          "I rzekł Nathan do Dawida: Uczyń wszystko, co jest w sercu twojem; albowiem Bóg jest z tobą."
+        ]
+      },
+      {
+        "lines": [
+          "Onéj tedy nocy stała się mowa Boża do Nathana, mówiąc:"
+        ]
+      },
+      {
+        "lines": [
+          "Idź a powiedz słudze memu Dawidowi: To mówi Pan: Nie będziesz ty mnie budował domu ku mieszkaniu."
+        ]
+      },
+      {
+        "lines": [
+          "Albowiemem nie mieszkał w domu od onego czasu, któregom wywiódł Izraela, aż do dnia tego, alem zawsze odmieniał miejsca przybytku: i w namieciem"
+        ]
+      },
+      {
+        "lines": [
+          "Mieszkał ze wszystkim Izraelem. Azam mówił aby jednemu z sędziów Izraelskich, (którymem był rozkazał, aby paśli lud mój) i rzekłem: Czemuście mi nie zbudowali domu cedrowego?"
+        ]
+      },
+      {
+        "lines": [
+          "Teraz tedy tak mówić będziesz do sługi mego Dawida: To mówi Pan zastępów: Jam ciebie wziął, gdyś po pastwiskach za trzodą chodził, abyś był wodzem ludu mego Izraelskiego."
+        ]
+      },
+      {
+        "lines": [
+          "I byłem z tobą, gdziekolwiekeś chodził, i wytraciłem wszystkie nieprzyjacioły przed tobą: i uczyniłem ci imię jako jednemu z wielkich, którzy są sławni na ziemi."
+        ]
+      },
+      {
+        "lines": [
+          "I dałem miejsce ludowi memu Izraelskiemu: będzie wszczepion, i będzie mieszkał na niem, a więcéj nie będzie poruszon, ani ich zetrą synowie niezbożni, jako na początku."
+        ]
+      },
+      {
+        "lines": [
+          "Ode dni, którychem dał sędzię ludowi memu Izraelskiemu i poniżyłem wszystkie nieprzyjacioły twoje. A tak ci oznajmuję, iż tobie Pan dom zbuduje."
+        ]
+      },
+      {
+        "lines": [
+          "A gdy wypełnisz dni twoje, że pójdziesz do ojców twoich, wzbudzę nasienie twoje po tobie, które będzie z synów twoich, i utwierdzę królestwo jego."
+        ]
+      },
+      {
+        "lines": [
+          "Ten mi zbuduje dom, i utwierdzę stolicę jego aż na wieki."
+        ]
+      },
+      {
+        "lines": [
+          "Ja mu będę ojcem, a on mi będzie synem: a miłosierdzia mego nie odejmę od niego, jakom odjął od tego, który był przed tobą."
+        ]
+      },
+      {
+        "lines": [
+          "I postanowię go w domu moim i w królestwie moim aż na wieki: a stolica jego trwała będzie na wieki."
+        ]
+      },
+      {
+        "lines": [
+          "Według tych wszystkich słów i według wszystkiego widzenia tego mówił Nathan do Dawida."
+        ]
+      },
+      {
+        "lines": [
+          "A gdy przyszedł król Dawid i siadł przed Panem, rzekł: Któżem ja jest, Panie Boże, i co za dom mój, żeś mi dał takie rzeczy?"
+        ]
+      },
+      {
+        "lines": [
+          "Ale i to zdało się mało przed oczyma twemi, przetóżeś mówił o domie sługi twego téż na przyszły czas: i uczyniłeś mię znamienitym nad wszystkie ludzie, Panie Boże."
+        ]
+      },
+      {
+        "lines": [
+          "Cóż więcéj może przydać Dawid, gdyżeś tak uwielbił sługę twego i poznałeś go?"
+        ]
+      },
+      {
+        "lines": [
+          "Panie, dla sługi twego według serca twego uczyniłeś wszystkę tę wielmożność i chciałeś, aby znajome były te wszystkie wielkie rzeczy."
+        ]
+      },
+      {
+        "lines": [
+          "Panie, niemasz podobnego tobie i niemasz innego Boga oprócz ciebie, ze wszystkich, o którycheśmy słyszeli uszyma naszemi."
+        ]
+      },
+      {
+        "lines": [
+          "Bo któryż inny jest, jako lud twój Izraelski, naród jeden na ziemi, do którego chodził Bóg, aby wybawił i uczynił sobie ludem, i wielkością swoją i strachami wyrzucił narody przed obliczem jego, który był z Egiptu wyzwolił?"
+        ]
+      },
+      {
+        "lines": [
+          "I położyłeś lud twój Izraelski sobie za lud aż na wieki: a ty, Panie, zostałeś Bogiem jego."
+        ]
+      },
+      {
+        "lines": [
+          "Teraz tedy, Panie, mowa, którąś powiedział słudze twemu i o domie jego, niech będzie utwierdzona na wieki, a uczyń, jakoś rzekł."
+        ]
+      },
+      {
+        "lines": [
+          "A imię twoje niechaj trwa i niech będzie uwielbione aż na wieki, i niech mówią: Pan zastępów, Bóg Izraelów, a dom Dawida, sługi jego, trwający przed nim."
+        ]
+      },
+      {
+        "lines": [
+          "Ty bowiem, Panie, Boże mój, odkryłeś ucho sługi twego, żebyś mu dom zbudował: i przetóż nalazł sługa twój ufanie, żeby się modlił przed tobą."
+        ]
+      },
+      {
+        "lines": [
+          "Teraz tedy, Panie, tyś jest Bóg, i mówiłeś do sługi twego tak wielkie dobrodziejstwa."
+        ]
+      },
+      {
+        "lines": [
+          "I począłeś błogosławić domowi sługi twego, aby był zawżdy przed tobą; bo, gdy ty Panie błogosławisz, będzie błogosławion na wieki."
+        ]
+      }
+    ],
+    [
+      {
+        "lines": [
+          "I stało się potem, że poraził Dawid Philistyny i poniżył je i wziął Geth i córki jego z ręki Philistynów."
+        ]
+      },
+      {
+        "lines": [
+          "I poraził Moab, i stali się Moabitowie niewolniki Dawidowymi, dawając mu dary."
+        ]
+      },
+      {
+        "lines": [
+          "Tego czasu poraził Dawid téż Adarezer, króla Soba, krainy Emath, gdy wyjechał, aby rozszerzył państwo swoje aż do rzeki Euphrates."
+        ]
+      },
+      {
+        "lines": [
+          "Wziął tedy Dawid tysiąc poczwornych jego i siedm tysięcy jezdnych i dwadzieścia tysięcy mężów pieszych, i poderznął żyły wszystkich koni wozowych, wyjąwszy sto poczwornych, które sobie zachował."
+        ]
+      },
+      {
+        "lines": [
+          "Nadjechał i Syryjczyk z Damaszku, aby ratował Adarezera, króla Soba: lecz i tego poraził Dawid dwadzieścia i dwa tysięcy mężów."
+        ]
+      },
+      {
+        "lines": [
+          "I osadził żołnierze w Damaszku, aby mu téż Syrya służyła i dary dawała. I wspomagał go Pan we wszystkiem, do czego się był obrócił."
+        ]
+      },
+      {
+        "lines": [
+          "Pobrał téż Dawid sajdaki złote, które mieli słudzy Adarezerowi, i przyniósł je do Jeruzalem."
+        ]
+      },
+      {
+        "lines": [
+          "Ale i z Thebath i z Chun, miast Adarezerowych, miedzi bardzo wiele, z któréj uczynił Salomon morze miedziane i słupy i naczynie miedziane."
+        ]
+      },
+      {
+        "lines": [
+          "Co gdy usłyszał Thou, król Emath, to jest, że Dawid poraził wszystko wojsko Adarezera, króla Soba,"
+        ]
+      },
+      {
+        "lines": [
+          "Posłał Adorama, syna swego, do króla Dawida, aby prosił od niego pokoju i poradował się z nim, że poraził i zwojował Adarezera; bo Thou był nieprzyjacielem Adarezerowym."
+        ]
+      },
+      {
+        "lines": [
+          "Lecz i wszystkie naczynia złote i śrebrne i miedziane poświęcił Dawid król Panu, ze śrebrem i złotem, które był pobrał ze wszech narodów, tak z Idumei i z Moab i synów Ammon, jako z Philistynów i z Amalekitów."
+        ]
+      },
+      {
+        "lines": [
+          "Abisai zaś, syn Sarwii, poraził Edom w dolinie Żup solnych ośmnaście tysięcy."
+        ]
+      },
+      {
+        "lines": [
+          "I osadził Edom żołnierzem, aby Idumea służyła Dawidowi: i zachował Pan Dawida we wszem, do czego się obrócił."
+        ]
+      },
+      {
+        "lines": [
+          "Królował tedy Dawid nade wszystkim Izraelem i czynił sąd i sprawiedliwość wszystkiemu ludowi swemu."
+        ]
+      },
+      {
+        "lines": [
+          "A Joab, syn Sarwii, był nad wojskiem, a Jozaphat, syn Ahilud, był kanclerzem."
+        ]
+      },
+      {
+        "lines": [
+          "A Sadok, syn Achitob, i Ahimelech, syn Abjathar, kapłani, a Susa pisarzem."
+        ]
+      },
+      {
+        "lines": [
+          "Banajas téż, syn Jojady, nad hufcami Cerethy i Phelety: a synowie Dawidowi pierwsi przy ręce królewskiéj."
+        ]
+      }
+    ],
+    [
+      {
+        "lines": [
+          "I przydało się, że umarł Naas, król synów Ammon, i królował syn jego miasto niego."
+        ]
+      },
+      {
+        "lines": [
+          "I rzekł Dawid: Uczynię miłosierdzie nad Hanonem, synem Naas; bo mi ojciec jego łaskę pokazał. I posłał Dawid posły, aby go cieszyli z śmierci ojca jego: którzy gdy przyjechali do ziemie synów Ammon, aby cieszyli Hanona,"
+        ]
+      },
+      {
+        "lines": [
+          "Rzekły książęta synów Ammon do Hanona: Mniemasz ty podobno, żeby Dawid dla poczciwości przeciw ojcu twemu posłał, coby cię cieszyli? nie baczysz, że dlatego, aby wyszpiegowali i wypatrzyli i wyśledzili ziemię twoję, przyjechali do ciebie słudzy jego?"
+        ]
+      },
+      {
+        "lines": [
+          "Przeto Hanon obłysił i ogolił sługi Dawidowe, i pourzynał szaty ich od zadu aż do nóg i puścił je."
+        ]
+      },
+      {
+        "lines": [
+          "Którzy gdy odjechali i z tem wskazali do Dawida, posłał przeciwko im; (bo byli wielką zelżywość podjęli), i rozkazał, aby mieszkali w Jerychu, ażby urosła broda ich, a tedy żeby się wrócili."
+        ]
+      },
+      {
+        "lines": [
+          "A widząc synowie Ammon, że krzywdę uczynili Dawidowi, tak Hanon, jako i inny lud, posłali tysiąc talentów śrebra, aby sobie najęli z Mezopotamii i z Syryi Maacha, i z Soba wozy i jezdne."
+        ]
+      },
+      {
+        "lines": [
+          "I najęli dwa i trzydzieści tysięcy wozów i króla Maacha z ludem jego. Którzy przyciągnąwszy, położyli się obozem przeciwko Medaba: synowie téż Ammon zebrawszy się z miast swoich, wyciągnęli na wojnę."
+        ]
+      },
+      {
+        "lines": [
+          "Co gdy usłyszał Dawid, posłał Joaba i wszystko wojsko mężów mocnych."
+        ]
+      },
+      {
+        "lines": [
+          "A wyszedłszy synowie Ammon, zszykowali się u bramy miejskiéj: a królowie, którzy mu na pomoc przyjechali, osobno w polu stanęli."
+        ]
+      },
+      {
+        "lines": [
+          "Joab tedy bacząc, że miał na się wojnę i z przodku i z tyłu, wybrał męże najmocniejsze ze wszystkiego Izraela i udał się przeciw Syryjczykowi."
+        ]
+      },
+      {
+        "lines": [
+          "A ostatek ludu dał pod rękę Abisai, brata swego, i udali się przeciw synom Ammon."
+        ]
+      },
+      {
+        "lines": [
+          "I rzekł: Jeźliby mię przemagał Syryjczyk, dasz mi ratunek: a jeźli ciebie przemagać będą synowie Ammon, będęć na pomoc."
+        ]
+      },
+      {
+        "lines": [
+          "Zmacniaj się, a mężnie sobie poczynajmy o lud nasz i o miasta Boga naszego: a Pan uczyni, co w oczach jego dobre jest."
+        ]
+      },
+      {
+        "lines": [
+          "Ruszył się tedy Joab i lud, który był z nim przeciwko Syryjczykowi ku bitwie, i w tył je obrócił."
+        ]
+      },
+      {
+        "lines": [
+          "A synowie Ammonowi ujrzawszy, że tył podał Syryjczyk, uciekli téż sami przed Abisai, bratem jego, i wpadli do miasta: a Joab się téż wrócił do Jeruzalem."
+        ]
+      },
+      {
+        "lines": [
+          "A widząc Syryjczyk, iż upadł przed Izraelem, wyprawił posły i przywiódł Syryjczyka, który był za rzeką, a Sophach, hetman żołnierstwa Adarezer, był wodzem ich."
+        ]
+      },
+      {
+        "lines": [
+          "Co gdy dano znać Dawidowi, zebrał wszystkiego Izraela i przeprawił się przez Jordan i przypadł na nie i zszykował się przeciwko im, a oni przeciw niemu walczyli."
+        ]
+      },
+      {
+        "lines": [
+          "I uciekł Syryjczyk przed Izraelem, i pobił Dawid Syryjczyków siedm tysięcy wozów i czterdzieści tysięcy piechoty, i Sophacha, hetmana wojska."
+        ]
+      },
+      {
+        "lines": [
+          "A widząc słudzy Adarezer, iż byli od Izraela zwyciężeni, zbiegli do Dawida i służyli mu. I nie chciała więcéj Syrya dawać pomocy synom Ammon."
+        ]
+      }
+    ],
+    [
+      {
+        "lines": [
+          "I stało się po roku o tym czasie, gdy królowie zwykli wyjeżdżać na wojnę, zebrał Joab wojsko i co mocniejsze rycerstwo i spustoszył ziemię synów Ammon i ciągnął daléj i obległ Rabba: lecz Dawid mieszkał w Jeruzalem, gdy Joab zburzył Rabba i skaził ją."
+        ]
+      },
+      {
+        "lines": [
+          "I wziął Dawid koronę Melchom z głowy jego i nalazł w niéj talent złota i kamienie bardzo drogie i uczynił sobie z niéj koronę, korzyści téż miasta wziął bardzo wiele."
+        ]
+      },
+      {
+        "lines": [
+          "A lud, który w nim był, wywiódł i kazał po nich włóczyć wózki młodziebne i sanie i wozy żelazne, tak że je rozsiekano i potarto. Tak uczynił Dawid wszystkim miastom synów Ammon, i wrócił się ze wszystkim ludem swym do Jeruzalem."
+        ]
+      },
+      {
+        "lines": [
+          "Potem zaczęła się wojna w Gazer przeciw Philistynom, na któréj poraził Sobochaj Husathczyk, Saphaja, z narodu Raphaim, i poniżył je."
+        ]
+      },
+      {
+        "lines": [
+          "Była téż druga wojna przeciw Philistynom, na któréj zabił Bogdan, syn Lasu, Bethlehemczyk, brata Goliatha Gethejczyka, którego drzewo oszczepu było jako nawój tkacki."
+        ]
+      },
+      {
+        "lines": [
+          "Ale i druga wojna przypadła w Geth, na któréj był człowiek bardzo długi, mający po sześci palców, to jest wespół dwadzieścia i czterzy: który téż był z pokolenia Rapha zrodzony."
+        ]
+      },
+      {
+        "lines": [
+          "Ten bluźnił Izraela: i zabił go Jonathan, syn Sammaa, brata Dawidowego. Ci są synowie Rapha w Geth, którzy upadli od ręki Dawidowéj i sług jego."
+        ]
+      }
+    ],
+    [
+      {
+        "lines": [
+          "A szatan powstał na Izraela i podwiódł Dawida, żeby policzył Izraela."
+        ]
+      },
+      {
+        "lines": [
+          "I rzekł Dawid do Joaba i do przełożonych nad ludem: Idźcie a obliczcie Izraela od Bersabee aż do Dan, a przynieście mi liczbę, żebych wiedział."
+        ]
+      },
+      {
+        "lines": [
+          "I odpowiedział Joab: Niech przysporzy Pan ludu swego stokroć więcéj niźli go jest: aza nie wszyscy, panie mój, królu, są słudzy twoi? przeczże się tego dowiaduje pan mój, coby za grzech było poczytano Izraelowi?"
+        ]
+      },
+      {
+        "lines": [
+          "Ale słowo królewskie więcéj przemogło, i wyszedł Joab i obszedł wszystkiego Izraela i wrócił się do Jeruzalem."
+        ]
+      },
+      {
+        "lines": [
+          "I dał Dawidowi liczbę tych, które był obszedł: i nalazła się wszystka liczba Izraela tysiąc tysięcy i sto tysięcy mężów, dobywających miecza, a z Juda czterysta i siedmdziesiąt tysięcy waleczników."
+        ]
+      },
+      {
+        "lines": [
+          "Bo Lewi i Benjamina nie liczył; przeto iż Joab przez dzięki czynił rozkazanie królewskie."
+        ]
+      },
+      {
+        "lines": [
+          "I nie podobało się Bogu, co było rozkazano: i skarał Izraela."
+        ]
+      },
+      {
+        "lines": [
+          "I rzekł Dawid do Boga: Zgrzeszyłem wielce, żem to uczynił: proszę, oddal nieprawość sługi twego; bomci głupie uczynił."
+        ]
+      },
+      {
+        "lines": [
+          "I rzekł Pan do Gada, widzącego Dawidowego, mówiąc:"
+        ]
+      },
+      {
+        "lines": [
+          "Idź a mów do Dawida i rzecz mu: To mówi Pan: Ze trzech rzeczy dajęć obierać: obierz jedno, które będziesz chciał, i uczynięć."
+        ]
+      },
+      {
+        "lines": [
+          "I przyszedłszy Gad do Dawida rzekł mu: To mówi Pan: Obierz, co chcesz:"
+        ]
+      },
+      {
+        "lines": [
+          "Albo głód przez trzy lata, albo przez trzy miesiące uciekać przed nieprzyjacioły twymi a nie módz ujść miecza ich, albo że przez trzy dni miecz Pański i mór będzie w ziemi, i Aniół Pański zabijać we wszystkich granicach Izraelskich: a tak teraz obacz, co mam odpowiedzieć temu, który mię posłał."
+        ]
+      },
+      {
+        "lines": [
+          "I rzekł Dawid do Gad: Ze wszech stron ucisk mię ciśnie, ale mi lepiéj wpaść w ręce Pańskie; bo mnogie są miłosierdzia jego, niźli w ręce człowiecze."
+        ]
+      },
+      {
+        "lines": [
+          "Przepuścił tedy Pan mór na Izraela, i poległo z Izraela siedmdziesiąt tysięcy mężów."
+        ]
+      },
+      {
+        "lines": [
+          "Posłał téż Anioła do Jeruzalem, aby je wytracił: a gdy je wytracił, ujrzał Pan i zlitował się nad wielkością złego i rozkazał Aniołowi, który wytracał: Dosyć już, niech przestanie ręka twoja. A Aniół Pański stał podle bojewiska Ornan, Jebuzejczyka."
+        ]
+      },
+      {
+        "lines": [
+          "I podniósłszy Dawid oczy swe, ujrzał Anioła Pańskiego stojącego między niebem a ziemią, a dobyty miecz w ręce jego i obrócony na Jeruzalem. I padli, tak sam jako starsi obleczeni we włosiennicę, twarzą na ziemię."
+        ]
+      },
+      {
+        "lines": [
+          "I rzekł Dawid do Boga: Azam nie ja jest, którym rozkazał, aby lud policzono? Ja, którym zgrzeszył, ja, którym źle uczynił: ta trzoda co zawinęła? Panie, Boże mój, niech się obróci ręka twoja na mię i na dom ojca mego, a lud twój niech tracon nie będzie."
+        ]
+      },
+      {
+        "lines": [
+          "A Aniół Pański przykazał Gadowi, aby rzekł Dawidowi, żeby wstąpił i zbudował ołtarz Panu Bogu na bojewisku Ornan, Jebuzejczyka."
+        ]
+      },
+      {
+        "lines": [
+          "Wstąpił tedy Dawid według mowy Gad, którą mu mówił imieniem Pańskiem."
+        ]
+      },
+      {
+        "lines": [
+          "Lecz Ornan gdy wejrzał w górę i ujrzał Anioła i czteréj synowie jego z nim, skryli się; bo na ten czas młócił na bojewisku pszenicę."
+        ]
+      },
+      {
+        "lines": [
+          "A tak gdy szedł Dawid do Ornan, ujrzał go Ornan i wyszedł przeciw jemu z bojewiska i pokłonił mu się twarzą do ziemie."
+        ]
+      },
+      {
+        "lines": [
+          "I rzekł mu Dawid: Daj mi plac bojewiska twego, abych zbudował na nim ołtarz Panu: tak żebyś wziął śrebra, za co stoi, i żeby ustała plaga od ludu."
+        ]
+      },
+      {
+        "lines": [
+          "I rzekł Ornan do Dawida: Weźmij, a niech uczyni pan mój, król, cokolwiek mu się podoba: ale i woły daję na całopalenie i wózki na drwa i pszenicę na ofiarę: wszystko z chęcią dam."
+        ]
+      },
+      {
+        "lines": [
+          "I rzekł mu król Dawid: Nie będzie tak, ale dam śrebro, za co stoi; bo tobie brać nie mam, i tak ofiarować Panu całopalenie darowne."
+        ]
+      },
+      {
+        "lines": [
+          "Dał tedy Dawid Ornan za miejsce syklów złota sześćset wagi sprawiedliwéj."
+        ]
+      },
+      {
+        "lines": [
+          "I zbudował tam ołtarz Panu i ofiarował całopalenie i zapokojne i wzywał Pana, i wysłuchał go w ogniu z nieba na ołtarz całopalenia."
+        ]
+      },
+      {
+        "lines": [
+          "I rozkazał Pan Aniołowi, i obrócił miecz swój w pochwy."
+        ]
+      },
+      {
+        "lines": [
+          "Natychmiast tedy widząc Dawid, że go wysłuchał Pan na bojewisku Ornan, Jebuzejczyka, ofiarował tam ofiary."
+        ]
+      },
+      {
+        "lines": [
+          "A przybytek Pański, który był sprawił Mojżesz na puszczy, i ołtarz całopalenia na on czas był na wyżynie Gabaon."
+        ]
+      },
+      {
+        "lines": [
+          "I nie mógł Dawid iść do ołtarza, aby tam prosił Boga, zbytnim bowiem był strachem przestraszony, widząc miecz Anioła Pańskiego."
+        ]
+      }
+    ],
+    [
+      {
+        "lines": [
+          "I rzekł Dawid: To jest dom Boży, i to ołtarz na całopalenie Izraelowi."
+        ]
+      },
+      {
+        "lines": [
+          "I przykazał, aby zgromadzeni byli wszyscy nowonawróceni z ziemie Izraelskiéj, i postanowił z nich kamienniki na łamanie kamieni i ciosanie, aby był budowany dom Boży."
+        ]
+      },
+      {
+        "lines": [
+          "Żelaza téż bardzo wiele na gwoździe do drzwi i na spuszczanie i na spajanie nagotował Dawid i miedzi wagę niezliczoną."
+        ]
+      },
+      {
+        "lines": [
+          "Drzewa téż cedrowe nie mogły być oszacowane, których Sydończycy i Tyryjczycy nawieźli byli do Dawida."
+        ]
+      },
+      {
+        "lines": [
+          "I rzekł Dawid: Salomon, syn mój, jest dziecię maluczkie i kochane, a dom, który chcę, aby zbudowany był Panu, taki ma być, żeby był po wszech ziemiach sławny: a tak nagotuję mu potrzeby. I dlatego przed śmiercią swą nagotował wszystkie nakłady."
+        ]
+      },
+      {
+        "lines": [
+          "I zawołał Salomona, syna swego, i przykazał mu, aby zbudował dom Panu, Bogu Izraelowemu."
+        ]
+      },
+      {
+        "lines": [
+          "I rzekł Dawid do Salomona: Synu mój, była wola moja, zbudować dom imieniowi Pana, Boga mego."
+        ]
+      },
+      {
+        "lines": [
+          "Ale stała sie mowa Pańska do mnie, mówiąc: Rozlałeś wiele krwie i walczyłeś wiele walek, nie będziesz mógł budować domu imieniowi memu, tak wiele krwie rozlawszy przedemną."
+        ]
+      },
+      {
+        "lines": [
+          "Syn, który się tobie narodzi, będzie mąż bardzo spokojny; bo go uspokoję ode wszech nieprzyjaciół jego wokoło: i dla téj przyczyny będzie zwan Spokojny: i dam pokój i odpoczynienie w Izraelu po wszystkie dni jego."
+        ]
+      },
+      {
+        "lines": [
+          "On zbuduje dom imieniowi memu i on mi będzie za syna, a ja mu będę za ojca, i utwierdzę stolicę królestwa jego nad Izraelem na wieki."
+        ]
+      },
+      {
+        "lines": [
+          "Teraz tedy, synu mój, niech Pan będzie z tobą, i niech ci się szczęści, i zbuduj dom Panu, Bogu twemu, jako mówił o tobie."
+        ]
+      },
+      {
+        "lines": [
+          "Niech ci téż Pan da roztropność i zmysł, abyś mógł rządzić Izraela, i strzedz zakonu Pana, Boga twego."
+        ]
+      },
+      {
+        "lines": [
+          "Albowiem tedy będziesz mógł postąpić, jeźli będziesz strzegł przykazań i sądów, które przykazał Pan Mojżeszowi, aby nauczył Izraela. Zmacniajże się, a czyń mężnie, nie bój się, ani się lękaj."
+        ]
+      },
+      {
+        "lines": [
+          "Oto ja w ubóstwie mojem nagotowałem nakłady na dom Pański, złota talentów sto tysięcy, a śrebra tysiąc tysięcy talentów: a miedzi i żelaza wagi niemasz; bo wielkość przechodzi liczbę: drzewa i kamienia przygotowałem na wszystkie nakłady."
+        ]
+      },
+      {
+        "lines": [
+          "Masz téż rzemieślników bardzo wiele, kamienników i murarzów i rzemieślników około drzewa i wszelkich rzemiosł, do czynienia dzieła bardzo roztropych:"
+        ]
+      },
+      {
+        "lines": [
+          "Ze złota, ze śrebra i z miedzi i z żelaza, któremu niemasz liczby. A tak wstań a czyń, a będzie Pan z tobą."
+        ]
+      },
+      {
+        "lines": [
+          "Przykazał téż Dawid wszystkim książętom Izraelskim, aby pomagali Salomonowi, synowi jego, mówiąc:"
+        ]
+      },
+      {
+        "lines": [
+          "Widzicie, iż Pan, Bóg wasz, jest z wami, i dał wam odpoczynek wokoło i dał wszystkie nieprzyjacioły wasze w ręce wasze, i poddana jest ziemia przed Panem i przed ludem jego."
+        ]
+      },
+      {
+        "lines": [
+          "Podajcież tedy serca wasze i dusze wasze, abyście szukali Pana, Boga waszego: a wstańcie i budujcie świątnicę Panu Bogu, aby wniesiona była skrzynia przymierza Pańskiego i naczynia Panu poświęcone do domu, który się buduje imieniowi Pańskiemu."
+        ]
+      }
+    ],
+    [
+      {
+        "lines": [
+          "Dawid tedy stary i pełen dni, postanowił królem Salomona, syna swego, nad Izraelem."
+        ]
+      },
+      {
+        "lines": [
+          "I zgromadził wszystkie książęta Izraelskie i kapłany i Lewity."
+        ]
+      },
+      {
+        "lines": [
+          "I policzono Lewity od trzydzieści lat i wyżéj: i nalazło się ich trzydzieści i ośm tysięcy mężów."
+        ]
+      },
+      {
+        "lines": [
+          "Z tych wybrano i rozłożono na posługę domu Pańskiego dwadzieścia i cztery tysiące: a przełożonych i sędziów sześć tysięcy."
+        ]
+      },
+      {
+        "lines": [
+          "A odźwiernych cztery tysiące, i także wiele muzyków, grających Panu na instrumenciech, które był nasprawiał ku graniu."
+        ]
+      },
+      {
+        "lines": [
+          "I rozdzielił je Dawid na odmiany synów Lewi, to jest, Gerson i Kaath i Merary."
+        ]
+      },
+      {
+        "lines": [
+          "Synowie Gerson: Leedan i Semei."
+        ]
+      },
+      {
+        "lines": [
+          "Synowie Leedan: przedniejszy Jahiel, i Zethan i Joel, trzéj."
+        ]
+      },
+      {
+        "lines": [
+          "Synowie Semei: Salomith i Hosyel i Aran, trzéj: ci przedniejsi familii Leedan."
+        ]
+      },
+      {
+        "lines": [
+          "A synowie Semejowi: Leheth, Zyza, Jaus, Barya: ci synowie Semei czteréj."
+        ]
+      },
+      {
+        "lines": [
+          "I był Leheth pierwszy, Zyza wtóry: lecz Jaus i Barya nie mieli wiele synów, i przetóż w jednéj familii i w jednym domu byli policzeni."
+        ]
+      },
+      {
+        "lines": [
+          "Synowie Kaath: Amram i Isaar, Hebron i Ozyel, czteréj."
+        ]
+      },
+      {
+        "lines": [
+          "Synowie Amram: Aaron i Mojżesz. I odłączony jest Aaron, aby służył w świętem świętych, sam i synowie jego na wieki, a żeby palił kadzenie Panu, według obyczaju swego, a błogosławił imieniowi jego na wieki."
+        ]
+      },
+      {
+        "lines": [
+          "Mojżesza téż, męża Bożego, synowie policzeni są w pokoleniu Lewi."
+        ]
+      },
+      {
+        "lines": [
+          "Synowie Mojżeszowi: Gerson, i Eliezer."
+        ]
+      },
+      {
+        "lines": [
+          "Synowie Gerson: Subuel pierwszy."
+        ]
+      },
+      {
+        "lines": [
+          "A synowie Eliezerowi byli: Rohobia pierwszy: i nie miał Eliezer innych synów; ale synowie Rohobia rozmnożyli się wielce."
+        ]
+      },
+      {
+        "lines": [
+          "Synowie Isaar: Salomith pierwszy."
+        ]
+      },
+      {
+        "lines": [
+          "Synowie Hebron: Jeryaw pierwszy, Amaryasz wtóry, Jahazyel trzeci, Jekmaam czwarty."
+        ]
+      },
+      {
+        "lines": [
+          "Synowie Ozyel: Micha pierwszy, Jesya wtóry."
+        ]
+      },
+      {
+        "lines": [
+          "Synowie Merary: Moholi i Musy. Synowie Moholi: Eleazar i Cys."
+        ]
+      },
+      {
+        "lines": [
+          "A umarł Eleazar i nie miał synów, ale córki: i pojęli je synowie Cys, bracia ich."
+        ]
+      },
+      {
+        "lines": [
+          "Synowie Musy: Moholi i Eder i Jerymoth, trzéj."
+        ]
+      },
+      {
+        "lines": [
+          "Ci synowie Lewi w rodach i domiech swych, książęta na przemiany, i liczby głów każdego z osobna, którzy odprawowali roboty służby domu Pańskiego, ode dwudziestu lat i wyżéj."
+        ]
+      },
+      {
+        "lines": [
+          "Mówił bowiem Dawid: Dał Pan Bóg odpoczynienie Izraelowi, ludu swemu, i mieszkanie w Jeruzalem aż na wieki."
+        ]
+      },
+      {
+        "lines": [
+          "A nie będzie urząd Lewitów, żeby więcéj nosili przybytek i wszystko naczynie jego ku posługowaniu."
+        ]
+      },
+      {
+        "lines": [
+          "Według rozkazania téż Dawidowego pośledniego będzie brana liczba synów Lewi ode dwudziestu lat i wyżéj."
+        ]
+      },
+      {
+        "lines": [
+          "I będą pod ręką synów Aaronowych na posługę domu Pańskiego, w sieniach i w gmachach i na miejscu oczyszczania i w świątnicy i we wszystkich robotach służby kościoła Pańskiego."
+        ]
+      },
+      {
+        "lines": [
+          "A kapłani nad chlebem pokładnym i nad obiatą z białéj mąki, i około kreplów przaśnych i około panewek i około pieczenia, i nad wszelką wagą i miarą."
+        ]
+      },
+      {
+        "lines": [
+          "A Lewitowie żeby stali rano ku wyznawaniu i śpiewaniu Panu, także téż ku wieczorowi."
+        ]
+      },
+      {
+        "lines": [
+          "Tak przy ofiarowaniu całopalenia Pańskiego, jako i w Soboty i nowie księżyców i w insze uroczyste święta, według liczby i Ceremonii każdéj rzeczy ustawicznie przed Panem."
+        ]
+      },
+      {
+        "lines": [
+          "A żeby strzegli zachowania przybytku przymierza i obyczaju świątnice i zachowania synów Aaronowych, braci swéj, aby służyli w domu Pańskim."
+        ]
+      }
+    ],
+    [
+      {
+        "lines": [
+          "A synowie Aaronowi tym sposobem rozdzieleni byli: Synowie Aaronowi: Nadab i Abiu i Eleazar i Ithamar."
+        ]
+      },
+      {
+        "lines": [
+          "A Nadab i Abiu umarli przed ojcem swym bez potomstwa: i odprawował kapłański urząd Eleazar i Ithamar."
+        ]
+      },
+      {
+        "lines": [
+          "I podzielił je Dawid, to jest Sadoka z synów Eleazarowych, i Ahimelecha z synów Ithamarowych według przemian ich i posługi."
+        ]
+      },
+      {
+        "lines": [
+          "I nalazło się daleko więcéj synów Eleazarowych w mężach czelniejszych niźli synów Ithamarowych. I rozdzielił im, to jest synom Eleazarowym, książąt wedle domów szesnaście: a synom Ithamarowym wedle familii i domów ich ośm."
+        ]
+      },
+      {
+        "lines": [
+          "I podzielił obie familie między sobą losami; bo były książęta świątnice i książęta Boży, tak z synów Eleazarowych, jako i z synów Ithamarowych."
+        ]
+      },
+      {
+        "lines": [
+          "I rozpisał je Semejas, syn Nathanaelów, pisarz Lewit, przed królem i książęty i Sadokiem kapłanem i Ahimelechem, synem Abjatharowym, książęty téż domów kapłańskich i Lewitskich: jeden dom, który był nad innymi, Eleazarowi, a drugi dom, który miał inne pod sobą, Ithamarowi."
+        ]
+      },
+      {
+        "lines": [
+          "I wyszedł los pierwszy Jojaryb, wtóry Jedei,"
+        ]
+      },
+      {
+        "lines": [
+          "Trzeci Harym, czwarty Seorym,"
+        ]
+      },
+      {
+        "lines": [
+          "Piąty Melchia, szósty Maiman,"
+        ]
+      },
+      {
+        "lines": [
+          "Siódmy Akkos, ósmy Abia,"
+        ]
+      },
+      {
+        "lines": [
+          "Dziewiąty Jesua, dziesiąty Sechenia,"
+        ]
+      },
+      {
+        "lines": [
+          "Jedenasty Eliasyb, dwunasty Jacym,"
+        ]
+      },
+      {
+        "lines": [
+          "Trzynasty Hoppha, czternasty Isbaab,"
+        ]
+      },
+      {
+        "lines": [
+          "Piętnasty Belga, szesnasty Emmer,"
+        ]
+      },
+      {
+        "lines": [
+          "Siedmnasty Hezyr, ośmnasty Aphses,"
+        ]
+      },
+      {
+        "lines": [
+          "Dziewiętnasty Pheteja, dwudziesty Hezechiel,"
+        ]
+      },
+      {
+        "lines": [
+          "Dwudziesty pierwszy Jachin, dwudziesty wtóry Gamul,"
+        ]
+      },
+      {
+        "lines": [
+          "Dwudziesty trzeci Dalajau, dwudziesty czwarty Maazjau."
+        ]
+      },
+      {
+        "lines": [
+          "Te przemiany ich, według służby ich, aby wchodzili do domu Pańskiego, i według obyczaju swego, pod ręką Aarona, ojca ich, jako był rozkazał Pan, Bóg Izraelów."
+        ]
+      },
+      {
+        "lines": [
+          "A z synów Lewi, którzy byli pozostali: z synów Amram był Subael: a z synów Subael, Jehedeja."
+        ]
+      },
+      {
+        "lines": [
+          "Z synów zaś Rohobasza przedniejszy Jesyasz."
+        ]
+      },
+      {
+        "lines": [
+          "A Isaarów syn Salemoth, a syn Salemothów Jahath:"
+        ]
+      },
+      {
+        "lines": [
+          "A syn jego Jeryau pierwszy, Amaryasz wtóry, Jahazyel trzeci, Jekmaan czwarty."
+        ]
+      },
+      {
+        "lines": [
+          "Syn Ozyel Micha, syn Micha Samir."
+        ]
+      },
+      {
+        "lines": [
+          "Brat Micha Jesya: a syn Jesyaszów: Zacharyasz."
+        ]
+      },
+      {
+        "lines": [
+          "Synowie Merary: Moholi i Musy. Syn Ozyau Benno."
+        ]
+      },
+      {
+        "lines": [
+          "Synowie téż Merary: Ozyau i Soam i Zachur i Hebry."
+        ]
+      },
+      {
+        "lines": [
+          "A syn Moholi: Eleazar, który nie miał synów."
+        ]
+      },
+      {
+        "lines": [
+          "A syn Cys, Jerameel."
+        ]
+      },
+      {
+        "lines": [
+          "Synowie Musy: Moholi, Eder i Jerymoth. Ci synowie Lewi według domów familii ich."
+        ]
+      },
+      {
+        "lines": [
+          "I ci téż puścili losy naprzeciw bratom swym, synom Aaronowym, przed Dawidem królem i Sadokiem i Ahimelechem, i książęty domów kapłańskich i Lewitskich: tak większy jako i mniejszy, wszystkie los równie dzielił."
+        ]
+      }
+    ],
+    [
+      {
+        "lines": [
+          "Dawid tedy i urzędnicy wojenni odłączyli na posługowanie syny Asaph i Heman i Idythun, którzyby prorokowali, na cytrach i na arfach i na cymbalech, według liczby swojéj poruczonemu sobie urzędowi służąc."
+        ]
+      },
+      {
+        "lines": [
+          "Z synów Asaph: Zachur i Józeph i Nathania i Asarela, synowie Asaph, pod ręką Asaph prorokującego przy królu."
+        ]
+      },
+      {
+        "lines": [
+          "A Idythun: synowie Idythun: Godoliasz, Sory, Jesejasz i Hasabiasz i Mathathiasz, sześć pod ręką ojca ich Idythun, który na cytrze prorokował nad wyznającymi i chwalącymi Pana."
+        ]
+      },
+      {
+        "lines": [
+          "Heman téż: synowie Heman: Bokcyasz, Mathaniasz, Ozyel, Subuel i Jerymoth, Hananiasz, Hanani, Eliatha, Geddelthi i Romemthiezer i Jesbakaza, Mellothy, Othir, Mahazyoth."
+        ]
+      },
+      {
+        "lines": [
+          "Ci wszyscy synowie Heman, widzącego królewskiego w rzeczach Bożych, aby wywyższał róg: i dał Bóg Hemanowi synów czternaście i trzy córki."
+        ]
+      },
+      {
+        "lines": [
+          "Wszyscy pod ręką ojca ich rozdzieleni byli ku śpiewaniu w kościele Pańskim, na cymbalech i na arfach i na cytrach ku posługom domu Pańskiego przy królu, to jest: Asaph i Idythun i Heman."
+        ]
+      },
+      {
+        "lines": [
+          "A było ich pocztu z bracią ich, którzy uczyli pieśni Pańskiéj, wszyscy mistrzowie, dwieście ośmdziesiąt i ośm."
+        ]
+      },
+      {
+        "lines": [
+          "I miotali losy na przemiany swoje, za równo tak większy jako i mniejszy, uczony równo i nieuczony."
+        ]
+      },
+      {
+        "lines": [
+          "I wyszedł pierwszy los Józeph, który był od Asapha: wtóry Godoliaszowi i synom jego i braci jego dwunaście."
+        ]
+      },
+      {
+        "lines": [
+          "Trzeci Zachur, synom i braci jego dwunaście."
+        ]
+      },
+      {
+        "lines": [
+          "Czwarty Isary, synom i braci jego dwunaście."
+        ]
+      },
+      {
+        "lines": [
+          "Piąty Nathaniaszowi, synom i braci jego dwunaście."
+        ]
+      },
+      {
+        "lines": [
+          "Szósty Bokcyaszowi, synom i braci jego dwunaście."
+        ]
+      },
+      {
+        "lines": [
+          "Siódmy Izraelowi, synom i braci jego dwunaście."
+        ]
+      },
+      {
+        "lines": [
+          "Ósmy Jesejaszowi, synom i braci jego dwunaście."
+        ]
+      },
+      {
+        "lines": [
+          "Dziewiąty Mathaniaszowi, synom i braci jego dwunaście."
+        ]
+      },
+      {
+        "lines": [
+          "Dziesiąty Semejaszowi, synom i braci jego dwunaście."
+        ]
+      },
+      {
+        "lines": [
+          "Jedenasty Asarelowi, synom i braci jego dwunaście."
+        ]
+      },
+      {
+        "lines": [
+          "Dwunasty Hasabiaszowi, synom i braci jego dwunaście."
+        ]
+      },
+      {
+        "lines": [
+          "Trzecinasty Subuelowi, synom i braci jego dwunaście."
+        ]
+      },
+      {
+        "lines": [
+          "Czternasty Mathathiaszowi, synom i braci jego dwunaście."
+        ]
+      },
+      {
+        "lines": [
+          "Piętnasty Jerymoth, synom i braci jego dwunaście."
+        ]
+      },
+      {
+        "lines": [
+          "Szesnasty Hananiaszowi, synom i braci jego dwunaście."
+        ]
+      },
+      {
+        "lines": [
+          "Siedmnasty Jesbakazowi, synom i braci jego dwunaście."
+        ]
+      },
+      {
+        "lines": [
+          "Ośmnasty Hananiaszowi, synom i braci jego dwunaście."
+        ]
+      },
+      {
+        "lines": [
+          "Dziewiętnasty Mellothy, synom i braci jego dwunaście."
+        ]
+      },
+      {
+        "lines": [
+          "Dwudziesty Eliatha, synom i braci jego dwunaście."
+        ]
+      },
+      {
+        "lines": [
+          "Dwudziesty i pierwszy Othir, synom i braci jego dwunaście."
+        ]
+      },
+      {
+        "lines": [
+          "Dwudziesty i wtóry Geddelthi, synom i braci jego dwunaście."
+        ]
+      },
+      {
+        "lines": [
+          "Dwudziesty i trzeci Mahazyoth, synom i braci jego dwunaście."
+        ]
+      },
+      {
+        "lines": [
+          "Dwudziesty i czwarty Romemthiezer, synom i braci jego dwunaście."
+        ]
+      }
+    ],
+    [
+      {
+        "lines": [
+          "A rozdziały wrotnych z Korytów: Meselimia, syn Kore, z synów Asaph."
+        ]
+      },
+      {
+        "lines": [
+          "Synowie Meselimiasza: Zacharyasz pierworodny, Jadyhel wtóry, Zabadyasz trzeci, Jathanael czwarty."
+        ]
+      },
+      {
+        "lines": [
+          "Elam piąty, Johanan szósty, Elioenaj siódmy."
+        ]
+      },
+      {
+        "lines": [
+          "A synowie Obededom: Semejas pierworodny, Jozabad wtóry, Joaha trzeci, Zachar czwarty, Nathanael piąty."
+        ]
+      },
+      {
+        "lines": [
+          "Ammiel szósty, Issachar siódmy, Phollathy ósmy; bo mu Pan błogosławił."
+        ]
+      },
+      {
+        "lines": [
+          "A Semei, synowi jego, narodzili się synowie przełożeni domów swych; bo byli mężowie bardzo mocni."
+        ]
+      },
+      {
+        "lines": [
+          "Synowie tedy Semejasza: Othni i Raphael i Obed, Elzabad: bracia jego, mężowie bardzo mocni: Eliu téż i Samachiasz."
+        ]
+      },
+      {
+        "lines": [
+          "Ci wszyscy z synów Obededom, sami i synowie i bracia ich, bardzo mocni ku posługowaniu, sześćdziesiąt i dwa z Obededom."
+        ]
+      },
+      {
+        "lines": [
+          "A synowie Meselimiasza i bracia ich bardzo duży, ośmnaście."
+        ]
+      },
+      {
+        "lines": [
+          "A od Hosa, to jest z synów Merary: Semry czelniejszy; (bo nie miał pierworodnego, a przeto uczynił go ojciec jego przedniejszym.)"
+        ]
+      },
+      {
+        "lines": [
+          "Helkiasz wtóry, Tabeliasz trzeci, Zacharyasz czwarty. Ci wszyscy synowie i bracia Hose, trzynaście."
+        ]
+      },
+      {
+        "lines": [
+          "Ci są rozdzieleni na odźwierne, aby zawsze przełożeni nad strażą, jako i bracia ich służyli w domu Pańskim."
+        ]
+      },
+      {
+        "lines": [
+          "Puszczono tedy losy za równo, i małym i wielkim, według domów ich, do każdéj bramy."
+        ]
+      },
+      {
+        "lines": [
+          "Padł tedy los wschodni Selemiaszowi. A Zacharyaszowi, synowi jego, mężowi bardzo mądremu i uczonemu, losem się dostała północna strona."
+        ]
+      },
+      {
+        "lines": [
+          "Obededomowi lepak i synom jego na południe, na któréj stronie domu była rada starszych."
+        ]
+      },
+      {
+        "lines": [
+          "Sephim i Hosa na zachód, podle bramy, która wiedzie ku drodze wstępowania:"
+        ]
+      },
+      {
+        "lines": [
+          "Straż przeciw straży. A na wschód Lewitów sześć: a na północy czteréj na dzień: na południe także czteréj na dzień: gdzie była rada, dwaj a dwaj."
+        ]
+      },
+      {
+        "lines": [
+          "W komorach téż odźwiernych na zachód słońca czteréj na drodze, a po dwu w komorach."
+        ]
+      },
+      {
+        "lines": [
+          "Teć są rozdziały odźwiernych synów Kore i Merary."
+        ]
+      },
+      {
+        "lines": [
+          "A Achiasz był nad skarbami domu Bożego i naczyniem świętych."
+        ]
+      },
+      {
+        "lines": [
+          "Synowie Ledan, syna Gersonni: z Ledana przedniejsi domów, Ledan i Gersonni, Jehiel."
+        ]
+      },
+      {
+        "lines": [
+          "Synowie Jehieli: Zathan i Joel, brat jego, nad skarby domu Pańskiego."
+        ]
+      },
+      {
+        "lines": [
+          "Z Amramitów i z Isaarytów i z Hebronitów i z Ozyelitów."
+        ]
+      },
+      {
+        "lines": [
+          "A Subuel, syn Gerson, syna Mojżeszowego przełożonym nad skarby."
+        ]
+      },
+      {
+        "lines": [
+          "Bracia téż jego Eleezer, którego syn Rahabia, a tego syn Isajasz, i tego syn Joram, tego téż syn Zechry, i tego syn Selemith."
+        ]
+      },
+      {
+        "lines": [
+          "Ten Selemith i bracia jego nad skarby świętych, które poświęcił król Dawid i książęta domów i tysiącznicy i setnicy i hetmani wojska:"
+        ]
+      },
+      {
+        "lines": [
+          "Z wojen i z korzyści bitew, które byli poświęcili na poprawę i sprzęt kościoła Pańskiego."
+        ]
+      },
+      {
+        "lines": [
+          "A to wszystko poświęcił Samuel widzący i Saul, syn Cys, i Abner, syn Ner, i Joab, syn Sarwii: wszyscy, którzy je byli poświęcili przez rękę Selemitha i braci jego."
+        ]
+      },
+      {
+        "lines": [
+          "A nad Isaarytami był przełożony Choneniasz i synowie jego ku sprawom znadworza nad Izraelem, aby je nauczali i sądzili."
+        ]
+      },
+      {
+        "lines": [
+          "Z Hebronitów lepak Hasabiasz i bracia jego, mężowie bardzo mocni, tysiąc i siedmset przełożeni byli nad Izraelem za Jordanem na zachód słońca, we wszystkich sprawach Pańskich i ku posłudze królewskiéj."
+        ]
+      },
+      {
+        "lines": [
+          "A Hebronitów przedniejszy był Jerya według domów i rodzin ich."
+        ]
+      },
+      {
+        "lines": [
+          "Czterdziestego roku królestwa Dawidowego policzono je, i naleziono mężów bardzo mocnych w Jazer Galaad,"
+        ]
+      },
+      {
+        "lines": [
+          "Braci téż jego lat dłuższych, dwa tysiące i siedmset przełożonych domów. I postawił je Dawid król nad Rubenitczyki i Gadczyki i nad połowicą pokolenia Manasse, ku wszelkiéj posłudze Bożéj i królewskiéj."
+        ]
+      }
+    ],
+    [
+      {
+        "lines": [
+          "A synowie Izraelowi według liczby ich, przedniejsi z domów, tysiącznicy i setnicy i przełożeni, którzy służyli królowi według hufów swoich, wchodzący i wychodzący na każdy miesiąc przez rok, każdy z nich przełożon był nad cztery i dwadzieścia tysięcy."
+        ]
+      },
+      {
+        "lines": [
+          "Nad pierwszym hufem pierwszego miesiąca przełożony był Jesboam, syn Zabdyel, a pod nim dwadzieścia i cztery tysiące."
+        ]
+      },
+      {
+        "lines": [
+          "Z synów Phares, hetman wszystkich hetmanów, w wojsku miesiąca pierwszego."
+        ]
+      },
+      {
+        "lines": [
+          "Wtórego miesiąca trzymał huf Dudya Ahohitczyk, a po nim drugi imieniem Macelloth, który rządził część wojska dwudziestu i czterech tysięcy."
+        ]
+      },
+      {
+        "lines": [
+          "Hetman téż trzeciego hufu miesiąca trzeciego był Banajas, syn Jojady kapłana: a w dziale jego dwadzieścia cztery tysiące."
+        ]
+      },
+      {
+        "lines": [
+          "Tenci jest Banajas najmocniejszy między trzydziestą i nad trzydziestą: a nad hufem jego był przełożony Amizabad, syn jego."
+        ]
+      },
+      {
+        "lines": [
+          "Czwarty, miesiąca czwartego, Azahel, brat Joabów, i Zabadyasz, syn jego, po nim: a w hufie jego dwadzieścia cztery tysiące."
+        ]
+      },
+      {
+        "lines": [
+          "Piąty, miesiąca piątego, hetman Samaoth, Jezerytczyk; a w hufie jego dwadzieścia cztery tysiące."
+        ]
+      },
+      {
+        "lines": [
+          "Szósty, miesiąca szóstego, Hira, syn Accys, Thekuitczyk: a w hufie jego cztery dwadzieścia tysięcy."
+        ]
+      },
+      {
+        "lines": [
+          "Siódmy, miesiąca siódmego, Helles, Phallonitczyk z synów Ephraim: a w hufie jego cztery dwadzieścia tysięcy."
+        ]
+      },
+      {
+        "lines": [
+          "Ósmy, miesiąca ósmego, Sobochaj, Husathczyk, z rodu Zarahi: a w hufie jego cztery dwadzieścia tysięcy."
+        ]
+      },
+      {
+        "lines": [
+          "Dziewiąty, miesiąca dziewiątego, Abiezer, Anathothczyk, z synów Jemini: a w hufie jego cztery dwadzieścia tysięcy."
+        ]
+      },
+      {
+        "lines": [
+          "Dziesiąty, miesiąca dziesiątego, Maraj, i ten Netophatczyk, z rodu Zarahi: a w hufie jego cztery dwadzieścia tysięcy."
+        ]
+      },
+      {
+        "lines": [
+          "Jedenasty, miesiąca jedenastego, Banajas, Pharatończyk, z synów Ephraim: a w hufie jego dwadzieścia cztery tysiące."
+        ]
+      },
+      {
+        "lines": [
+          "Dwunasty, miesiąca dwunastego, Holdaj, Netophatczyk, z rodu Gothoniel: a w hufie jego cztery dwadzieścia tysięcy."
+        ]
+      },
+      {
+        "lines": [
+          "A nad pokoleńmi Izraelowemi przełożeni byli: na Rubenity książę Eliezer, syn Zechry: nad Symeonity książę Saphatyas, syn Maacha."
+        ]
+      },
+      {
+        "lines": [
+          "Nad Lewitami Hasabias, syn Kamuel: nad Aaronitami Sadok."
+        ]
+      },
+      {
+        "lines": [
+          "Nad Judą Eliu, brat Dawidów: nad Issachar Amry, syn Michael."
+        ]
+      },
+      {
+        "lines": [
+          "Nad Zabulonitami Jesmajas, syn Abdyaszów: nad Nephthalitami Jerymoth syn Ozyel."
+        ]
+      },
+      {
+        "lines": [
+          "Nad syny Ephraim Ozee, syn Ozazyu: nad połowicą pokolenia Manasse Joel, syn Phadajasza."
+        ]
+      },
+      {
+        "lines": [
+          "A nad połowicą pokolenia Manasse w Galaad Jaddo, syn Zacharyaszów: a nad Benjaminowem Jasyel, syn Abnerów."
+        ]
+      },
+      {
+        "lines": [
+          "A nad Dan Ezryhel, syn Jeroham. Ci książęta synów Izraelowych."
+        ]
+      },
+      {
+        "lines": [
+          "A nie chciał Dawid liczyć ich ode dwudziestu lat niżéj, iż był rzekł Pan, że miał rozmnożyć Izraela jako gwiazdy niebieskie."
+        ]
+      },
+      {
+        "lines": [
+          "Joab, syn Sarwii, począł był liczyć, i nie dokonał: że dlatego przypadł był gniew Boży na Izraela: a przetóż nie wwiedziono liczby tych, które było popisano, w Kroniki Dawida króla."
+        ]
+      },
+      {
+        "lines": [
+          "Nad skarby zaś królewskimi był Azmoth, syn Adyelów: a nad tymi skarby, które były w mieściech i w wsiach i w zamkach, był Jonathan, syn Ozyów."
+        ]
+      },
+      {
+        "lines": [
+          "A nad robotami wiejskiemi i nad oraczmi, którzy sprawowali ziemię, był urzędnikiem Ezry, syn Chelub."
+        ]
+      },
+      {
+        "lines": [
+          "I nad sprawcami winnic Semejas, Romathczyk: a nad piwnicami wina Zabdyas, Aphonitczyk."
+        ]
+      },
+      {
+        "lines": [
+          "Bo nad oliwnicami i nad figami, które po polu były, Balanan, Gederczyk, a nad komorami oliwy Joas."
+        ]
+      },
+      {
+        "lines": [
+          "A nad bydłem, które paszono w Saron, przełożonym był Setraj, Sarończyk, a nad woły po dolinach Saphath, syn Adli."
+        ]
+      },
+      {
+        "lines": [
+          "Nad wielbłądy lepak Ubil, Ismaelczyk: a nad osłami Jadyas, Moronathczyk."
+        ]
+      },
+      {
+        "lines": [
+          "Nad owcami téż Jazyz, Agarczyk. Ci wszyscy byli urzędnicy nad majętnością króla Dawida."
+        ]
+      },
+      {
+        "lines": [
+          "A Jonathan lepak, stryj Dawidów, radnym panem, mąż mądry i uczony: ten i Jahiel, syn Hachamoni, byli z synmi królewskimi."
+        ]
+      },
+      {
+        "lines": [
+          "Achitophel téż radny pan królewski i Chusai, Arachitczyk, przyjaciel królewski."
+        ]
+      },
+      {
+        "lines": [
+          "Po Achitophelu był Jojada, syn Banajów, i Abjathar. A hetmanem wojska królewskiego był Joab."
+        ]
+      }
+    ],
+    [
+      {
+        "lines": [
+          "Zwołał tedy Dawid wszystkie książęta Izraelskie, przełożone nad pokoleńmi i przełożone nad hufami, którzy służyli królowi: tysiączniki téż i setniki i przełożone nad majętnością i nad osiadłością królewską, i syny swe z rzezańcami, i możne i co mężniejsze wszystkie w wojsku, do Jeruzalem."
+        ]
+      },
+      {
+        "lines": [
+          "A wstawszy król i stanąwszy rzekł: Posłuchajcie mię, bracia moi a ludu mój: Myśliłem, abym zbudował dom, w którymby odpoczywała skrzynia przymierza Pańskiego i podnóżek Boga naszego, i zgotowałem wszystko na budowanie."
+        ]
+      },
+      {
+        "lines": [
+          "Ale mi Bóg rzekł: Nie będziesz budował domu imieniowi memu, przeto iżeś mąż waleczny i rozlewałeś krew."
+        ]
+      },
+      {
+        "lines": [
+          "Ale mię obrał Pan, Bóg Izraelów, ze wszystkiego domu ojca mego, abych był królem nad Izraelem na wieki; bo z pokolenia Judowego obrał książęta, a z domu Judowego dom ojca mego, a z synów ojca mego podobało mu się, aby mię obrał królem nade wszystkim Izraelem."
+        ]
+      },
+      {
+        "lines": [
+          "Ale i z synów moich; (bo mi dał Pan wiele synów), obrał Salomona, syna mego, aby siedział na stolicy królestwa Pańskiego nad Izraelem."
+        ]
+      },
+      {
+        "lines": [
+          "I rzekł mi: Salomon, syn twój, zbuduje dom mój i sieni moje; bom tego sobie obrał za syna a ja mu będę za ojca."
+        ]
+      },
+      {
+        "lines": [
+          "I umocnię królestwo jego aż na wieki, jeźli będzie trwał w pełnieniu przykazania mego i sądów moich, tak jako i dziś."
+        ]
+      },
+      {
+        "lines": [
+          "Teraz tedy przede wszystkiem zgromadzeniem Izraelskiem, gdzie słyszy Bóg nasz: Strzeżcie a szukajcie wszystkich przykazań Pana, Boga naszego, abyście posiedli ziemię dobrą i zostawili ją po sobie synom waszym aż na wieki."
+        ]
+      },
+      {
+        "lines": [
+          "A ty, Salomonie, synu mój, znaj Boga ojca twego, a służ mu sercem doskonałem i umysłem dobrowolnym; bo wszelakie serca przegląda Pan i wszystkie myśli serc rozumie. Jeźli go szukać będziesz, najdziesz: ale jeźli go opuścisz, odrzuci cię na wieki."
+        ]
+      },
+      {
+        "lines": [
+          "Teraz tedy, ponieważ cię obrał Pan, abyś zbudował dom świątnice, zmacniaj się a wykonaj."
+        ]
+      },
+      {
+        "lines": [
+          "A Dawid dał Salomonowi, synowi swemu, opisanie przysionka i kościoła i komór i sale i pokojów wnętrznych i domu ubłagalnice."
+        ]
+      },
+      {
+        "lines": [
+          "I nadto, wszystkich, które był umyślił, sieni i gmachów wokoło, na skarby domu Pańskiego i na skarby świętych."
+        ]
+      },
+      {
+        "lines": [
+          "I na rozdziały kapłanów i Lewitów, na wszystkie dzieła domu Pańskiego i na wszystkie naczynia służby kościoła Pańskiego."
+        ]
+      },
+      {
+        "lines": [
+          "Złota pod wagą na każde naczynie do służby: śrebra téż wagę według rozmaitości naczynia i robót."
+        ]
+      },
+      {
+        "lines": [
+          "Ale i na lichtarze złote i na lampy ich złoto według miary każdego lichtarza i lamp: także i na lichtarze śrebrne i na lampy ich, według rozmaitéj miary wagę śrebra oddał."
+        ]
+      },
+      {
+        "lines": [
+          "Dał téż złota na stoły wykładania chleba, według różności stołów: także téż śrebro na drugie stoły śrebrne."
+        ]
+      },
+      {
+        "lines": [
+          "Na widełki téż i czasze i kadzidlnice ze złota szczerego i na lewki złote, według miary wagę podzielił na lewka i lewka: także téż i na lwy śrebrne różną wagę śrebra oddzielił."
+        ]
+      },
+      {
+        "lines": [
+          "A na ołtarz, na którym palą kadzidło, dał szczere złoto, aby z niego uczyniono podobieństwo wozu Cherubów, rozciągających skrzydła i zasłaniających skrzynię przymierza Pańskiego."
+        ]
+      },
+      {
+        "lines": [
+          "Wszystko to, prawi, przyszło spisano ręką Pańską do mnie, abych wyrozumiał wszystkę robotę wizerunku."
+        ]
+      },
+      {
+        "lines": [
+          "Rzekł téż Dawid Salomonowi, synowi swemu: Czyń mężnie a zmacniaj się i działaj; nie bój się i nie lękaj się; bo Pan, Bóg mój, z tobą będzie i nie opuści cię ani ostawi, aż dokonasz wszystkiéj roboty służby domu Pańskiego."
+        ]
+      },
+      {
+        "lines": [
+          "Oto rozdziały kapłanów i Lewitów do wszelkiéj służby domu Pańskiego stoją przy tobie i gotowi są, i umieją tak książęta jako lud czynić wszystkie przykazania twoje."
+        ]
+      }
+    ],
+    [
+      {
+        "lines": [
+          "I mówił król Dawid do wszystkiego zgromadzenia: Salomona, syna mego jedynego, Bóg obrał, jeszcze dziecięciem i młodziuchnym; bo jest wielkie dzieło; nie człowiekowi bowiem gotuje się mieszkanie, ale Bogu."
+        ]
+      },
+      {
+        "lines": [
+          "A jam ze wszystkich sił moich nagotował nakłady na dom Boga mego. Złoto na naczynie złote, a śrebro na śrebrne, miedź na miedziane, żelazo na żelazne, drzewo na drzewiane, i kamienie onychiny i jakoby alabastrowe i rozmaitych maści i wszelaki kamień drogi, i białego marmuru dostatek wielki."
+        ]
+      },
+      {
+        "lines": [
+          "A nadto, com ofiarował do domu Boga mego z zdobyczy mojéj, złoto i śrebro dałem na kościół Boga mego, oprócz tego, com nagotował na dom święty."
+        ]
+      },
+      {
+        "lines": [
+          "Trzy tysiące talentów złota ze złota Ophir, a siedm tysięcy talentów śrebra najczystszego na pozłocenie ścian kościelnych."
+        ]
+      },
+      {
+        "lines": [
+          "I gdziekolwiek złota jest potrzeba, ze złota, a gdziekolwiek śrebra potrzeba, ze śrebra niech się roboty odprawują przez ręce rzemieślników: a jeźli kto dobrowolnie co ofiaruje, niechaj dziś napełni rękę swoję i ofiaruje, co chce, Panu."
+        ]
+      },
+      {
+        "lines": [
+          "Obiecały tedy książęta domów i przedni pokoleń Izraelskich i tysiącznicy i setnicy i przełożeni majętności królewskich."
+        ]
+      },
+      {
+        "lines": [
+          "I dali na robotę domu Bożego złota talentów pięć tysięcy, i dziesięć tysięcy czerwonych złotych, śrebra talentów dziesięć tysięcy, a miedzi talentów ośmnaście tysięcy i żelaza talentów sto tysięcy."
+        ]
+      },
+      {
+        "lines": [
+          "I u kogokolwiek się nalazło kamienie, dali do skarbu domu Pańskiego, przez ręce Jahiela, Gersończyka."
+        ]
+      },
+      {
+        "lines": [
+          "I weselił się lud, gdy śluby dobrowolnie ślubowali; bo całem sercem ofiarowali je Panu: ale i król Dawid weselił się weselem wielkiem."
+        ]
+      },
+      {
+        "lines": [
+          "I błogosławił Panu przede wszystkiem zebraniem i mówił: Błogosławionyś jest Panie, Boże Izraela, ojca naszego, od wieku do wieku."
+        ]
+      },
+      {
+        "lines": [
+          "Twoja jest, Panie, wielmożność i moc i sława i zwycięstwo, i tobie chwała; bo wszystko, co jest na niebie i na ziemi, twoje jest: twoje, Panie, królestwo, i tyś jest nade wszystkiemi książęty."
+        ]
+      },
+      {
+        "lines": [
+          "Twoje są bogactwa i twoja jest sława: ty panujesz nad wszystkimi, w ręce twojéj moc i możność, w ręce twojéj wielkość i rozkazowanie wszystkich."
+        ]
+      },
+      {
+        "lines": [
+          "Teraz tedy, Boże nasz, wyznawamy tobie i chwalimy imię twoje sławne."
+        ]
+      },
+      {
+        "lines": [
+          "Cóżem ja i co jest lud mój, żebyśmyć mogli to wszystko obiecować? twoje jest wszystko, a cośmy z ręki twéj wzięli, daliśmy tobie."
+        ]
+      },
+      {
+        "lines": [
+          "Bośmy goście przed tobą i przychodniowie, jako i wszyscy ojcowie nasi: dni nasze jako cień na ziemi, a niemasz żadnego przedłużenia."
+        ]
+      },
+      {
+        "lines": [
+          "Panie, Boże nasz, wszystek ten dostatek, któryśmy zgotowali na budowanie domu imieniowi twemu świętemu, jest z ręki twojéj, i twoje jest wszystko."
+        ]
+      },
+      {
+        "lines": [
+          "Wiem, Boże mój, że serc doświadczasz i szczerość miłujesz: przetóż i ja w szczerości serca mego ochotniem ofiarował to wszystko, i twój lud, który się tu nalazł, widziałem z wielkiem weselem ofiarujący tobie dary."
+        ]
+      },
+      {
+        "lines": [
+          "Panie, Boże Abrahama i Izaaka i Izraela, ojców naszych, zachowajże na wieki tę wolą serca ich, a niech zawżdy ta ich myśl trwa ku czci twojéj."
+        ]
+      },
+      {
+        "lines": [
+          "Salomonowi téż, synowi memu, daj serce doskonałe, aby strzegł przykazania twego, świadectw twych i Ceremonii twoich, i czynił wszystko i zbudował dom, na którym nakłady zgotował."
+        ]
+      },
+      {
+        "lines": [
+          "I przykazał Dawid wszystkiemu zgromadzeniu: Błogosławcie Panu, Bogu naszemu. I błogosławiło wszystko zgromadzenie Panu, Bogu ojców swych, i nachylili się i pokłonili się Bogu a potem królowi."
+        ]
+      },
+      {
+        "lines": [
+          "I ofiarowali ofiary Panu: a całopalenia ofiarowali nazajutrz, byków tysiąc, baranów tysiąc, jagniąt tysiąc, z mokremi ofiarami ich i ze wszystkim obrzędem hojnie na wszystkiego Izraela."
+        ]
+      },
+      {
+        "lines": [
+          "I jedli i pili przed Panem onego dnia z wielkiem weselem. I pomazali po wtóre Salomona, syna Dawidowego. A pomazali go Panu, aby był książęciem, a Sadoka najwyższym kapłanem."
+        ]
+      },
+      {
+        "lines": [
+          "I siadł Salomon na stolicy Pańskiéj za króla miasto Dawida, ojca swego, i podobał się wszystkim: i był mu posłuszny wszystek Izrael."
+        ]
+      },
+      {
+        "lines": [
+          "Lecz i wszystkie książęta i możni i wszyscy synowie króla Dawida dali rękę, i poddani byli Salomonowi królowi."
+        ]
+      },
+      {
+        "lines": [
+          "Uwielmożył tedy Pan Salomona nade wszystkim Izraelem i dał mu sławę królestwa, jakiéj żaden nie miał przed nim król Izraelski."
+        ]
+      },
+      {
+        "lines": [
+          "A tak Dawid, syn Isajego, królował nade wszystkim Izraelem."
+        ]
+      },
+      {
+        "lines": [
+          "A dni, których królował nad Izraelem, było czterdzieści lat: w Hebronie królował siedm lat, a w Jeruzalem trzydzieści i trzy lata."
+        ]
+      },
+      {
+        "lines": [
+          "I umarł w starości dobréj, pełny dni i bogactw i sławy. I królował Salomon, syn jego, miasto niego."
+        ]
+      },
+      {
+        "lines": [
+          "A dzieje Dawida króla pierwsze i ostateczne napisane są w księgach Samuela widzącego i w księgach Nathana proroka i w księgach Gada widzącego:"
+        ]
+      },
+      {
+        "lines": [
+          "I wszystkiego królowania jego i męstwa i czasów, które przeszły za niego, tak w Izraelu, jako i we wszech królestwach ziemskich."
+        ]
+      }
+    ]
+  ]
+}
