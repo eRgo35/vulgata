@@ -163,6 +163,7 @@ const LOCUS = `<aside class="locus" aria-label="Versus electus"><p class="locus-
 <div class="locus-caput"><strong role="status" data-nomen></strong><button type="button" data-actio="claude" aria-label="Claude">✕</button></div>
 <div class="locus-pagina" data-pagina="signa" hidden><div class="signa" role="group" aria-label="Color signaculi">${SIGNA.map(([color, label]) => `<button type="button" data-color="${color}" aria-pressed="false" aria-label="${label}"></button>`).join("")}<button type="button" data-color="" aria-pressed="true" aria-label="Sine signaculo">∅</button></div><label>Nota<textarea rows="3"></textarea></label></div>
 <div class="locus-pagina" data-pagina="verbum" hidden></div>
+<div class="verbum-gressus" hidden><button type="button" data-actio="prius">‹ Verbum</button><button type="button" data-actio="sequens">Verbum ›</button></div>
 <div class="locus-pagina" data-pagina="compara" hidden></div>
 <p class="locus-nuntius" role="status" data-nuntius></p>
 <div class="locus-actiones"><button type="button" data-actio="signa" aria-expanded="false">Signa</button><button type="button" data-actio="exscribe">Exscribe</button><button type="button" data-actio="communica">Communica</button><button type="button" data-actio="compara" aria-expanded="false">Compara</button></div>

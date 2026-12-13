@@ -22,7 +22,7 @@ wireTextus({ document, location, storage });
 wireNexus({ document, window });
 const describeWord = wireStrata({ document, location, storage });
 wireQuaere({ document, location, history });
-wireFasciculi({ document, navigator, caches: window.caches });
+wireFasciculi({ document, caches: window.caches, fetch: window.fetch.bind(window) });
 openNotae(window.indexedDB).then(async (notae) => {
   let refreshVerses;
   const refreshIndex = wireSignacula({ document, notae, onRestore: () => refreshVerses?.() });

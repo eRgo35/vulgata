@@ -24,6 +24,7 @@ export function wireVersus({
   const note = panel.querySelector("textarea");
   const comparison = panel.querySelector("[data-pagina='compara']");
   const card = panel.querySelector("[data-pagina='verbum']");
+  const steps = panel.querySelector(".verbum-gressus");
   const isWide = window.matchMedia("(min-width: 80rem)");
   let selected = null;
   let loci = new Map();
@@ -51,18 +52,20 @@ export function wireVersus({
   async function refresh() {
     loci = new Map((await notae.all("loci")).map((locus) => [locus.id, locus]));
     showMarks();
-    if (selected) note.value = currentLocus().note;
+    if (selected && document.activeElement !== note) note.value = currentLocus().note;
   }
 
   async function save(change) {
     const id = currentId();
-    const locus = { ...currentLocus(), ...change, id, time: Date.now() };
-    const isEmpty = !locus.color && !locus.note;
-    if (isEmpty) loci.delete(id);
-    else loci.set(id, locus);
+    const shown = { ...currentLocus(), ...change, id };
+    if (shown.color || shown.note) loci.set(id, shown);
+    else loci.delete(id);
     showMarks();
     try {
-      await (isEmpty ? notae.remove("loci", id) : notae.put("loci", locus));
+      const saved = await notae.editLocus(id, change);
+      if (saved) loci.set(id, saved);
+      else loci.delete(id);
+      showMarks();
       onChange();
     } catch {
       message.textContent = "Servari non potuit.";
@@ -128,6 +131,8 @@ export function wireVersus({
     message.textContent = "";
     if (!selected) return;
     name.textContent = currentName();
+    // The keyboard reaches the words of the verse through these.
+    steps.hidden = !selected.querySelector(".w");
     note.value = currentLocus().note;
     showMarks();
     showPage(isWide.matches ? "compara" : null);
@@ -177,7 +182,16 @@ export function wireVersus({
     }
   }
 
+  function stepWord(by) {
+    const words = [...selected.querySelectorAll(".w")];
+    const at = words.indexOf(selected.querySelector(".electum"));
+    const next = words[Math.min(words.length - 1, Math.max(0, at < 0 ? 0 : at + by))];
+    if (next && next !== words[at]) selectWord(next);
+  }
+
   const actions = {
+    prius: () => stepWord(-1),
+    sequens: () => stepWord(1),
     signa: (button) => showPage(button.ariaExpanded === "true" ? null : "signa"),
     compara: (button) => showPage(button.ariaExpanded === "true" ? null : "compara"),
     exscribe: () => copy(copyText(visibleTexts(), currentName())),
@@ -207,6 +221,10 @@ export function wireVersus({
     number.focus({ preventScroll: true });
   });
 
+  // Another tab or window may have changed the notes meanwhile.
+  document.addEventListener("visibilitychange", () => {
+    if (document.visibilityState === "visible") refresh();
+  });
   refresh();
   return refresh;
 }

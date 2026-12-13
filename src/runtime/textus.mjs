@@ -33,18 +33,6 @@ function addPolish(document, article, verses) {
   latin.forEach((verse, index) => {
     if (index < verses.length) verse.append(polishSpan(document, verses[index]));
   });
-  verses.slice(latin.length).forEach((text, index) => {
-    const number = latin.length + index + 1;
-    const verse = document.createElement("span");
-    verse.className = "verse";
-    verse.id = number;
-    const link = document.createElement("a");
-    link.className = "vn";
-    link.href = `#${number}`;
-    link.textContent = number;
-    verse.append(link, polishSpan(document, text));
-    latin.at(-1).parentNode.append(verse);
-  });
 }
 
 export function wireTextus({ document, location, storage }) {
@@ -52,7 +40,9 @@ export function wireTextus({ document, location, storage }) {
   const selects = document.querySelectorAll("[data-textus-choice]");
   let polish;
 
+  let run = 0;
   async function apply(choice) {
+    const current = ++run;
     for (const select of selects) select.value = choice;
     if (!article) return;
     if (choice !== "vulgata") {
@@ -64,6 +54,7 @@ export function wireTextus({ document, location, storage }) {
           .then((chapters) => addPolish(document, article, chapters?.[chapter - 1]));
         await polish;
       } catch {
+        if (current !== run) return;
         polish = undefined;
         document.querySelector("[data-status]").textContent = "Textus Wujek sine rete deest.";
         for (const select of selects) select.value = "vulgata";
@@ -71,6 +62,7 @@ export function wireTextus({ document, location, storage }) {
         return;
       }
     }
+    if (current !== run) return;
     article.dataset.textus = choice;
     if (location.hash) document.getElementById(location.hash.slice(1))?.scrollIntoView();
   }

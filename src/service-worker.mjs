@@ -2,7 +2,11 @@ const VERSION = "__VERSION__";
 const PRECACHE_URLS = __PRECACHE_URLS__;
 
 self.addEventListener("install", (event) => {
-  event.waitUntil(caches.open(VERSION).then((cache) => cache.addAll(PRECACHE_URLS)));
+  // "reload" skips the browser's HTTP cache, which may still hold the previous build.
+  const requests = PRECACHE_URLS.map(
+    (url) => new Request(new URL(url, self.location.origin), { cache: "reload" }),
+  );
+  event.waitUntil(caches.open(VERSION).then((cache) => cache.addAll(requests)));
 });
 
 self.addEventListener("activate", (event) => {
@@ -33,8 +37,8 @@ self.addEventListener("fetch", (event) => {
 
   if (PRECACHE_URLS.includes(url.pathname)) {
     event.respondWith(cacheFirst(request, url.pathname));
-  } else if (url.pathname.startsWith("/texts/")) {
-    event.respondWith(networkFirst(request, url.pathname));
+  } else if (/^\/texts\/[a-z]+-[0-9a-f]+\//.test(url.pathname)) {
+    event.respondWith(fromPack(request, url.pathname));
   }
 });
 
@@ -43,16 +47,31 @@ async function cacheFirst(request, path) {
   return (await cache.match(path)) ?? fetch(request);
 }
 
-// Optional texts outlive site versions: "pack-<text>" caches are not deleted on activate.
-async function networkFirst(request, path) {
-  const cache = await caches.open(`pack-${path.split("/")[2]}`);
+// Optional texts live in "pack-<text>-<hash>" caches, which outlive site versions. A file
+// never changes under its address, so a stored copy is always right; a new edition of the
+// text gets a new address and replaces the older one.
+async function fromPack(request, path) {
+  const folder = path.split("/")[2];
+  let cache;
   try {
-    const response = await fetch(request);
-    if (response.ok) await cache.put(path, response.clone());
-    return response;
-  } catch (error) {
+    cache = await caches.open(`pack-${folder}`);
     const saved = await cache.match(path);
     if (saved) return saved;
-    throw error;
+  } catch {
+    // Storage is denied or broken: the network alone will do.
   }
+  const response = await fetch(request);
+  if (response.ok && cache) {
+    try {
+      await cache.put(path, response.clone());
+      const text = folder.replace(/-[0-9a-f]+$/, "");
+      const older = (await caches.keys()).filter(
+        (key) => key.startsWith(`pack-${text}-`) && key !== `pack-${folder}`,
+      );
+      await Promise.all(older.map((key) => caches.delete(key)));
+    } catch {
+      // A full cache must not cost the reader the text in hand.
+    }
+  }
+  return response;
 }

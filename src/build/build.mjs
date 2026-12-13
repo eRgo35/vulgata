@@ -66,22 +66,27 @@ function verseStrings(textId, bookId) {
 // "strata" holds the words that stand over the Latin.
 function writeTexts(dist, canon, counts) {
   const texts = TEXTS.map(({ id, name, lang }) => {
-    mkdirSync(resolve(dist, "texts", id, "strata"), { recursive: true });
-    const books = [];
-    let bytes = 0;
-    const write = (file, content) => {
-      const json = JSON.stringify(content);
-      writeFileSync(resolve(dist, "texts", id, file), json);
-      bytes += Buffer.byteLength(json);
-    };
+    const files = new Map();
     for (const book of canon) {
       const verses = verseStrings(id, book.id);
       if (!verses) continue;
-      books.push(book.id);
-      write(`${book.id}.json`, verses);
-      if (STRATA[id]) write(`strata/${book.id}.json`, STRATA[id](book.id));
+      files.set(`${book.id}.json`, JSON.stringify(verses));
+      if (STRATA[id]) files.set(`strata/${book.id}.json`, JSON.stringify(STRATA[id](book.id)));
     }
-    return { id, name, lang, bytes, books };
+    // Optional texts are addressed by their content, so a stored copy never goes stale.
+    const hash = createHash("sha256");
+    for (const [file, json] of files) hash.update(`${file}\n${json}\n`);
+    const folder = id === "vulgata" ? id : `${id}-${hash.digest("hex").slice(0, 12)}`;
+    mkdirSync(resolve(dist, "texts", folder, "strata"), { recursive: true });
+    let bytes = 0;
+    for (const [file, json] of files) {
+      writeFileSync(resolve(dist, "texts", folder, file), json);
+      bytes += Buffer.byteLength(json);
+    }
+    const books = [...files.keys()]
+      .filter((file) => !file.includes("/"))
+      .map((file) => file.slice(0, -5));
+    return { id, name, lang, folder, bytes, books };
   });
   const entries = canon.map(({ id, abbr, abbrPl, name, testament, section }) => ({
     id,

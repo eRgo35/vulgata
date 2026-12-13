@@ -60,7 +60,9 @@ test("the catalog lists books with chapter counts and the files of each text", (
   assert.equal(texts.find((text) => text.id === "wujek").books.length, 66);
   const luke = JSON.parse(readFileSync(join(dist, "texts/vulgata/lc.json"), "utf8"));
   assert.match(luke[0][27], /^Et ingressus angelus ad eam dixit : Ave gratia plena/);
-  const daniel = JSON.parse(readFileSync(join(dist, "texts/wujek/dn.json"), "utf8"));
+  const { folder } = texts.find((text) => text.id === "wujek");
+  assert.match(folder, /^wujek-[0-9a-f]{12}$/, "optional texts are addressed by their content");
+  const daniel = JSON.parse(readFileSync(join(dist, "texts", folder, "dn.json"), "utf8"));
   assert.equal(daniel[2][30], null);
 });
 
@@ -69,7 +71,7 @@ test("only the Clementine texts are precached", () => {
   const urls = JSON.parse(worker.match(/const PRECACHE_URLS = (.*);/)[1]);
   assert.ok(urls.includes("/texts/vulgata/lc.json"));
   assert.ok(urls.includes("/quaere/"));
-  assert.ok(!urls.some((url) => /^\/texts\/(wujek|graece)\//.test(url)));
+  assert.ok(!urls.some((url) => /^\/texts\/(wujek|graece)-/.test(url)));
 });
 
 test("browser modules ship without build-only code", () => {

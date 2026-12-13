@@ -25,7 +25,7 @@ function cacheStorage(fetchImpl) {
       return {
         async addAll(urls) {
           const responses = await Promise.all(
-            urls.map((url) => fetchImpl(new Request(keyFor(url)))),
+            urls.map((url) => fetchImpl(new Request(keyFor(url), url.url ? url : undefined))),
           );
           if (responses.some((response) => !response.ok)) throw new Error("Precache failed");
           urls.forEach((url, index) => {
@@ -227,17 +227,54 @@ test("unknown and removed URLs, non-GET requests, and other origins bypass the w
   }
 });
 
-test("optional texts come from the network, fall back to the cache and survive updates", async (t) => {
+test("installing bypasses the browser's HTTP cache", async (t) => {
+  const modes = [];
+  const fetchImpl = async (request) => {
+    modes.push(request.cache);
+    return new Response("nova");
+  };
+  const worker = workerHarness(compiledWorker(t, ["/gn/1/"]), { fetchImpl });
+  await lifecycle(worker, "install");
+  assert.deepEqual(modes, ["reload"]);
+});
+
+test("optional texts are kept per edition, survive updates and replace older editions", async (t) => {
   let online = true;
   const fetchImpl = async () => {
     if (!online) throw new TypeError("offline");
     return new Response("łaska");
   };
   const worker = workerHarness(compiledWorker(t), { fetchImpl });
-  const path = "/texts/wujek/lc.json";
-  assert.equal(await readResource(worker, path), "łaska");
+  assert.equal(await readResource(worker, "/texts/wujek-1a/lc.json"), "łaska");
   await lifecycle(worker, "activate");
   online = false;
-  assert.equal(await readResource(worker, path), "łaska");
-  await assert.rejects(readResource(worker, "/texts/wujek/mt.json"), /offline/);
+  assert.equal(await readResource(worker, "/texts/wujek-1a/lc.json"), "łaska");
+  await assert.rejects(readResource(worker, "/texts/wujek-2b/lc.json"), /offline/);
+  assert.equal(await readResource(worker, "/texts/wujek-1a/lc.json"), "łaska");
+  online = true;
+  await readResource(worker, "/texts/graece-9/lc.json");
+  await readResource(worker, "/texts/wujek-2b/lc.json");
+  assert.deepEqual((await worker.caches.keys()).sort(), ["pack-graece-9", "pack-wujek-2b"]);
+});
+
+test("a full or forbidden cache does not stop an optional text that the network delivers", async (t) => {
+  const fetchImpl = async () => new Response("łaska");
+  const full = {
+    ...cacheStorage(fetchImpl),
+    open: async () => ({
+      match: async () => undefined,
+      put: async () => {
+        throw new DOMException("full", "QuotaExceededError");
+      },
+    }),
+  };
+  const forbidden = {
+    open: async () => {
+      throw new DOMException("denied", "SecurityError");
+    },
+  };
+  for (const caches of [full, forbidden]) {
+    const worker = workerHarness(compiledWorker(t), { fetchImpl, caches });
+    assert.equal(await readResource(worker, "/texts/wujek-1a/lc.json"), "łaska");
+  }
 });

@@ -27,6 +27,23 @@ export function groupWords(links) {
   return groups;
 }
 
+// load(layer) resolves to the chapter's entries, or null where the edition lacks the book.
+export async function loadLayers(layers, load) {
+  const result = { loaded: {}, missing: [], failed: [] };
+  for (const layer of layers) {
+    try {
+      const verses = await load(layer);
+      if (verses) result.loaded[layer] = verses;
+      else result.missing.push(layer);
+    } catch {
+      result.failed.push(layer);
+    }
+  }
+  return result;
+}
+
+const NAMES = { graece: "Textus Graecus", translitteratio: "Textus Graecus", wujek: "Wujek" };
+
 export function wireStrata({ document, location, storage }) {
   const article = document.querySelector(".lectio");
   const keys = [...document.querySelectorAll("[data-stratum]")];
@@ -128,6 +145,16 @@ export function wireStrata({ document, location, storage }) {
     }
     const greek = entries.graece ?? entries.translitteratio;
     if (greek && !greek.w) text.append(verseBlock(greek));
+    // A verse the other text lacks is shown as a gap.
+    const absent = [
+      ...new Set(
+        Object.keys(entries)
+          .filter((layer) => !entries[layer])
+          .map((layer) => NAMES[layer]),
+      ),
+    ];
+    if (absent.length)
+      text.append(element("span", "stratum-versus deest", `${absent.join(", ")}: deest`));
   }
 
   function clear() {
@@ -139,7 +166,7 @@ export function wireStrata({ document, location, storage }) {
     const { book, chapter } = article.dataset;
     const { texts } = await loadCatalog();
     if (!texts.find((text) => text.id === textId).books.includes(book)) return null;
-    return (await loadBook(`${textId}/strata`, book))[chapter - 1];
+    return (await loadBook(textId, book, true))[chapter - 1];
   }
 
   function showKeys() {
@@ -155,30 +182,23 @@ export function wireStrata({ document, location, storage }) {
     showKeys();
     if (!article) return;
     const current = ++run;
-    status.textContent = "";
-    const loaded = {};
-    const missing = [];
-    try {
-      for (const layer of layers) {
-        const verses = await loadEntries(layer === "wujek" ? "wujek" : "graece");
-        if (verses) loaded[layer] = verses;
-        else missing.push(layer === "wujek" ? "Wujek" : "Textus Graecus");
-      }
-    } catch {
-      status.textContent = "Stratum sine rete deest.";
-      layers = [];
-      showKeys();
-    }
+    const { loaded, missing, failed } = await loadLayers(layers, (layer) =>
+      loadEntries(layer === "wujek" ? "wujek" : "graece"),
+    );
     if (current !== run) return;
     clear();
-    if (missing.length) status.textContent = `${missing[0]}: deest in hac editione.`;
+    const notes = [
+      ...missing.map((layer) => `${NAMES[layer]}: deest in hac editione.`),
+      ...failed.map((layer) => `${NAMES[layer]}: sine rete deest.`),
+    ];
+    status.textContent = [...new Set(notes)].join(" ");
     article.classList.toggle("stratificatus", Object.keys(loaded).length > 0);
     if (!Object.keys(loaded).length) return;
     article.querySelectorAll(".verse").forEach((verse, index) => {
       const entries = Object.fromEntries(
         Object.entries(loaded).map(([layer, verses]) => [layer, verses[index]]),
       );
-      if (Object.values(entries).some(Boolean)) wrapVerse(verse, entries);
+      wrapVerse(verse, entries);
     });
     if (location.hash) document.getElementById(location.hash.slice(1))?.scrollIntoView();
   }

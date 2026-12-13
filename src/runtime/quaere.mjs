@@ -4,8 +4,8 @@ import { loadBook, loadCatalog } from "./texts.mjs";
 
 const PAGE = 100;
 
-async function loadBooks(folder, books) {
-  const chapters = await Promise.all(books.map((book) => loadBook(folder, book)));
+async function loadBooks(id, books, strata = false) {
+  const chapters = await Promise.all(books.map((book) => loadBook(id, book, strata)));
   return Object.fromEntries(books.map((book, index) => [book, chapters[index]]));
 }
 
@@ -56,9 +56,13 @@ export async function wireQuaere({ document, location, history }) {
 
   function loadLemmas({ id, books: all }) {
     lemmas ??= loadBooks(
-      `${id}/strata`,
+      id,
       all.filter((book) => books.get(book).testament === "novum"),
+      true,
     );
+    lemmas.catch(() => {
+      lemmas = undefined;
+    });
     return lemmas;
   }
 

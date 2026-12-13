@@ -18,6 +18,13 @@ async function openDatabase(indexedDB) {
   const store = (name, mode) => database.transaction(name, mode).objectStore(name);
   return {
     all: (name) => settle(store(name, "readonly").getAll()),
+    // Reads and writes one record in a single transaction, so other tabs cannot slip between.
+    async change(name, id, edit) {
+      const objects = store(name, "readwrite");
+      const next = edit(await settle(objects.get(id)));
+      await settle(next ? objects.put(next) : objects.delete(id));
+      return next;
+    },
     put: (name, value) => settle(store(name, "readwrite").put(value)),
     remove: (name, id) => settle(store(name, "readwrite").delete(id)),
   };
@@ -27,6 +34,12 @@ function openMemory() {
   const stores = Object.fromEntries(STORES.map((name) => [name, new Map()]));
   return {
     all: async (name) => [...stores[name].values()],
+    async change(name, id, edit) {
+      const next = edit(stores[name].get(id));
+      if (next) stores[name].set(id, next);
+      else stores[name].delete(id);
+      return next;
+    },
     put: async (name, value) => void stores[name].set(value.id, value),
     remove: async (name, id) => void stores[name].delete(id),
   };
@@ -42,6 +55,13 @@ export async function openNotae(indexedDB) {
   }
   return {
     ...database,
+    // Changes only the given fields; a verse left without colour or note is removed.
+    editLocus(id, change) {
+      return database.change("loci", id, (stored) => {
+        const locus = { color: null, note: "", ...stored, ...change, id, time: Date.now() };
+        return locus.color || locus.note ? locus : null;
+      });
+    },
     async backup() {
       const [loci, historia] = await Promise.all(STORES.map((name) => database.all(name)));
       return { opus: "vulgata", editio: 1, loci, historia };

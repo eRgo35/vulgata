@@ -46,7 +46,7 @@ export function wireNexus({ document, window }) {
     const isParallel = article.dataset.textus === "parallelus";
     if (!isParallel || !part || article.classList.contains("stratificatus")) return;
     const { book, chapter } = article.dataset;
-    const strata = await loadBook("wujek/strata", book).catch(() => null);
+    const strata = await loadBook("wujek", book, true).catch(() => null);
     const links = strata?.[chapter - 1]?.[verse.id - 1]?.w;
     if (!links) return;
     const index = wordRanges(part).findIndex((range) => isUnder(range, event));

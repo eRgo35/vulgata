@@ -61,3 +61,57 @@ test("a file that is not a backup is refused whole", () => {
     assert.throws(() => parseBackup(text), /non est/, text);
   }
 });
+
+// The smallest IndexedDB that answers later, as the real one does.
+function fakeIndexedDB() {
+  const stores = new Map();
+  const answer = (work) => {
+    const request = {};
+    setTimeout(() => {
+      request.result = work();
+      request.onsuccess?.();
+    });
+    return request;
+  };
+  return {
+    open() {
+      const request = answer(() => {
+        const database = {
+          createObjectStore: (name) => stores.set(name, new Map()),
+          transaction: () => ({
+            objectStore: (name) => ({
+              getAll: () => answer(() => structuredClone([...stores.get(name).values()])),
+              get: (id) => answer(() => structuredClone(stores.get(name).get(id))),
+              put: (value) => answer(() => void stores.get(name).set(value.id, value)),
+              delete: (id) => answer(() => void stores.get(name).delete(id)),
+            }),
+          }),
+        };
+        request.result = database;
+        if (!stores.size) request.onupgradeneeded();
+        return database;
+      });
+      return request;
+    },
+  };
+}
+
+test("colouring a verse in one tab keeps the note written in another", async () => {
+  const indexedDB = fakeIndexedDB();
+  const [first, second] = [await openNotae(indexedDB), await openNotae(indexedDB)];
+  await first.all("loci");
+  await second.all("loci");
+  await first.editLocus("lc/1/28", { note: "longa" });
+  const locus = await second.editLocus("lc/1/28", { color: "gold" });
+  assert.equal(locus.note, "longa");
+  const [saved] = await first.all("loci");
+  assert.deepEqual([saved.color, saved.note], ["gold", "longa"]);
+});
+
+test("a verse without colour or note is forgotten", async () => {
+  for (const notae of [await openNotae(), await openNotae(fakeIndexedDB())]) {
+    await notae.editLocus("lc/1/28", { color: "gold" });
+    assert.equal(await notae.editLocus("lc/1/28", { color: null }), null);
+    assert.deepEqual(await notae.all("loci"), []);
+  }
+});
