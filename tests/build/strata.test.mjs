@@ -1,6 +1,8 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
+import { loadText } from "../../src/build/clementine.mjs";
 import { applyCorrections, greekStrata, wujekStrata } from "../../src/build/strata.mjs";
+import { loadCanon } from "../../src/shared/canon.mjs";
 
 const at = (book, chapter, verse, strata = greekStrata(book)) => strata[chapter - 1][verse - 1];
 const words = (entry, index) => entry.w[index].map((at) => entry.g[at][0]);
@@ -54,4 +56,50 @@ test("a correction that does not fit its verse stops the build", () => {
   assert.deepEqual(fix("Verbum", [])[0][0].w, ["—"]);
   assert.throws(() => fix("Sermo", ["λόγος"]), /io\/1\/1/);
   assert.throws(() => fix("Verbum", ["θεός"]), /io\/1\/1/);
+});
+
+const textAt = (strata, chapter, verse) =>
+  strata[chapter - 1][verse - 1]?.g.map(([form]) => form).join(" ");
+
+test("Wujek verses stand beside the Latin verse they translate, not the same number", () => {
+  const john = wujekStrata("io");
+  assert.match(textAt(john, 6, 52), /^Jeźliby|^jeźliby/);
+  assert.match(textAt(john, 6, 54), /^Rzekł im tedy Jezus/);
+  assert.match(textAt(wujekStrata("hbr"), 3, 19), /^I widzimy, że nie mogli wniść/);
+  assert.match(textAt(wujekStrata("phil"), 2, 30), /^Bo dla sprawy Chrystusowéj/);
+  assert.match(textAt(wujekStrata("ps"), 13, 1), /Rzekł głupi w sercu swojem/);
+  assert.match(textAt(wujekStrata("na"), 3, 19), /złość twoja zawżdy\?$/);
+  assert.equal(wujekStrata("dn")[2][23], null, "the canticle is not in this edition");
+});
+
+test("Greek verses divided elsewhere than the Latin keep all their words", () => {
+  assert.match(textAt(greekStrata("lc"), 1, 33), /βασιλείας/);
+  assert.ok(textAt(greekStrata("mc"), 9, 7) && textAt(greekStrata("mc"), 9, 14));
+});
+
+test("no word of the Greek New Testament or of Wujek is lost", () => {
+  for (const [text, strata] of [
+    ["sblgnt", greekStrata],
+    ["wujek", wujekStrata],
+  ]) {
+    for (const { id } of loadCanon()) {
+      const source = loadText(text, id);
+      if (!source) continue;
+      const bare = (words) => words.join("").replace(/[^\p{L}]/gu, "");
+      const printed = source.flat().filter(Boolean);
+      const expected = printed.flatMap((v) => (v.lines ? v.lines : v.map(([form]) => form)));
+      const shown = strata(id)
+        .flat()
+        .flatMap((entry) => entry?.g ?? [])
+        .map(([form]) => form)
+        .filter((form) => text === "wujek" || !form.startsWith("["));
+      assert.equal(bare(shown).length, bare(expected).length, `${text} ${id}`);
+    }
+  }
+});
+
+test("a Byzantine word that only stands elsewhere in the verse is no variant", () => {
+  assert.doesNotMatch(textAt(greekStrata("mt"), 3, 11), /\[βαπτίζω/);
+  assert.doesNotMatch(textAt(greekStrata("mt"), 2, 3), /\[/);
+  assert.match(textAt(greekStrata("lc"), 1, 28), /\[εὐλογημένη\]/);
 });

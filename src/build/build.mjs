@@ -50,22 +50,21 @@ function writePage(dist, path, html) {
   writeFileSync(file, html);
 }
 
-// The Greek has no text files of its own: it follows the Latin verses through the alignment.
+const STRATA = { graece: greekStrata, wujek: wujekStrata };
+
+// The other texts follow the Latin verses through their alignment.
 function verseStrings(textId, bookId) {
-  if (textId !== "graece") {
-    return loadText(textId, bookId)?.map((verses) =>
-      verses.map((verse) => verse?.lines.join(" ") ?? null),
+  if (STRATA[textId]) {
+    return STRATA[textId](bookId)?.map((verses) =>
+      verses.map((entry) => entry?.g.map(([form]) => form).join(" ") ?? null),
     );
   }
-  return greekStrata(bookId)?.map((verses) =>
-    verses.map((entry) => entry?.g.map(([form]) => form).join(" ") ?? null),
-  );
+  return loadText(textId, bookId).map((verses) => verses.map((verse) => verse.lines.join(" ")));
 }
 
 // Search and the text selector read these; each chapter is an array of verse strings.
 // "strata" holds the words that stand over the Latin.
 function writeTexts(dist, canon, counts) {
-  const strata = { graece: greekStrata, wujek: wujekStrata };
   const texts = TEXTS.map(({ id, name, lang }) => {
     mkdirSync(resolve(dist, "texts", id, "strata"), { recursive: true });
     const books = [];
@@ -80,7 +79,7 @@ function writeTexts(dist, canon, counts) {
       if (!verses) continue;
       books.push(book.id);
       write(`${book.id}.json`, verses);
-      if (strata[id]) write(`strata/${book.id}.json`, strata[id](book.id));
+      if (STRATA[id]) write(`strata/${book.id}.json`, STRATA[id](book.id));
     }
     return { id, name, lang, bytes, books };
   });

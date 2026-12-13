@@ -2,12 +2,12 @@
 
 Run by hand: python align.py <directory with the Robinson-Pierpont CSV files>
 
-For the Greek each Latin verse becomes {"g": [...], "w": [...]}:
-  g  the Greek words of the verse: "chapter.verse.first-last" ranges into the source text,
+Each Latin verse becomes {"g": [...], "w": [...]}:
+  g  the Greek (or Polish) words of the verse: "chapter.verse.first-last" ranges into the source text,
      or "+word" for a Byzantine reading the critical text lacks;
   w  for word-level books, one entry per Latin word: indices into g (after expanding the
      ranges), "·" for an uncertain link, "—" for no Greek counterpart.
-For Wujek, in data/alignments/wujek/, a verse is only the list w, with indices into its words.
+data/alignments/wujek/ holds the same for Wujek, whose words are split at spaces.
 """
 
 import csv
@@ -45,6 +45,9 @@ PARTS = {
     "dn": [*(("dn", c) for c in range(1, 13)), ("sus", None), ("bel", None)],
     "bar": [("bar", None), ("epier", None)],
 }
+# Parts of the Vulgate that the 1923 Wujek lacks: (chapter, first verse, last verse).
+WUJEK_GAPS = {"dn": [(3, 24, 90), (13, 1, 99), (14, 1, 99)],
+              "est": [(10, 4, 99), *((c, 1, 99) for c in range(11, 17))]}
 # Jerome rendered these two freely, so a link needs support from the lexicon.
 LOOSE = {"tb", "idt"}
 # Verses that share less vocabulary than this are left without Greek.
@@ -111,8 +114,9 @@ def reference(book, verse):
 
 
 class Word:
-    def __init__(self, ref, stem):
-        self.ref, self.stem = ref, stem
+    def __init__(self, ref, stem, form, is_polish=False):
+        self.ref, self.stem, self.is_polish = ref, stem, is_polish
+        self.pause = bool(re.search(r"[,.;:!?·)]$", form))
 
 
 def proverbs_place(c, v):
@@ -138,7 +142,7 @@ def greek_verses(book, lemmas, byzantine):
                 for v, verse in enumerate(verses or [], 1):
                     prefix = f"{source}:" if source != book else ""
                     if verse:
-                        yield [Word((f"{prefix}{c}.{v}", i), stem(f)) for i, f in enumerate(verse)]
+                        yield [Word((f"{prefix}{c}.{v}", i), stem(f), f) for i, f in enumerate(verse)]
         return
     readings = defaultdict(dict)
     with open(byzantine / f"{NEW_TESTAMENT[book]}.csv", encoding="utf-8-sig") as file:
@@ -147,15 +151,22 @@ def greek_verses(book, lemmas, byzantine):
     for c, verses in enumerate(load("sblgnt", book), 1):
         for v in range(1, max(len(verses), *readings[c]) + 1):
             verse = (verses[v - 1] if v <= len(verses) else None) or []
-            words = [Word((f"{c}.{v}", i), strip(w[1])[:6]) for i, w in enumerate(verse)]
+            words = [Word((f"{c}.{v}", i), strip(w[1])[:6], w[0]) for i, w in enumerate(verse)]
             extra = readings[c].get(v, [])
+            # What the critical text has elsewhere in the verse is a move, not an addition.
+            forms = Counter(map(strip, extra)) - Counter(strip(w[0]) for w in verse)
+            stems = Counter(map(stem, extra)) - Counter(w.stem for w in words)
             merged = []
             matcher = SequenceMatcher(None, [strip(w[0]) for w in verse],
                                       [strip(w) for w in extra], autojunk=False)
             for tag, a1, a2, b1, b2 in matcher.get_opcodes():
                 merged += words[a1:a2]
                 if tag == "insert":
-                    merged += [Word((f"+{w}", None), stem(w)) for w in extra[b1:b2]]
+                    for w in extra[b1:b2]:
+                        if forms[strip(w)] > 0 and stems[stem(w)] > 0:
+                            forms[strip(w)] -= 1
+                            stems[stem(w)] -= 1
+                            merged.append(Word((f"+{w}", None), stem(w), w))
             if merged:
                 yield merged
 
@@ -251,7 +262,7 @@ def match_verses(latin, greek, same, table, weight, band=130, cost=0.15):
     """
     similarity_of, la_full, grc_full = score_matrix(latin, greek, table, weight)
     steps = {(m, n): similarity_of(m, n, cost).tolist()
-             for m, n in ((1, 1), (1, 2), (2, 1)) if m <= len(latin) and n <= len(greek)}
+             for m, n in ((1, 1), (1, 2), (2, 1), (2, 2)) if m <= len(latin) and n <= len(greek)}
     la_gap, grc_gap = (-cost * la_full).tolist(), (-cost * grc_full).tolist()
     best = {(0, 0): (0.0, None)}
     ratio = len(greek) / len(latin)
@@ -264,7 +275,7 @@ def match_verses(latin, greek, same, table, weight, band=130, cost=0.15):
                 options.append((best[i, j - 1][0] + grc_gap[j - 1], (0, 1)))
             for (m, n), scores in steps.items():
                 if (i - m, j - n) in best:
-                    penalty = 0.3 if m + n > 2 else 0
+                    penalty = {2: 0, 3: 0.3, 4: 1.2}[m + n]
                     score = best[i - m, j - n][0] + scores[i - m][j - n] - penalty
                     if (i - m, j - n) in same:
                         score += SAME_NUMBER_BONUS
@@ -280,11 +291,24 @@ def match_verses(latin, greek, same, table, weight, band=130, cost=0.15):
     return beads[::-1]
 
 
-def split_point(la_length, grc_length, links):
-    """Where the Greek of two joined Latin verses divides."""
-    def crossing(cut):
-        return sum((i < la_length) != (j < cut) for i, j in links)
-    return min(range(grc_length + 1), key=lambda cut: (crossing(cut), abs(cut - grc_length / 2)))
+def split_point(la_length, links, pauses):
+    """Where the words of two joined Latin verses divide; pauses: after which words one may."""
+    def cost(cut):
+        crossing = sum((i < la_length) != (j < cut) for i, j in links)
+        return crossing + 0.6 * (0 < cut < len(pauses) and not pauses[cut - 1])
+    return min(range(len(pauses) + 1), key=cost)
+
+
+def attach_strays(beads):
+    """Gives target verses without a Latin verse to the verse before them."""
+    result = []
+    for la_range, other in beads:
+        if la_range or not result:
+            result.append((la_range, other))
+        else:
+            la_before, before = result[-1]
+            result[-1] = la_before, range(before.start, other.stop)
+    return result
 
 
 def encode(words):
@@ -298,6 +322,58 @@ def encode(words):
     return [p if a is None else f"{p}.{a}-{b}" for p, a, b in runs]
 
 
+def link_verses(books, pairs, owners):
+    """Links the words of matched verses and builds the output entries."""
+    forward, reverse = word_links(pairs)
+    table, _ = lexicon(pairs, forward, reverse)
+    result = {book: [[None] * len(chapter) for chapter in chapters]
+              for book, (chapters, *_) in books.items()}
+    for (book, la_range, other_range), (la, other), fwd, rev in zip(
+            owners, pairs, forward, reverse):
+        _, latin, verses = books[book]
+        words = [w for j in other_range for w in verses[j]]
+        sure = {(i, j) for i, j in fwd | rev
+                if (i, j) in fwd & rev and book not in LOOSE
+                or table[la[i]].get(other[j], 0) >= MIN_LINK_SCORE}
+        # From here on the links count Latin words, not stems.
+        joined = latin_stems([w for i in la_range for w in latin[i][2]])
+        sure = {(joined[i][1], j) for i, j in sure}
+        linked = {joined[i][1] for i, _ in fwd | rev}
+        # A variant reading is kept only where it explains a Latin word.
+        used = {j for _, j in sure}
+        kept = [j for j, word in enumerate(words) if word.ref[1] is not None or j in used]
+        first = len(latin[la_range[0]][2])
+        cut = len(kept)
+        if len(la_range) == 2:
+            cut = split_point(first, [(i, kept.index(j)) for i, j in sure],
+                              [words[j].pause for j in kept])
+        for part, verse_index in enumerate(la_range):
+            c, v, latin_verse = latin[verse_index]
+            mine = kept[:cut] if part == 0 else kept[cut:]
+            if not mine:
+                continue
+            entry = {"g": encode([words[j] for j in mine])}
+            if book in WORD_LEVEL or words[0].is_polish:
+                entry["w"] = []
+                for i in range(len(latin_verse)):
+                    at = i + part * first
+                    found = [mine.index(j) for a, j in sorted(sure) if a == at and j in mine]
+                    entry["w"].append(found or ("·" if at in linked else "—"))
+            result[book][c][v] = entry
+    return result
+
+
+def check_complete(books, result, names):
+    """No word of a text that should be there in full may be lost."""
+    for book in names:
+        expected = sum(w.ref[1] is not None for verse in books[book][2] for w in verse)
+        runs = [run for chapter in result[book] for v in chapter if v for run in v["g"]]
+        spans = [run.rpartition(".")[2].split("-") for run in runs if not run.startswith("+")]
+        found = sum(int(last) - int(first) + 1 for first, last in spans)
+        if found != expected:
+            sys.exit(f"{book}: {expected - found} words of {expected} have no Latin verse")
+
+
 def write(folder, book, chapters):
     folder.mkdir(parents=True, exist_ok=True)
     rows = ",\n".join("[\n" + ",\n".join(
@@ -306,33 +382,54 @@ def write(folder, book, chapters):
     (folder / f"{book}.json").write_text(f'{{"book":"{book}","chapters":[{rows}]}}\n', "utf-8")
 
 
+def polish_words(text):
+    """Split at spaces; a token without letters belongs to the word before it."""
+    words = []
+    for token in text.split():
+        if words and not any(c.isalpha() for c in token):
+            words[-1] += f" {token}"
+        else:
+            words.append(token)
+    return words
+
+
 def align_wujek():
-    """Both texts already share the Vulgate numbering, so verses pair by number."""
-    result, places, pairs, owners = {}, [], [], []
+    """The edition divides some verses elsewhere than the Vulgate, so they are matched first."""
+    books = {}
     for path in sorted((TEXTS / "wujek").glob("*.json")):
-        book = path.stem
-        polish = load("wujek", book)
-        result[book] = [[None] * len(chapter) for chapter in load("vulgata", book)]
-        for c, chapter in enumerate(load("vulgata", book)):
-            for v, verse in enumerate(chapter):
-                if c < len(polish) and v < len(polish[c]) and polish[c][v]:
-                    stems = latin_stems(latin_words(verse))
-                    places.append((book, c, v, len(latin_words(verse))))
-                    pairs.append(([s for s, _ in stems],
-                                  [strip(w)[:5] for w in latin_words(polish[c][v])]))
-                    owners.append([i for _, i in stems])
-    forward, reverse = word_links(pairs)
-    table, _ = lexicon(pairs, forward, reverse)
-    for (book, c, v, size), owner, (la, pl), fwd, rev in zip(
-            places, owners, pairs, forward, reverse):
-        links = [[] for _ in range(size)]
-        for i, j in sorted(fwd | rev):
-            if (i, j) in fwd & rev or table[la[i]].get(pl[j], 0) >= MIN_LINK_SCORE:
-                if j not in links[owner[i]]:
-                    links[owner[i]].append(j)
-        linked = {owner[i] for i, _ in fwd | rev}
-        result[book][c][v] = [
-            found or ("·" if i in linked else "—") for i, found in enumerate(links)]
+        book, chapters = path.stem, load("vulgata", path.stem)
+        gaps = WUJEK_GAPS.get(book, [])
+        latin = [(c, v, latin_words(verse)) for c, chapter in enumerate(chapters)
+                 for v, verse in enumerate(chapter)
+                 if not any(c + 1 == gap and a <= v + 1 <= b for gap, a, b in gaps)]
+        polish = [[Word((f"{c}.{v}", i), strip(w)[:5], w, is_polish=True)
+                   for i, w in enumerate(polish_words(" ".join(verse["lines"])))]
+                  for c, chapter in enumerate(load("wujek", book), 1)
+                  for v, verse in enumerate(chapter, 1) if verse]
+        books[book] = chapters, latin, polish
+
+    pairs = []
+    for _, latin, polish in books.values():
+        by_ref = {verse[0].ref[0]: [w.stem for w in verse] for verse in polish}
+        pairs += [([s for s, _ in latin_stems(words)], by_ref[f"{c + 1}.{v + 1}"])
+                  for c, v, words in latin if f"{c + 1}.{v + 1}" in by_ref]
+    for _ in range(2):
+        table, weight = lexicon(pairs, *word_links(pairs))
+        pairs, owners = [], []
+        for book, (_, latin, polish) in books.items():
+            stems = [[s for s, _ in latin_stems(words)] for *_, words in latin]
+            polish_stems = [[w.stem for w in verse] for verse in polish]
+            places = {f"{c + 1}.{v + 1}": i for i, (c, v, _) in enumerate(latin)}
+            same = {(places[verse[0].ref[0]], j) for j, verse in enumerate(polish)
+                    if verse[0].ref[0] in places}
+            for la_range, pl_range in attach_strays(
+                    match_verses(stems, polish_stems, same, table, weight)):
+                if la_range and pl_range:
+                    pairs.append(([s for i in la_range for s in stems[i]],
+                                  [s for j in pl_range for s in polish_stems[j]]))
+                    owners.append((book, la_range, pl_range))
+    result = link_verses(books, pairs, owners)
+    check_complete(books, result, books)
     for book, chapters in result.items():
         write(OUTPUT / "wujek", book, chapters)
 
@@ -375,54 +472,24 @@ def main():
             same = {(places[p], j) for j, verse in enumerate(greek)
                     if (p := reference(book, verse)) in places}
             beads[book] = match_verses(stems, greek_stems, same, table, weight)
+            if book in NEW_TESTAMENT:
+                beads[book] = attach_strays(beads[book])
             for la_range, grc_range in beads[book]:
                 if not la_range or not grc_range:
                     continue
                 la = [s for i in la_range for s in stems[i]]
                 grc = [s for j in grc_range for s in greek_stems[j]]
                 score, full = similarity(la, grc, table, weight)
-                needed = MIN_VERSE_SCORE
+                needed = 0 if book in NEW_TESTAMENT else MIN_VERSE_SCORE
                 if len(la_range) == len(grc_range) == 1 and (la_range[0], grc_range[0]) in same:
-                    needed = 0 if book in NEW_TESTAMENT else MIN_NUMBERED_SCORE
+                    needed = min(needed, MIN_NUMBERED_SCORE)
                 if score / full >= needed:
                     pairs.append((la, grc))
                     owners.append((book, la_range, grc_range))
         print(len(pairs), "verse pairs matched")
 
-    forward, reverse = word_links(pairs)
-    table, _ = lexicon(pairs, forward, reverse)
-    result = {book: [[None] * len(chapter) for chapter in chapters]
-              for book, (chapters, *_) in books.items()}
-    for (book, la_range, grc_range), (la, grc), fwd, rev in zip(owners, pairs, forward, reverse):
-        _, latin, greek = books[book]
-        words = [w for j in grc_range for w in greek[j]]
-        sure = {(i, j) for i, j in fwd | rev
-                if (i, j) in fwd & rev and book not in LOOSE or table[la[i]].get(grc[j], 0) >= MIN_LINK_SCORE}
-        # From here on the links count Latin words, not stems.
-        joined = latin_stems([w for i in la_range for w in latin[i][2]])
-        sure = {(joined[i][1], j) for i, j in sure}
-        linked = {joined[i][1] for i, _ in fwd | rev}
-        # A variant reading is kept only where it explains a Latin word.
-        used = {j for _, j in sure}
-        kept = [j for j, word in enumerate(words) if word.ref[1] is not None or j in used]
-        first = len(latin[la_range[0]][2])
-        cut = len(kept)
-        if len(la_range) == 2:
-            cut = split_point(first, len(kept), [(i, kept.index(j)) for i, j in sure])
-        for part, verse_index in enumerate(la_range):
-            c, v, latin_verse = latin[verse_index]
-            mine = kept[:cut] if part == 0 else kept[cut:]
-            if not mine:
-                continue
-            entry = {"g": encode([words[j] for j in mine])}
-            if book in WORD_LEVEL:
-                entry["w"] = []
-                for i in range(len(latin_verse)):
-                    at = i + part * first
-                    found = [mine.index(j) for a, j in sorted(sure) if a == at and j in mine]
-                    entry["w"].append(found or ("·" if at in linked else "—"))
-            result[book][c][v] = entry
-
+    result = link_verses(books, pairs, owners)
+    check_complete(books, result, NEW_TESTAMENT)
     for book, chapters in result.items():
         write(OUTPUT, book, chapters)
         verses = [v for chapter in chapters for v in chapter]

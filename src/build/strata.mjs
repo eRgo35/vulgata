@@ -30,39 +30,53 @@ export function applyCorrections(chapters, latin, bookId, list) {
   return chapters;
 }
 
+// "chapter.verse.first-last", with the book in front where it differs; "+word" is a variant.
+function resolveRun(run, bookId, wordsAt) {
+  if (run.startsWith("+")) {
+    const [, word, mark] = run.match(/^\+(.*?)([,.;·]*)$/u);
+    return [[`[${word}]${mark}`]];
+  }
+  const [, book = bookId, ...place] = run.match(/^(?:(\w+):)?(\d+)\.(\d+)\.(\d+)-(\d+)$/);
+  const [chapter, verse, first, last] = place.map(Number);
+  return wordsAt(book, chapter, verse).slice(first, last + 1);
+}
+
+function resolveStrata(path, bookId, wordsAt) {
+  return (
+    loadAlignment(path)?.map((verses) =>
+      verses.map(
+        (entry) =>
+          entry && { ...entry, g: entry.g.flatMap((run) => resolveRun(run, bookId, wordsAt)) },
+      ),
+    ) ?? null
+  );
+}
+
 export function greekStrata(bookId) {
-  const alignment = loadAlignment(`${bookId}.json`);
-  if (!alignment) return null;
   const isNew = loadText("sblgnt", bookId) !== null;
   const sources = new Map();
-  const source = (id) => {
-    if (!sources.has(id)) sources.set(id, loadText(isNew ? "sblgnt" : "swete", id));
-    return sources.get(id);
-  };
-  const resolve = (run) => {
-    if (run.startsWith("+")) {
-      const [, word, mark] = run.match(/^\+(.*?)([,.;·]*)$/u);
-      return [[`[${word}]${mark}`]];
-    }
-    const [, book = bookId, ...place] = run.match(/^(?:(\w+):)?(\d+)\.(\d+)\.(\d+)-(\d+)$/);
-    const [chapter, verse, first, last] = place.map(Number);
-    const words = source(book)[chapter - 1][verse - 1].slice(first, last + 1);
+  const wordsAt = (book, chapter, verse) => {
+    if (!sources.has(book)) sources.set(book, loadText(isNew ? "sblgnt" : "swete", book));
+    const words = sources.get(book)[chapter - 1][verse - 1];
     return isNew ? words : words.map((form) => [form]);
   };
-  const chapters = alignment.map((verses) =>
-    verses.map((entry) => entry && { ...entry, g: entry.g.flatMap(resolve) }),
-  );
-  return applyCorrections(chapters, loadText("vulgata", bookId), bookId, corrections);
+  const chapters = resolveStrata(`${bookId}.json`, bookId, wordsAt);
+  return chapters && applyCorrections(chapters, loadText("vulgata", bookId), bookId, corrections);
+}
+
+// Split at spaces; a token without letters belongs to the word before it.
+function polishWords(text) {
+  const words = [];
+  for (const token of text.split(/\s+/).filter(Boolean)) {
+    if (words.length && !/\p{L}/u.test(token)) words[words.length - 1] += ` ${token}`;
+    else words.push(token);
+  }
+  return words;
 }
 
 export function wujekStrata(bookId) {
-  const alignment = loadAlignment(`wujek/${bookId}.json`);
-  if (!alignment) return null;
   const polish = loadText("wujek", bookId);
-  return alignment.map((verses, chapter) =>
-    verses.map(
-      (w, verse) =>
-        w && { g: wordsOf(polish[chapter][verse].lines.join(" ")).map((form) => [form]), w },
-    ),
+  return resolveStrata(`wujek/${bookId}.json`, bookId, (_, chapter, verse) =>
+    polishWords(polish[chapter - 1][verse - 1].lines.join(" ")).map((form) => [form]),
   );
 }
