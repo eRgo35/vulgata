@@ -1,0 +1,74 @@
+# Canon of the Clementine Vulgate, in order. vulsearch is the source file stem.
+- { id: "gn", abbr: "Gn", name: "Genesis", namePl: "Księga Rodzaju", abbrPl: "Rdz", testament: vetus, section: pentateuchus, vulsearch: "Gn" }
+- { id: "ex", abbr: "Ex", name: "Exodus", namePl: "Księga Wyjścia", abbrPl: "Wj", testament: vetus, section: pentateuchus, vulsearch: "Ex" }
+- { id: "lv", abbr: "Lv", name: "Leviticus", namePl: "Księga Kapłańska", abbrPl: "Kpł", testament: vetus, section: pentateuchus, vulsearch: "Lv" }
+- { id: "nm", abbr: "Nm", name: "Numeri", namePl: "Księga Liczb", abbrPl: "Lb", testament: vetus, section: pentateuchus, vulsearch: "Nm" }
+- { id: "dt", abbr: "Dt", name: "Deuteronomium", namePl: "Księga Powtórzonego Prawa", abbrPl: "Pwt", testament: vetus, section: pentateuchus, vulsearch: "Dt" }
+- { id: "ios", abbr: "Ios", name: "Iosue", namePl: "Księga Jozuego", abbrPl: "Joz", testament: vetus, section: historici, vulsearch: "Jos" }
+- { id: "idc", abbr: "Idc", name: "Iudicum", namePl: "Księga Sędziów", abbrPl: "Sdz", testament: vetus, section: historici, vulsearch: "Jdc" }
+- { id: "rt", abbr: "Rt", name: "Ruth", namePl: "Księga Rut", abbrPl: "Rt", testament: vetus, section: historici, vulsearch: "Rt" }
+- { id: "1rg", abbr: "1 Rg", name: "Regum I", namePl: "1 Księga Samuela", abbrPl: "1Sm", testament: vetus, section: historici, vulsearch: "1Rg" }
+- { id: "2rg", abbr: "2 Rg", name: "Regum II", namePl: "2 Księga Samuela", abbrPl: "2Sm", testament: vetus, section: historici, vulsearch: "2Rg" }
+- { id: "3rg", abbr: "3 Rg", name: "Regum III", namePl: "1 Księga Królewska", abbrPl: "1Krl", testament: vetus, section: historici, vulsearch: "3Rg" }
+- { id: "4rg", abbr: "4 Rg", name: "Regum IV", namePl: "2 Księga Królewska", abbrPl: "2Krl", testament: vetus, section: historici, vulsearch: "4Rg" }
+- { id: "1par", abbr: "1 Par", name: "Paralipomenon I", namePl: "1 Księga Kronik", abbrPl: "1Krn", testament: vetus, section: historici, vulsearch: "1Par" }
+- { id: "2par", abbr: "2 Par", name: "Paralipomenon II", namePl: "2 Księga Kronik", abbrPl: "2Krn", testament: vetus, section: historici, vulsearch: "2Par" }
+- { id: "esr", abbr: "Esr", name: "Esdras", namePl: "Księga Ezdrasza", abbrPl: "Ezd", testament: vetus, section: historici, vulsearch: "Esr" }
+- { id: "neh", abbr: "Neh", name: "Nehemias", namePl: "Księga Nehemiasza", abbrPl: "Ne", testament: vetus, section: historici, vulsearch: "Neh" }
+- { id: "tb", abbr: "Tb", name: "Tobias", namePl: "Księga Tobiasza", abbrPl: "Tb", testament: vetus, section: historici, vulsearch: "Tob" }
+- { id: "idt", abbr: "Idt", name: "Iudith", namePl: "Księga Judyty", abbrPl: "Jdt", testament: vetus, section: historici, vulsearch: "Jdt" }
+- { id: "est", abbr: "Est", name: "Esther", namePl: "Księga Estery", abbrPl: "Est", testament: vetus, section: historici, vulsearch: "Est" }
+- { id: "iob", abbr: "Iob", name: "Iob", namePl: "Księga Hioba", abbrPl: "Hi", testament: vetus, section: sapientiales, vulsearch: "Job" }
+- { id: "ps", abbr: "Ps", name: "Psalmi", namePl: "Księga Psalmów", abbrPl: "Ps", testament: vetus, section: sapientiales, vulsearch: "Ps" }
+- { id: "prv", abbr: "Prv", name: "Proverbia", namePl: "Księga Przysłów", abbrPl: "Prz", testament: vetus, section: sapientiales, vulsearch: "Pr" }
+- { id: "eccl", abbr: "Eccl", name: "Ecclesiastes", namePl: "Księga Koheleta", abbrPl: "Koh", testament: vetus, section: sapientiales, vulsearch: "Ecl" }
+- { id: "ct", abbr: "Ct", name: "Canticum Canticorum", namePl: "Pieśń nad Pieśniami", abbrPl: "Pnp", testament: vetus, section: sapientiales, vulsearch: "Ct" }
+- { id: "sap", abbr: "Sap", name: "Sapientia", namePl: "Księga Mądrości", abbrPl: "Mdr", testament: vetus, section: sapientiales, vulsearch: "Sap" }
+- { id: "sir", abbr: "Sir", name: "Ecclesiasticus", namePl: "Mądrość Syracha", abbrPl: "Syr", testament: vetus, section: sapientiales, vulsearch: "Sir" }
+- { id: "is", abbr: "Is", name: "Isaias", namePl: "Księga Izajasza", abbrPl: "Iz", testament: vetus, section: prophetae, vulsearch: "Is" }
+- { id: "ier", abbr: "Ier", name: "Ieremias", namePl: "Księga Jeremiasza", abbrPl: "Jr", testament: vetus, section: prophetae, vulsearch: "Jr" }
+- { id: "lam", abbr: "Lam", name: "Lamentationes", namePl: "Lamentacje", abbrPl: "Lm", testament: vetus, section: prophetae, vulsearch: "Lam" }
+- { id: "bar", abbr: "Bar", name: "Baruch", namePl: "Księga Barucha", abbrPl: "Ba", testament: vetus, section: prophetae, vulsearch: "Bar" }
+- { id: "ez", abbr: "Ez", name: "Ezechiel", namePl: "Księga Ezechiela", abbrPl: "Ez", testament: vetus, section: prophetae, vulsearch: "Ez" }
+- { id: "dn", abbr: "Dn", name: "Daniel", namePl: "Księga Daniela", abbrPl: "Dn", testament: vetus, section: prophetae, vulsearch: "Dn" }
+- { id: "os", abbr: "Os", name: "Osee", namePl: "Księga Ozeasza", abbrPl: "Oz", testament: vetus, section: prophetae, vulsearch: "Os" }
+- { id: "ioel", abbr: "Ioel", name: "Ioel", namePl: "Księga Joela", abbrPl: "Jl", testament: vetus, section: prophetae, vulsearch: "Joel" }
+- { id: "am", abbr: "Am", name: "Amos", namePl: "Księga Amosa", abbrPl: "Am", testament: vetus, section: prophetae, vulsearch: "Am" }
+- { id: "abd", abbr: "Abd", name: "Abdias", namePl: "Księga Abdiasza", abbrPl: "Ab", testament: vetus, section: prophetae, vulsearch: "Abd" }
+- { id: "ion", abbr: "Ion", name: "Ionas", namePl: "Księga Jonasza", abbrPl: "Jon", testament: vetus, section: prophetae, vulsearch: "Jon" }
+- { id: "mi", abbr: "Mi", name: "Michæas", namePl: "Księga Micheasza", abbrPl: "Mi", testament: vetus, section: prophetae, vulsearch: "Mch" }
+- { id: "na", abbr: "Na", name: "Nahum", namePl: "Księga Nahuma", abbrPl: "Na", testament: vetus, section: prophetae, vulsearch: "Nah" }
+- { id: "hab", abbr: "Hab", name: "Habacuc", namePl: "Księga Habakuka", abbrPl: "Ha", testament: vetus, section: prophetae, vulsearch: "Hab" }
+- { id: "so", abbr: "So", name: "Sophonias", namePl: "Księga Sofoniasza", abbrPl: "So", testament: vetus, section: prophetae, vulsearch: "Soph" }
+- { id: "agg", abbr: "Agg", name: "Aggæus", namePl: "Księga Aggeusza", abbrPl: "Ag", testament: vetus, section: prophetae, vulsearch: "Agg" }
+- { id: "za", abbr: "Za", name: "Zacharias", namePl: "Księga Zachariasza", abbrPl: "Za", testament: vetus, section: prophetae, vulsearch: "Zach" }
+- { id: "mal", abbr: "Mal", name: "Malachias", namePl: "Księga Malachiasza", abbrPl: "Ml", testament: vetus, section: prophetae, vulsearch: "Mal" }
+- { id: "1mcc", abbr: "1 Mcc", name: "Machabæorum I", namePl: "1 Księga Machabejska", abbrPl: "1Mch", testament: vetus, section: historici, vulsearch: "1Mcc" }
+- { id: "2mcc", abbr: "2 Mcc", name: "Machabæorum II", namePl: "2 Księga Machabejska", abbrPl: "2Mch", testament: vetus, section: historici, vulsearch: "2Mcc" }
+- { id: "mt", abbr: "Mt", name: "Matthæus", namePl: "Ewangelia wg św. Mateusza", abbrPl: "Mt", testament: novum, section: evangelia, vulsearch: "Mt" }
+- { id: "mc", abbr: "Mc", name: "Marcus", namePl: "Ewangelia wg św. Marka", abbrPl: "Mk", testament: novum, section: evangelia, vulsearch: "Mc" }
+- { id: "lc", abbr: "Lc", name: "Lucas", namePl: "Ewangelia wg św. Łukasza", abbrPl: "Łk", testament: novum, section: evangelia, vulsearch: "Lc" }
+- { id: "io", abbr: "Io", name: "Ioannes", namePl: "Ewangelia wg św. Jana", abbrPl: "J", testament: novum, section: evangelia, vulsearch: "Jo" }
+- { id: "act", abbr: "Act", name: "Actus Apostolorum", namePl: "Dzieje Apostolskie", abbrPl: "Dz", testament: novum, section: acta, vulsearch: "Act" }
+- { id: "rm", abbr: "Rm", name: "ad Romanos", namePl: "List do Rzymian", abbrPl: "Rz", testament: novum, section: epistolae, vulsearch: "Rom" }
+- { id: "1cor", abbr: "1 Cor", name: "ad Corinthios I", namePl: "1 List do Koryntian", abbrPl: "1Kor", testament: novum, section: epistolae, vulsearch: "1Cor" }
+- { id: "2cor", abbr: "2 Cor", name: "ad Corinthios II", namePl: "2 List do Koryntian", abbrPl: "2Kor", testament: novum, section: epistolae, vulsearch: "2Cor" }
+- { id: "gal", abbr: "Gal", name: "ad Galatas", namePl: "List do Galatów", abbrPl: "Ga", testament: novum, section: epistolae, vulsearch: "Gal" }
+- { id: "eph", abbr: "Eph", name: "ad Ephesios", namePl: "List do Efezjan", abbrPl: "Ef", testament: novum, section: epistolae, vulsearch: "Eph" }
+- { id: "phil", abbr: "Phil", name: "ad Philippenses", namePl: "List do Filipian", abbrPl: "Flp", testament: novum, section: epistolae, vulsearch: "Phlp" }
+- { id: "col", abbr: "Col", name: "ad Colossenses", namePl: "List do Kolosan", abbrPl: "Kol", testament: novum, section: epistolae, vulsearch: "Col" }
+- { id: "1th", abbr: "1 Th", name: "ad Thessalonicenses I", namePl: "1 List do Tesaloniczan", abbrPl: "1Tes", testament: novum, section: epistolae, vulsearch: "1Thes" }
+- { id: "2th", abbr: "2 Th", name: "ad Thessalonicenses II", namePl: "2 List do Tesaloniczan", abbrPl: "2Tes", testament: novum, section: epistolae, vulsearch: "2Thes" }
+- { id: "1tim", abbr: "1 Tim", name: "ad Timotheum I", namePl: "1 List do Tymoteusza", abbrPl: "1Tm", testament: novum, section: epistolae, vulsearch: "1Tim" }
+- { id: "2tim", abbr: "2 Tim", name: "ad Timotheum II", namePl: "2 List do Tymoteusza", abbrPl: "2Tm", testament: novum, section: epistolae, vulsearch: "2Tim" }
+- { id: "tit", abbr: "Tit", name: "ad Titum", namePl: "List do Tytusa", abbrPl: "Tt", testament: novum, section: epistolae, vulsearch: "Tit" }
+- { id: "phlm", abbr: "Phlm", name: "ad Philemonem", namePl: "List do Filemona", abbrPl: "Flm", testament: novum, section: epistolae, vulsearch: "Phlm" }
+- { id: "hbr", abbr: "Hbr", name: "ad Hebræos", namePl: "List do Hebrajczyków", abbrPl: "Hbr", testament: novum, section: epistolae, vulsearch: "Hbr" }
+- { id: "iac", abbr: "Iac", name: "Iacobi", namePl: "List św. Jakuba", abbrPl: "Jk", testament: novum, section: epistolae, vulsearch: "Jac" }
+- { id: "1pt", abbr: "1 Pt", name: "Petri I", namePl: "1 List św. Piotra", abbrPl: "1P", testament: novum, section: epistolae, vulsearch: "1Ptr" }
+- { id: "2pt", abbr: "2 Pt", name: "Petri II", namePl: "2 List św. Piotra", abbrPl: "2P", testament: novum, section: epistolae, vulsearch: "2Ptr" }
+- { id: "1io", abbr: "1 Io", name: "Ioannis I", namePl: "1 List św. Jana", abbrPl: "1J", testament: novum, section: epistolae, vulsearch: "1Jo" }
+- { id: "2io", abbr: "2 Io", name: "Ioannis II", namePl: "2 List św. Jana", abbrPl: "2J", testament: novum, section: epistolae, vulsearch: "2Jo" }
+- { id: "3io", abbr: "3 Io", name: "Ioannis III", namePl: "3 List św. Jana", abbrPl: "3J", testament: novum, section: epistolae, vulsearch: "3Jo" }
+- { id: "iud", abbr: "Iud", name: "Iudæ", namePl: "List św. Judy", abbrPl: "Jud", testament: novum, section: epistolae, vulsearch: "Jud" }
+- { id: "apc", abbr: "Apc", name: "Apocalypsis", namePl: "Apokalipsa św. Jana", abbrPl: "Ap", testament: novum, section: apocalypsis, vulsearch: "Apc" }
