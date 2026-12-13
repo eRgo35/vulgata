@@ -23,6 +23,7 @@ test("parses Latin and Polish forms", () => {
   assert.deepEqual(parseReference("1 cor 13", c, n), { book: "1cor", chapter: 13 });
   assert.deepEqual(parseReference("1Sm 3", c, n), { book: "1rg", chapter: 3 });
   assert.deepEqual(parseReference("Matthaeus 5, 3", c, n), { book: "mt", chapter: 5, verse: 3 });
+  assert.deepEqual(parseReference("Lv 3", c, n), { book: "lv", chapter: 3 });
   assert.deepEqual(parseReference("ad Romanos 8", c, n), { book: "rm", chapter: 8 });
 });
 

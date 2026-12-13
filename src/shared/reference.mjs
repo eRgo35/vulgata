@@ -40,13 +40,12 @@ function findBook(name, canon) {
 }
 
 export function parseReference(input, canon, counts) {
-  const match = normalize(input).match(/^(\d?[a-z]+?)(v?)(\d+)(?:[,:](\d+)(?:[-–](\d+))?)?$/);
+  const match = normalize(input).match(/^(\d?[a-z]+?)((?<=^ps)v)?(\d+)(?:[,:](\d+)(?:[-–](\d+))?)?$/);
   if (!match) return null;
   const book = findBook(match[1], canon);
   if (!book) return null;
 
   const vulgateNumber = match[2] === "v";
-  if (vulgateNumber && book.id !== "ps") return null;
   let chapter = Number(match[3]);
   let verse = match[4] && Number(match[4]);
   let verseEnd = match[5] && Number(match[5]);
