@@ -41,3 +41,5 @@ Hand corrections belong in `data/alignments/corrections.yaml`; the build applies
 ## Deployment
 
 Build, then serve `dist/` from any static HTTPS server. No backend is needed. Serve `service-worker.js` with `Cache-Control: no-cache`.
+
+`npm run deploy` runs the full check, then publishes `dist/` to `https://vulgata.c2yz.com/` (VPN only): it copies the build to apex and asks for sudo there to move it into the folder the site's nginx container serves.

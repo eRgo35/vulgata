@@ -27,6 +27,7 @@
 - `npm run import:wujek -- <directory>` regenerates `content/texts/wujek/` from Wikisource page sources, and `npm run import:greek -- <tsv> <directory>` regenerates `sblgnt/` and `swete/`.
 - `tools/align/align.py` regenerates `data/alignments/` and is run by hand (see `README.md`). The build stays Node-only.
 - `npm run audit` runs `npm audit --audit-level=high`.
+- `npm run deploy` runs the check and publishes `dist/` to vulgata.c2yz.com on apex (asks for sudo there). Deploy only when the maintainer asks.
 - `npm run check` runs format:check, lint, docs:check, test, build and audit in that order. CI, if added, must call this same gate.
 
 ## Content conventions

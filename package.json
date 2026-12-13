@@ -19,7 +19,8 @@
     "import:clementine": "node scripts/import-clementine.mjs",
     "import:wujek": "node scripts/import-wujek.mjs",
     "import:greek": "node scripts/import-greek.mjs",
-    "check": "npm run format:check && npm run lint && npm run docs:check && npm run test && npm run build && npm run audit"
+    "check": "npm run format:check && npm run lint && npm run docs:check && npm run test && npm run build && npm run audit",
+    "deploy": "npm run check && rsync -a --delete dist/ apex.c2yz.com:vulgata-dist/ && ssh -t apex.c2yz.com 'sudo rsync -a --delete --chown=root:root --chmod=D755,F644 vulgata-dist/ /home/containers/vulgata/site/ && sudo restorecon -R /home/containers/vulgata/site'"
   },
   "devDependencies": {
     "@biomejs/biome": "2.5.15",
