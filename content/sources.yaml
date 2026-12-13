@@ -17,3 +17,33 @@
   license: Public domain text; Wikisource transcription CC BY-SA 4.0
   attribution: Wikiźródła (pl.wikisource.org), contributors to „Biblia Wujka (1923)”
   texts: [wujek]
+- id: macula-sblgnt
+  name: Novum Testamentum Graece (SBLGNT, MACULA Greek)
+  edition: >-
+    SBL Greek New Testament, ed. Michael W. Holmes, with lemmas, parsing, Strong's numbers and
+    glosses from the MACULA Greek Linguistic Datasets (Clear Bible / Biblica).
+  url: https://github.com/Clear-Bible/macula-greek
+  license: CC BY 4.0
+  attribution: >-
+    SBLGNT © 2010 Society of Biblical Literature and Logos Bible Software. MACULA Greek Linguistic
+    Datasets, available at https://github.com/Clear-Bible/macula-greek/
+  texts: [graece]
+- id: swete
+  name: Vetus Testamentum Graece (LXX, Swete)
+  edition: >-
+    The Old Testament in Greek according to the Septuagint, ed. Henry Barclay Swete. Transcribed by
+    Open Greek and Latin (First1KGreek), one word per line by Nathan D. Smith. Verses rearranged to
+    the Vulgate order. Ecclesiastes is missing from the transcription.
+  url: https://github.com/nathans/lxx-swete
+  license: CC BY-SA 4.0
+  attribution: Open Greek and Latin Project, First1KGreek; nathans/lxx-swete
+  texts: [graece]
+- id: robinson-pierpont
+  name: Textus Byzantinus (Robinson–Pierpont)
+  edition: >-
+    The New Testament in the Original Greek, Byzantine Textform. Shown in brackets only where it
+    explains the wording of the Vulgate.
+  url: https://github.com/byztxt/byzantine-majority-text
+  license: Public domain
+  attribution: Maurice A. Robinson and William G. Pierpont
+  texts: [graece]

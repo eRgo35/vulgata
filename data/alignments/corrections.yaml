@@ -1,0 +1,4 @@
+# Hand corrections, applied by the build over the automatic alignment.
+# "locus" is book/chapter/verse, "verbum" the Latin word (its first occurrence in the verse),
+# "graece" the Greek words of that verse it renders; an empty list means it renders none.
+- { locus: lc/1/28, verbum: plena, graece: [κεχαριτωμένη] }

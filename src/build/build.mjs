@@ -13,10 +13,12 @@ import {
   renderRedirect,
 } from "./render.mjs";
 import { loadSources, renderFontes, validateSources } from "./sources.mjs";
+import { greekStrata, wujekStrata } from "./strata.mjs";
 
 const TEXTS = [
   { id: "vulgata", name: "Vulgata Clementina", lang: "la" },
   { id: "wujek", name: "Wujek (wyd. 1923)", lang: "pl" },
+  { id: "graece", name: "Graece (SBLGNT · LXX)", lang: "grc" },
 ];
 
 const root = fileURLToPath(new URL("../../", import.meta.url));
@@ -48,23 +50,39 @@ function writePage(dist, path, html) {
   writeFileSync(file, html);
 }
 
+// The Greek has no text files of its own: it follows the Latin verses through the alignment.
+function verseStrings(textId, bookId) {
+  if (textId !== "graece") {
+    return loadText(textId, bookId)?.map((verses) =>
+      verses.map((verse) => verse?.lines.join(" ") ?? null),
+    );
+  }
+  return greekStrata(bookId)?.map((verses) =>
+    verses.map((entry) => entry?.g.map(([form]) => form).join(" ") ?? null),
+  );
+}
+
 // Search and the text selector read these; each chapter is an array of verse strings.
+// "strata" holds the words that stand over the Latin.
 function writeTexts(dist, canon, counts) {
+  const strata = { graece: greekStrata, wujek: wujekStrata };
   const texts = TEXTS.map(({ id, name, lang }) => {
-    mkdirSync(resolve(dist, "texts", id), { recursive: true });
+    mkdirSync(resolve(dist, "texts", id, "strata"), { recursive: true });
     const books = [];
     let bytes = 0;
-    for (const book of canon) {
-      const chapters = loadText(id, book.id);
-      if (!chapters) continue;
-      const json = JSON.stringify(
-        chapters.map((verses) => verses.map((verse) => verse?.lines.join(" ") ?? null)),
-      );
-      writeFileSync(resolve(dist, "texts", id, `${book.id}.json`), json);
-      books.push(book.id);
+    const write = (file, content) => {
+      const json = JSON.stringify(content);
+      writeFileSync(resolve(dist, "texts", id, file), json);
       bytes += Buffer.byteLength(json);
+    };
+    for (const book of canon) {
+      const verses = verseStrings(id, book.id);
+      if (!verses) continue;
+      books.push(book.id);
+      write(`${book.id}.json`, verses);
+      if (strata[id]) write(`strata/${book.id}.json`, strata[id](book.id));
     }
-    return { id, name, lang, bytes, books };
+    return { id, name, lang, bytes, books, strata: id in strata };
   });
   const entries = canon.map(({ id, abbr, abbrPl, name, testament, section }) => ({
     id,
@@ -97,7 +115,7 @@ export function build({ dist = resolve(root, "dist") } = {}) {
   cpSync(resolve(root, "static"), dist, { recursive: true });
   cpSync(resolve(root, "styles"), resolve(dist, "styles"), { recursive: true });
   cpSync(resolve(root, "src/runtime"), resolve(dist, "runtime"), { recursive: true });
-  for (const module of ["reference.mjs", "search.mjs"]) {
+  for (const module of ["greek.mjs", "reference.mjs", "search.mjs"]) {
     cpSync(resolve(root, "src/shared", module), resolve(dist, "shared", module));
   }
   const published = writeTexts(dist, canon, counts);

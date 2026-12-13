@@ -1,5 +1,6 @@
 export function normalizeText(value, lang) {
   const plain = value.normalize("NFD").replace(/\p{M}/gu, "").toLowerCase();
+  if (lang === "grc") return plain.replaceAll("ς", "σ");
   if (lang === "pl") return plain.replaceAll("ł", "l");
   if (lang !== "la") return plain;
   return plain
@@ -48,6 +49,28 @@ export function findVerses(text, query, mode) {
   return indexOf(text)
     .filter(({ line }) => needles.every((needle) => line.includes(needle)))
     .map(({ book, chapter, verse }) => ({ book, chapter, verse }));
+}
+
+// strata: { <book>: chapters of { g: [form, lemma, Strong's number, …] } }.
+export function findLemma(strata, query) {
+  const isNumber = /^g\d+$/i.test(query);
+  const wanted = isNumber ? query.toUpperCase() : normalizeText(query, "grc");
+  const hits = [];
+  for (const [book, chapters] of Object.entries(strata)) {
+    chapters.forEach((verses, chapter) => {
+      verses.forEach((entry, verse) => {
+        const forms = (entry?.g ?? [])
+          .filter(([, lemma = "", strong]) =>
+            isNumber ? strong === wanted : normalizeText(lemma, "grc") === wanted,
+          )
+          .map(([form]) => form);
+        if (forms.length) {
+          hits.push({ book, chapter: chapter + 1, verse: verse + 1, forms: forms.join(" ") });
+        }
+      });
+    });
+  }
+  return hits;
 }
 
 export function highlight(verse, query, mode, lang) {

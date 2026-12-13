@@ -69,7 +69,7 @@ test("only the Clementine texts are precached", () => {
   const urls = JSON.parse(worker.match(/const PRECACHE_URLS = (.*);/)[1]);
   assert.ok(urls.includes("/texts/vulgata/lc.json"));
   assert.ok(urls.includes("/quaere/"));
-  assert.ok(!urls.some((url) => url.startsWith("/texts/wujek/")));
+  assert.ok(!urls.some((url) => /^\/texts\/(wujek|graece)\//.test(url)));
 });
 
 test("browser modules ship without build-only code", () => {

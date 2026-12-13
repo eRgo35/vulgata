@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
-import { findVerses, highlight, normalizeText } from "../../src/shared/search.mjs";
+import { findLemma, findVerses, highlight, normalizeText } from "../../src/shared/search.mjs";
 
 const latin = {
   lang: "la",
@@ -48,4 +48,16 @@ test("highlight marks the original spelling", () => {
     { text: "gratia plena", hit: true },
     { text: " :", hit: false },
   ]);
+});
+
+test("a Greek lemma or Strong's number finds every form", () => {
+  const strata = {
+    lc: [[null, { g: [["χάριν·", "χάρις", "G5485"], ["[χάρις]", "χάρις", "G5485"], ["ἄνω"]] }]],
+  };
+  const expected = [{ book: "lc", chapter: 1, verse: 2, forms: "χάριν· [χάρις]" }];
+  for (const query of ["χάρις", "χαρις", "G5485", "g5485"]) {
+    assert.deepEqual(findLemma(strata, query), expected, query);
+  }
+  assert.deepEqual(findLemma(strata, "G548"), []);
+  assert.deepEqual(findLemma(strata, "gratia"), []);
 });
