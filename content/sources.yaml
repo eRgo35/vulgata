@@ -1,0 +1,9 @@
+- id: vulsearch
+  name: Clementine Vulgate Project
+  edition: >-
+    Biblia Sacra juxta Vulgatam Clementinam, source text revision of 2020-04-09,
+    from the mirror github.com/BibleGet-I-O/Clementine-Vulgate
+  url: https://vulsearch.sourceforge.net/
+  license: Public domain
+  attribution: Clementine Vulgate Project (vulsearch.sourceforge.net)
+  texts: [vulgata]

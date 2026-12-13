@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="la" data-type="clarus">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <title>{{title}}</title>
+    <meta name="description" content="Biblia Sacra Vulgatæ editionis">
+    <script>
+      try {
+        const thema = localStorage.getItem("vulgata.thema");
+        if (thema) document.documentElement.dataset.theme = thema;
+        if (localStorage.getItem("vulgata.modus") === "classicus")
+          document.documentElement.dataset.type = "classicus";
+      } catch {}
+    </script>
+    <link rel="manifest" href="/manifest.webmanifest">
+    <link rel="icon" type="image/svg+xml" href="/icons/source.svg">
+    <link rel="apple-touch-icon" href="/icons/icon-192.png">
+    <link rel="stylesheet" href="/styles/tokens.css">
+    <link rel="stylesheet" href="/styles/base.css">
+    <link rel="stylesheet" href="/styles/ornament.css">
+    <link rel="stylesheet" href="/styles/reader.css">
+    <script type="module" src="/runtime/entry.mjs"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Ad textum principalem</a>
+    <div class="frame">
+      <div class="desk">
+        <header class="header">
+          <a class="brand" href="/" aria-label="Vulgata">✠ &nbsp; VULGATA &nbsp; ✠</a>
+          <nav class="switcher" aria-label="Opera"><a href="https://ecclesia.c2yz.com/">Ecclesia</a> <span aria-current="page">Vulgata</span></nav>
+          <div class="controls">
+            <a class="pill" href="/fontes/">Fontes</a>
+            <button class="pill" type="button" data-control="thema"><span data-control-label>Thema: Systema</span></button>
+            <button class="pill" type="button" data-control="modus"><span data-control-label>Modus: Clarus</span></button>
+          </div>
+        </header>
+        <p class="running" aria-hidden="true">{{running}}</p>
+        <div class="work">
+          <nav class="libri" id="libri" popover aria-label="Libri">
+            <div class="libri-head">
+              <nav class="switcher" aria-label="Opera"><a href="https://ecclesia.c2yz.com/">Ecclesia</a> <span aria-current="page">Vulgata</span></nav>
+              <button class="pill libri-close" type="button" popovertarget="libri" popovertargetaction="hide" aria-label="Claude">✕</button>
+            </div>
+            {{libri}}
+            <div class="libri-foot">
+              <button class="pill" type="button" data-control="thema"><span data-control-label>Thema: Systema</span></button>
+              <button class="pill" type="button" data-control="modus"><span data-control-label>Modus: Clarus</span></button>
+              <a class="pill" href="/fontes/">Fontes</a>
+            </div>
+          </nav>
+          <main class="read" id="main" tabindex="-1">
+            {{body}}
+          </main>
+        </div>
+      </div>
+    </div>
+    {{thumbbar}}
+  </body>
+</html>

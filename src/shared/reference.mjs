@@ -40,7 +40,9 @@ function findBook(name, canon) {
 }
 
 export function parseReference(input, canon, counts) {
-  const match = normalize(input).match(/^(\d?[a-z]+?)((?<=^ps)v)?(\d+)(?:[,:](\d+)(?:[-–](\d+))?)?$/);
+  const match = normalize(input).match(
+    /^(\d?[a-z]+?)((?<=^ps)v)?(\d+)(?:[,:](\d+)(?:[-–](\d+))?)?$/,
+  );
   if (!match) return null;
   const book = findBook(match[1], canon);
   if (!book) return null;
