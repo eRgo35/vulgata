@@ -51,3 +51,28 @@ test("the service worker precaches every page", () => {
   assert.ok(urls.length >= 1336);
   assert.match(worker, /const VERSION = "vulgata-[0-9a-f]{64}";/);
 });
+
+test("the catalog lists books with chapter counts and the files of each text", () => {
+  const { canon, texts } = JSON.parse(readFileSync(join(dist, "catalog.json"), "utf8"));
+  assert.equal(canon.length, 73);
+  assert.equal(canon.find((book) => book.id === "lc").chapters, 24);
+  assert.equal(texts.find((text) => text.id === "vulgata").books.length, 73);
+  assert.equal(texts.find((text) => text.id === "wujek").books.length, 66);
+  const luke = JSON.parse(readFileSync(join(dist, "texts/vulgata/lc.json"), "utf8"));
+  assert.match(luke[0][27], /^Et ingressus angelus ad eam dixit : Ave gratia plena/);
+  const daniel = JSON.parse(readFileSync(join(dist, "texts/wujek/dn.json"), "utf8"));
+  assert.equal(daniel[2][30], null);
+});
+
+test("only the Clementine texts are precached", () => {
+  const worker = readFileSync(join(dist, "service-worker.js"), "utf8");
+  const urls = JSON.parse(worker.match(/const PRECACHE_URLS = (.*);/)[1]);
+  assert.ok(urls.includes("/texts/vulgata/lc.json"));
+  assert.ok(urls.includes("/quaere/"));
+  assert.ok(!urls.some((url) => url.startsWith("/texts/wujek/")));
+});
+
+test("browser modules ship without build-only code", () => {
+  assert.ok(existsSync(join(dist, "shared/reference.mjs")));
+  assert.ok(!existsSync(join(dist, "shared/canon.mjs")));
+});

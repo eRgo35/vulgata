@@ -5,8 +5,19 @@ import { fileURLToPath } from "node:url";
 import { loadCanon } from "../shared/canon.mjs";
 import { loadText } from "./clementine.mjs";
 import { writeManifest, writeServiceWorker } from "./pwa.mjs";
-import { renderChapterPage, renderLibri, renderPage, renderRedirect } from "./render.mjs";
+import {
+  renderChapterPage,
+  renderLibri,
+  renderPage,
+  renderQuaere,
+  renderRedirect,
+} from "./render.mjs";
 import { loadSources, renderFontes, validateSources } from "./sources.mjs";
+
+const TEXTS = [
+  { id: "vulgata", name: "Vulgata Clementina", lang: "la" },
+  { id: "wujek", name: "Wujek (wyd. 1923)", lang: "pl" },
+];
 
 const root = fileURLToPath(new URL("../../", import.meta.url));
 
@@ -37,9 +48,42 @@ function writePage(dist, path, html) {
   writeFileSync(file, html);
 }
 
+// Search and the text selector read these; each chapter is an array of verse strings.
+function writeTexts(dist, canon, counts) {
+  const texts = TEXTS.map(({ id, name, lang }) => {
+    mkdirSync(resolve(dist, "texts", id), { recursive: true });
+    const books = [];
+    let bytes = 0;
+    for (const book of canon) {
+      const chapters = loadText(id, book.id);
+      if (!chapters) continue;
+      const json = JSON.stringify(
+        chapters.map((verses) => verses.map((verse) => verse?.lines.join(" ") ?? null)),
+      );
+      writeFileSync(resolve(dist, "texts", id, `${book.id}.json`), json);
+      books.push(book.id);
+      bytes += Buffer.byteLength(json);
+    }
+    return { id, name, lang, bytes, books };
+  });
+  const entries = canon.map(({ id, abbr, abbrPl, name, testament, section }) => ({
+    id,
+    abbr,
+    abbrPl,
+    name,
+    testament,
+    section,
+    chapters: counts[id],
+  }));
+  writeFileSync(resolve(dist, "catalog.json"), JSON.stringify({ canon: entries, texts }));
+}
+
 export function build({ dist = resolve(root, "dist") } = {}) {
   const sources = loadSources();
-  validateSources(sources, ["vulgata"]);
+  validateSources(
+    sources,
+    TEXTS.map((text) => text.id),
+  );
   const canon = loadCanon();
   const texts = new Map(canon.map((book) => [book.id, loadText("vulgata", book.id)]));
   const counts = Object.fromEntries(canon.map((book) => [book.id, texts.get(book.id).length]));
@@ -52,6 +96,10 @@ export function build({ dist = resolve(root, "dist") } = {}) {
   cpSync(resolve(root, "static"), dist, { recursive: true });
   cpSync(resolve(root, "styles"), resolve(dist, "styles"), { recursive: true });
   cpSync(resolve(root, "src/runtime"), resolve(dist, "runtime"), { recursive: true });
+  for (const module of ["reference.mjs", "search.mjs"]) {
+    cpSync(resolve(root, "src/shared", module), resolve(dist, "shared", module));
+  }
+  writeTexts(dist, canon, counts);
 
   for (const book of canon) {
     texts.get(book.id).forEach((verses, index) => {
@@ -60,6 +108,17 @@ export function build({ dist = resolve(root, "dist") } = {}) {
     });
   }
   writePage(dist, "", renderRedirect("/gn/1/"));
+  writePage(
+    dist,
+    "quaere",
+    renderPage({
+      title: "Quaere · Vulgata",
+      running: "Quaere",
+      label: "Libri",
+      libri: renderLibri(canon, counts, {}),
+      body: renderQuaere(TEXTS),
+    }),
+  );
   writePage(
     dist,
     "fontes",
@@ -75,7 +134,7 @@ export function build({ dist = resolve(root, "dist") } = {}) {
   writeManifest(resolve(dist, "manifest.webmanifest"));
   const files = outputFiles(dist);
   writeServiceWorker(resolve(dist, "service-worker.js"), {
-    precacheUrls: files.map(publicUrl),
+    precacheUrls: files.filter((file) => !/^texts\/(?!vulgata\/)/.test(file)).map(publicUrl),
     version: `vulgata-${cacheVersion(dist, files)}`,
   });
   return files.length;

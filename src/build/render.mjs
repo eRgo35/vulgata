@@ -183,6 +183,60 @@ export function renderChapterPage({ canon, counts, book, number, verses, initial
   });
 }
 
+function renderChoices(name, type, choices, checked) {
+  return choices
+    .map(
+      ([value, label]) =>
+        `<label><input type="${type}" name="${name}" value="${value}"${checked.includes(value) ? " checked" : ""}> ${escapeHtml(label)}</label>`,
+    )
+    .join("");
+}
+
+export function renderQuaere(texts) {
+  const modes = renderChoices(
+    "modus",
+    "radio",
+    [
+      ["verba", "Verba exacta"],
+      ["locutio", "Locutio"],
+    ],
+    ["verba"],
+  );
+  const testaments = renderChoices(
+    "testamentum",
+    "radio",
+    [
+      ["omnia", "Omnia"],
+      ["vetus", "Vetus"],
+      ["novum", "Novum"],
+    ],
+    ["omnia"],
+  );
+  const versions = renderChoices(
+    "textus",
+    "checkbox",
+    texts.map((text) => [text.id, text.name]),
+    ["vulgata"],
+  );
+  const sections = Object.entries(SECTIONS)
+    .map(([id, label]) => `<option value="${id}">${label}</option>`)
+    .join("");
+  return `<section class="quaere"><h1>Quaere</h1>
+<form class="quaere-forma" role="search">
+<div class="quaere-linea"><input type="search" name="q" aria-label="Quaere" placeholder="Verba vel locus: Lc 1,28" autocomplete="off" enterkeyhint="search"><button class="pill" type="submit">Quaere</button></div>
+<fieldset><legend>Modus</legend>${modes}</fieldset>
+<fieldset><legend>Testamentum</legend>${testaments}</fieldset>
+<fieldset><legend>Versiones</legend>${versions}</fieldset>
+<fieldset><legend>Pars</legend><select name="pars" aria-label="Pars"><option value="omnes">Omnes partes</option>${sections}</select></fieldset>
+</form>
+<a class="pill" data-locus hidden></a>
+<p role="status" data-quaere-status></p>
+<div class="distributio" data-distributio aria-hidden="true" hidden></div>
+<ol class="eventus-index" data-eventus></ol>
+<button class="pill" type="button" data-plura hidden>Plura</button>
+</section>`;
+}
+
 export function renderRedirect(href) {
   return `<!doctype html>
 <html lang="la">

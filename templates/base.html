@@ -20,6 +20,8 @@
     <link rel="stylesheet" href="/styles/base.css">
     <link rel="stylesheet" href="/styles/ornament.css">
     <link rel="stylesheet" href="/styles/reader.css">
+    <link rel="stylesheet" href="/styles/textus.css">
+    <link rel="stylesheet" href="/styles/quaere.css">
     <script type="module" src="/runtime/entry.mjs"></script>
   </head>
   <body>
@@ -29,7 +31,9 @@
         <header class="header">
           <a class="brand" href="/" aria-label="Vulgata">✠ &nbsp; VULGATA &nbsp; ✠</a>
           <nav class="switcher" aria-label="Opera"><a href="https://ecclesia.c2yz.com/">Ecclesia</a> <span aria-current="page">Vulgata</span></nav>
+          <form class="quaestio" action="/quaere/" role="search"><input type="search" name="q" aria-label="Quaere" placeholder="Quaere… vel locum: Lc 1,28" autocomplete="off" enterkeyhint="search"></form>
           <div class="controls">
+            <select class="pill" data-textus-choice aria-label="Textus"><option value="vulgata">Vulgata</option><option value="wujek">Wujek (1923)</option><option value="parallelus">Vulgata | Wujek</option></select>
             <a class="pill" href="/fontes/">Fontes</a>
             <button class="pill" type="button" data-control="thema"><span data-control-label>Thema: Systema</span></button>
             <button class="pill" type="button" data-control="modus"><span data-control-label>Modus: Clarus</span></button>
@@ -42,14 +46,17 @@
               <nav class="switcher" aria-label="Opera"><a href="https://ecclesia.c2yz.com/">Ecclesia</a> <span aria-current="page">Vulgata</span></nav>
               <button class="pill libri-close" type="button" popovertarget="libri" popovertargetaction="hide" aria-label="Claude">✕</button>
             </div>
+            <form class="quaestio" action="/quaere/" role="search"><input type="search" name="q" aria-label="Quaere" placeholder="Verba vel locus…" autocomplete="off" enterkeyhint="search"></form>
             {{libri}}
             <div class="libri-foot">
+              <select class="pill" data-textus-choice aria-label="Textus"><option value="vulgata">Vulgata</option><option value="wujek">Wujek (1923)</option><option value="parallelus">Vulgata | Wujek</option></select>
               <button class="pill" type="button" data-control="thema"><span data-control-label>Thema: Systema</span></button>
               <button class="pill" type="button" data-control="modus"><span data-control-label>Modus: Clarus</span></button>
               <a class="pill" href="/fontes/">Fontes</a>
             </div>
           </nav>
           <main class="read" id="main" tabindex="-1">
+            <p class="nuntius" role="status" data-status></p>
             {{body}}
           </main>
         </div>

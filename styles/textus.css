@@ -1,0 +1,90 @@
+/* Text selector: each verse carries the Latin (.vt) and, once loaded, the Polish (.vp) */
+.vp {
+  display: none;
+}
+
+.deest,
+.deest-liber {
+  color: var(--color-muted);
+  font-style: italic;
+}
+
+.deest-liber {
+  display: none;
+  text-align: center;
+}
+
+[data-textus="wujek"] .deest-liber,
+[data-textus="parallelus"] .deest-liber {
+  display: block;
+}
+
+[data-textus="wujek"] .vt {
+  display: none;
+}
+
+[data-textus="wujek"] .vp {
+  display: inline;
+}
+
+[data-textus="parallelus"] .verse > .vn {
+  position: relative;
+  top: 0.75em;
+  align-self: start;
+  visibility: visible;
+}
+
+[data-textus="wujek"] .verse:has(.initial) > .vn {
+  position: static;
+  visibility: visible;
+}
+
+[data-textus="wujek"] .verse:has(.line) {
+  display: inline;
+  padding-left: 0;
+}
+
+[data-textus="wujek"] .verse:has(.line) > .vn {
+  position: relative;
+  top: 0;
+}
+
+[data-textus="parallelus"] .textus p {
+  text-align: start;
+}
+
+[data-textus="parallelus"] .verse {
+  display: grid;
+  grid-template-columns: 2.1em minmax(0, 1fr);
+  gap: 0 0.4em;
+  padding: 0.45em 0;
+  border-bottom: 1px dotted var(--color-rule-soft);
+}
+
+[data-textus="parallelus"] .vt,
+[data-textus="parallelus"] .vp {
+  display: block;
+  grid-column: 2;
+}
+
+[data-textus="parallelus"] .vp {
+  color: var(--color-muted);
+}
+
+.nuntius {
+  margin: 0;
+  color: var(--color-accent);
+  text-align: center;
+}
+
+@media (min-width: 48rem) {
+  [data-textus="parallelus"] .verse {
+    grid-template-columns: 2.1em minmax(0, 1fr) minmax(0, 1fr);
+    gap: 0 1.2em;
+  }
+
+  [data-textus="parallelus"] .vp {
+    grid-column: 3;
+    color: inherit;
+  }
+}

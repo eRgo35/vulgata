@@ -52,6 +52,5 @@ test("Daniel 3 and 4 are moved to Vulgate numbering around the missing canticle"
 test("no Wujek verse contains markup", () => {
   for (const { id } of loadCanon())
     for (const chapter of loadText("wujek", id) ?? [])
-      for (const verse of chapter)
-        if (verse) assert.match(verse.lines[0], /^[^{}<>|=&]{2,}$/, id);
+      for (const verse of chapter) if (verse) assert.match(verse.lines[0], /^[^{}<>|=&]{2,}$/, id);
 });

@@ -1,0 +1,120 @@
+/* Search */
+.quaestio input,
+.quaere-linea input {
+  width: 100%;
+  min-height: 2.75rem;
+  padding-inline: 0.8rem;
+  border: 3px double var(--color-rule);
+  border-radius: 0;
+  background: var(--color-raised);
+  font-size: 1rem;
+}
+
+.header .quaestio {
+  flex: 0 1 20rem;
+}
+
+.quaere h1 {
+  margin: 0 0 1rem;
+  color: var(--color-accent);
+  font-weight: 400;
+  text-align: center;
+}
+
+.quaere-linea {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.quaere fieldset {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0 1.1rem;
+  margin: 0.4rem 0 0;
+  padding: 0;
+  border: 0;
+}
+
+.quaere legend {
+  float: left;
+  min-width: 7rem;
+  color: var(--color-muted);
+  font-style: italic;
+}
+
+.quaere label {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  min-height: 2.75rem;
+}
+
+.quaere input:is([type="radio"], [type="checkbox"]) {
+  width: 1.15rem;
+  height: 1.15rem;
+  accent-color: var(--color-accent);
+}
+
+.quaere select {
+  min-height: 2.75rem;
+  border: 3px double var(--color-rule);
+  background: var(--color-raised);
+}
+
+.distributio {
+  display: flex;
+  align-items: flex-end;
+  gap: 1px;
+  height: 3rem;
+  border-bottom: 1px solid var(--color-rule);
+}
+
+.distributio span {
+  flex: 1;
+  background: var(--color-accent);
+}
+
+.distributio .vacuum {
+  background: var(--color-rule-soft);
+}
+
+.distributio[hidden] {
+  display: none;
+}
+
+.eventus-index {
+  margin: 1rem 0;
+  padding: 0;
+  list-style: none;
+}
+
+.eventus {
+  margin-bottom: 0.8rem;
+  padding: 0.7rem 0.9rem;
+  border: 3px double var(--color-rule);
+  font-family: var(--font-prayer);
+  line-height: 1.6;
+}
+
+.eventus p {
+  margin: 0.3rem 0 0;
+}
+
+.eventus .eventus-caput {
+  margin: 0;
+  color: var(--color-muted);
+  font-size: 0.9rem;
+}
+
+.eventus-caput a {
+  display: inline-block;
+  min-height: 2rem;
+  font-size: 1.15rem;
+}
+
+.eventus mark {
+  border-bottom: 2px solid var(--color-accent);
+  background: var(--color-active);
+  color: inherit;
+}

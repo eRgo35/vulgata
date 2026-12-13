@@ -226,3 +226,18 @@ test("unknown and removed URLs, non-GET requests, and other origins bypass the w
     assert.equal(event.pending.length, 0);
   }
 });
+
+test("optional texts come from the network, fall back to the cache and survive updates", async (t) => {
+  let online = true;
+  const fetchImpl = async () => {
+    if (!online) throw new TypeError("offline");
+    return new Response("łaska");
+  };
+  const worker = workerHarness(compiledWorker(t), { fetchImpl });
+  const path = "/texts/wujek/lc.json";
+  assert.equal(await readResource(worker, path), "łaska");
+  await lifecycle(worker, "activate");
+  online = false;
+  assert.equal(await readResource(worker, path), "łaska");
+  await assert.rejects(readResource(worker, "/texts/wujek/mt.json"), /offline/);
+});

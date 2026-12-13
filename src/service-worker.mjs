@@ -33,10 +33,26 @@ self.addEventListener("fetch", (event) => {
 
   if (PRECACHE_URLS.includes(url.pathname)) {
     event.respondWith(cacheFirst(request, url.pathname));
+  } else if (url.pathname.startsWith("/texts/")) {
+    event.respondWith(networkFirst(request, url.pathname));
   }
 });
 
 async function cacheFirst(request, path) {
   const cache = await caches.open(VERSION);
   return (await cache.match(path)) ?? fetch(request);
+}
+
+// Optional texts outlive site versions: "pack-<text>" caches are not deleted on activate.
+async function networkFirst(request, path) {
+  const cache = await caches.open(`pack-${path.split("/")[2]}`);
+  try {
+    const response = await fetch(request);
+    if (response.ok) await cache.put(path, response.clone());
+    return response;
+  } catch (error) {
+    const saved = await cache.match(path);
+    if (saved) return saved;
+    throw error;
+  }
 }
