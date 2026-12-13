@@ -31,7 +31,10 @@ test("roman numerals", () => {
 
 test("Lc 1 renders verses, anchors and the initial", () => {
   const html = chapterHtml("lc", 1);
-  assert.match(html, /<article class="lectio" lang="la" data-book="lc" data-chapter="1">/);
+  assert.match(
+    html,
+    /<article class="lectio" lang="la" data-book="lc" data-chapter="1" data-locus="Lc 1">/,
+  );
   assert.match(html, /<span class="verse" id="28"><a class="vn" href="#28">28<\/a>/);
   assert.match(
     html,
@@ -85,5 +88,5 @@ test("Libri marks the current book and chapter and shows its testament", () => {
   assert.match(html, /<a href="\/lc\/24\/"/);
   assert.match(html, /data-testament="novum" aria-pressed="true"/);
   assert.match(html, /<div class="libri-list" data-testament="vetus" hidden>/);
-  assert.equal(html.match(/<details /g).length, 73);
+  assert.equal(html.match(/<details name="libri"/g).length, 73);
 });

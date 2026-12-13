@@ -1,0 +1,308 @@
+[data-signum="burgundy"],
+[data-color="burgundy"] {
+  --signum: var(--color-ribbon-burgundy);
+}
+
+[data-signum="gold"],
+[data-color="gold"] {
+  --signum: var(--color-ribbon-gold);
+}
+
+[data-signum="olive"],
+[data-color="olive"] {
+  --signum: var(--color-ribbon-olive);
+}
+
+[data-signum="slate"],
+[data-color="slate"] {
+  --signum: var(--color-ribbon-slate);
+}
+
+[data-signum="plum"],
+[data-color="plum"] {
+  --signum: var(--color-ribbon-plum);
+}
+
+/* Marks in the text */
+.verse {
+  cursor: pointer;
+}
+
+.verse[data-signum] :is(.vt, .vp) {
+  text-decoration: underline 3px var(--signum);
+  text-underline-offset: 0.28em;
+  text-decoration-skip-ink: none;
+}
+
+.verse[data-nota] .vt::after {
+  color: var(--color-accent);
+  content: " ✎" / " (nota)";
+}
+
+.verse.electus :is(.vt, .vp) {
+  background: var(--color-active);
+  box-shadow: 0 0 0 3px var(--color-active);
+  box-decoration-break: clone;
+}
+
+/* Verse panel: bottom bar, or the right column from 80rem */
+.locus {
+  position: fixed;
+  z-index: 11;
+  inset: auto 0 0;
+  display: none;
+  max-width: 40rem;
+  margin-inline: auto;
+  padding: 0.4rem 0.6rem calc(0.55rem + env(safe-area-inset-bottom));
+  border-top: 3px double var(--color-ornament);
+  background: var(--color-raised);
+  box-shadow: 0 -0.6rem 1.4rem var(--color-shadow);
+}
+
+.locus.apertus {
+  display: block;
+}
+
+.locus-invitatio {
+  display: none;
+  color: var(--color-muted);
+  font-style: italic;
+  text-align: center;
+}
+
+.locus button {
+  min-width: 2.75rem;
+  min-height: 2.75rem;
+  border: 3px double var(--color-rule);
+  background: var(--color-deep-raised);
+  color: var(--color-text);
+}
+
+.locus-caput {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  color: var(--color-accent);
+  font-size: 1.2rem;
+}
+
+.locus-caput strong {
+  font-weight: 400;
+}
+
+.locus-caput button {
+  border: 0;
+  background: transparent;
+}
+
+.locus-pagina {
+  max-height: 45dvh;
+  padding-bottom: 0.6rem;
+  overflow-y: auto;
+}
+
+.locus-pagina h3 {
+  margin: 0.4rem 0 0;
+  color: var(--color-accent);
+  font-size: 0.95rem;
+  font-variant: small-caps;
+  font-weight: 400;
+  letter-spacing: 0.06em;
+}
+
+.locus-pagina p {
+  margin: 0 0 0.5rem;
+  font-family: var(--font-prayer);
+  line-height: 1.6;
+}
+
+.signa {
+  display: flex;
+  gap: 0.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.signa button {
+  flex: 1;
+  background: var(--signum, var(--color-raised));
+}
+
+.signa [aria-pressed="true"] {
+  outline: 2px solid var(--color-text);
+  outline-offset: 2px;
+}
+
+.locus textarea {
+  display: block;
+  width: 100%;
+  padding: 0.5rem;
+  border: 3px double var(--color-rule);
+  border-radius: 0;
+  background: var(--color-raised);
+  color: inherit;
+  font: inherit;
+  font-size: 1rem;
+  resize: vertical;
+}
+
+.locus-nuntius {
+  margin: 0;
+  color: var(--color-muted);
+  font-style: italic;
+}
+
+.locus-actiones {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 0.4rem;
+}
+
+.locus-actiones button {
+  min-height: 60px;
+  padding: 0;
+  font-size: clamp(0.8rem, 3.6vw, 0.95rem);
+}
+
+.locus-actiones [aria-expanded="true"] {
+  background: var(--color-active);
+  color: var(--color-accent);
+}
+
+/* Index */
+.signacula ol {
+  margin: 0;
+  padding: 0 0.6rem;
+  list-style: none;
+}
+
+.nuper a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 2.75rem;
+  padding-inline: 0.7rem;
+  border: 1px solid var(--color-rule-soft);
+  font-style: normal;
+  text-decoration: none;
+}
+
+.fasciculi li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.signacula li {
+  border-left: 6px solid var(--signum, var(--color-rule-soft));
+}
+
+.signacula li + li {
+  margin-top: 0.3rem;
+}
+
+.signacula li a {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+  min-height: 2.75rem;
+  padding-inline: 0.6rem;
+  background: var(--color-raised);
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.signacula li small {
+  overflow: hidden;
+  color: var(--color-muted);
+  text-overflow: ellipsis;
+}
+
+.signacula > p {
+  margin: 0;
+  padding: 0.5rem 0.6rem;
+}
+
+.signacula > p:empty {
+  padding: 0;
+}
+
+.signacula-tabella {
+  display: flex;
+  gap: 0.4rem;
+}
+
+.signacula-tabella .pill {
+  flex: 1;
+  cursor: pointer;
+}
+
+.signacula-tabella .pill:focus-within {
+  outline: 2px solid var(--color-focus);
+  outline-offset: 2px;
+}
+
+.nuper {
+  display: flex;
+  flex: none;
+  align-items: center;
+  gap: 0.4rem;
+  overflow-x: auto;
+  color: var(--color-muted);
+  font-style: italic;
+  white-space: nowrap;
+}
+
+.nuper[hidden] {
+  display: none;
+}
+
+/* Optional texts */
+.fasciculi ul {
+  padding: 0;
+  list-style: none;
+}
+
+.fasciculi h2 {
+  color: var(--color-accent);
+  font-size: 1.2rem;
+  font-weight: 400;
+}
+
+@media (min-width: 72rem) and (max-width: 79.99rem) {
+  .locus {
+    margin-inline: calc(var(--sidebar-desktop) + 2rem) auto;
+  }
+}
+
+@media (min-width: 80rem) {
+  .work:has(.locus) {
+    grid-template-columns: var(--sidebar-desktop) minmax(0, 1fr) 19rem;
+  }
+
+  .locus,
+  .locus.apertus {
+    position: sticky;
+    top: 0;
+    display: block;
+    align-self: start;
+    max-height: 100dvh;
+    margin: 0;
+    padding: 1.2rem 1rem;
+    overflow-y: auto;
+    border-top: 0;
+    background: transparent;
+    box-shadow: none;
+  }
+
+  .locus:not(.apertus) .locus-invitatio {
+    display: block;
+  }
+
+  .locus-actiones {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .locus-actiones button {
+    min-height: 2.75rem;
+  }
+}

@@ -76,6 +76,7 @@ function writeTexts(dist, canon, counts) {
     chapters: counts[id],
   }));
   writeFileSync(resolve(dist, "catalog.json"), JSON.stringify({ canon: entries, texts }));
+  return texts;
 }
 
 export function build({ dist = resolve(root, "dist") } = {}) {
@@ -99,7 +100,7 @@ export function build({ dist = resolve(root, "dist") } = {}) {
   for (const module of ["reference.mjs", "search.mjs"]) {
     cpSync(resolve(root, "src/shared", module), resolve(dist, "shared", module));
   }
-  writeTexts(dist, canon, counts);
+  const published = writeTexts(dist, canon, counts);
 
   for (const book of canon) {
     texts.get(book.id).forEach((verses, index) => {
@@ -127,7 +128,10 @@ export function build({ dist = resolve(root, "dist") } = {}) {
       running: "Fontes",
       label: "Libri",
       libri: renderLibri(canon, counts, {}),
-      body: renderFontes(sources),
+      body: renderFontes(
+        sources,
+        published.filter((text) => text.id !== "vulgata"),
+      ),
     }),
   );
 

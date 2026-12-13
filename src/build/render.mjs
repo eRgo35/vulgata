@@ -103,7 +103,7 @@ function renderTurn(link, rel, text) {
 export function renderChapter({ book, number, verses, initials, prev, next }) {
   const hebrew = book.id === "ps" ? ` (${psalmVulgateToHebrew(number)})` : "";
   const testament = book.testament === "vetus" ? "Vetus Testamentum" : "Novum Testamentum";
-  return `<article class="lectio" lang="la" data-book="${book.id}" data-chapter="${number}">
+  return `<article class="lectio" lang="la" data-book="${book.id}" data-chapter="${number}" data-locus="${book.abbr} ${number}">
 <p class="crumb">${testament} · ${SECTIONS[book.section]}</p>
 <h1>${escapeHtml(book.name)}</h1><p class="caput">${chapterTitle(book, number)}${hebrew}</p>
 <div class="textus">
@@ -144,8 +144,28 @@ export function renderLibri(canon, counts, current) {
     return `<div class="libri-list" data-testament="${id}"${id === shown ? "" : " hidden"}>${rows.join("\n")}</div>`;
   });
   return `<div class="testaments" role="group" aria-label="Testamentum">${buttons.join("")}</div>
-<div class="libri-scroll">${lists.join("\n")}</div>`;
+<div class="libri-scroll"><details class="signacula"><summary><span>Signacula</span><small data-signacula-numerus>0</small></summary><ol data-signacula></ol>
+<p class="signacula-tabella"><button class="pill" type="button" data-exporta>Exporta</button><label class="pill">Importa<input class="visually-hidden" type="file" accept="application/json,.json" data-importa></label></p><p role="status" data-tabella-nuntius></p></details>
+${lists.join("\n")}</div>
+<nav class="nuper" aria-label="Nuper lecta" data-nuper hidden></nav>`;
 }
+
+const SIGNA = [
+  ["burgundy", "Rubrum"],
+  ["gold", "Aureum"],
+  ["olive", "Olivaceum"],
+  ["slate", "Cæruleum"],
+  ["plum", "Purpureum"],
+];
+
+const LOCUS = `<aside class="locus" aria-label="Versus electus"><p class="locus-invitatio">Elige versum, ut eum signes vel compares.</p>
+<div class="locus-corpus" hidden>
+<div class="locus-caput"><strong role="status" data-nomen></strong><button type="button" data-actio="claude" aria-label="Claude">✕</button></div>
+<div class="locus-pagina" data-pagina="signa" hidden><div class="signa" role="group" aria-label="Color signaculi">${SIGNA.map(([color, label]) => `<button type="button" data-color="${color}" aria-pressed="false" aria-label="${label}"></button>`).join("")}<button type="button" data-color="" aria-pressed="true" aria-label="Sine signaculo">∅</button></div><label>Nota<textarea rows="3"></textarea></label></div>
+<div class="locus-pagina" data-pagina="compara" hidden></div>
+<p class="locus-nuntius" role="status" data-nuntius></p>
+<div class="locus-actiones"><button type="button" data-actio="signa" aria-expanded="false">Signa</button><button type="button" data-actio="exscribe">Exscribe</button><button type="button" data-actio="communica">Communica</button><button type="button" data-actio="compara" aria-expanded="false">Compara</button></div>
+</div></aside>`;
 
 function renderThumbbar({ label, prev, next }) {
   const arrow = (path) =>
@@ -159,12 +179,22 @@ function renderThumbbar({ label, prev, next }) {
   return `<nav class="thumbbar" aria-label="Navigatio"><button class="thumb-libri" type="button" popovertarget="libri"><span>${escapeHtml(label)}</span><small class="thumb-label" aria-hidden="true">Vulgata ▴</small></button>${previous}${following}</nav>`;
 }
 
-export function renderPage({ title, running, label, libri, body, prev = null, next = null }) {
+export function renderPage({
+  title,
+  running,
+  label,
+  libri,
+  body,
+  locus = "",
+  prev = null,
+  next = null,
+}) {
   const values = {
     title: escapeHtml(title),
     running: escapeHtml(running),
     libri,
     body,
+    locus,
     thumbbar: renderThumbbar({ label, prev, next }),
   };
   return baseTemplate.replace(/\{\{(\w+)\}\}/g, (_, key) => values[key]);
@@ -178,6 +208,7 @@ export function renderChapterPage({ canon, counts, book, number, verses, initial
     label: `${book.name} ${number}`,
     libri: renderLibri(canon, counts, { book: book.id, chapter: number }),
     body: renderChapter({ book, number, verses, initials, prev, next }),
+    locus: LOCUS,
     prev,
     next,
   });
@@ -243,7 +274,14 @@ export function renderRedirect(href) {
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta http-equiv="refresh" content="0; url=${href}">
+    <script>
+      let ultimum;
+      try {
+        ultimum = localStorage.getItem("vulgata.ultimum");
+      } catch {}
+      location.replace(/^\\/[0-9a-z]+\\/\\d+\\/$/.test(ultimum) ? ultimum : "${href}");
+    </script>
+    <noscript><meta http-equiv="refresh" content="0; url=${href}"></noscript>
     <title>Vulgata</title>
     <link rel="manifest" href="/manifest.webmanifest">
   </head>

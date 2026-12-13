@@ -33,7 +33,7 @@ function wireTestaments(libri) {
 }
 
 function showCurrentBook(libri) {
-  const open = libri.querySelector("details[open]");
+  const open = libri.querySelector("details[data-book][open]");
   const scroller = libri.querySelector(".libri-scroll");
   if (!open) return;
   scroller.scrollTop +=
@@ -55,7 +55,8 @@ function wireSwipes({ document, window, libri }) {
               y: touch.clientY,
               time: event.timeStamp,
               inBar: Boolean(event.target.closest?.(".thumbbar")),
-              blocked: libri.matches(":popover-open"),
+              blocked:
+                libri.matches(":popover-open") || Boolean(document.querySelector(".electus")),
             }
           : null;
     },

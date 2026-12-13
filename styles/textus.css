@@ -31,12 +31,12 @@
   position: relative;
   top: 0.75em;
   align-self: start;
-  visibility: visible;
+  opacity: 1;
 }
 
 [data-textus="wujek"] .verse:has(.initial) > .vn {
   position: static;
-  visibility: visible;
+  opacity: 1;
 }
 
 [data-textus="wujek"] .verse:has(.line) {

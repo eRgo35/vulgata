@@ -116,15 +116,19 @@
 
 /* The initial stands for verse 1, as in print. */
 .verse:has(.initial) > .vn {
-  visibility: hidden;
   position: absolute;
+  opacity: 0;
+}
+
+.verse:has(.initial) > .vn:focus-visible {
+  opacity: 1;
 }
 
 .verse {
   scroll-margin-top: 30vh;
 }
 
-.verse:target .vt {
+.textus:not(:has(.electus)) .verse:target .vt {
   background: var(--color-active);
   box-shadow: 0 0 0 3px var(--color-active);
   box-decoration-break: clone;

@@ -16,7 +16,7 @@ test("a source without a license is rejected", () => {
 });
 
 test("Fontes shows license and attribution", () => {
-  const html = renderFontes(loadSources());
+  const html = renderFontes(loadSources(), []);
   assert.match(html, /Public domain/);
   assert.match(html, /Clementine Vulgate Project \(vulsearch\.sourceforge\.net\)/);
 });

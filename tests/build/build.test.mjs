@@ -76,3 +76,25 @@ test("browser modules ship without build-only code", () => {
   assert.ok(existsSync(join(dist, "shared/reference.mjs")));
   assert.ok(!existsSync(join(dist, "shared/canon.mjs")));
 });
+
+test("the landing page opens the last chapter read, or Genesis", () => {
+  const html = readFileSync(join(dist, "index.html"), "utf8");
+  const script = html.match(/<script>([\s\S]*?)<\/script>/)[1];
+  const landing = (saved) => {
+    let target;
+    const location = { replace: (path) => (target = path) };
+    new Function("localStorage", "location", script)({ getItem: () => saved }, location);
+    return target;
+  };
+  assert.equal(landing("/lc/1/"), "/lc/1/");
+  assert.equal(landing(null), "/gn/1/");
+  assert.equal(landing("//evil.test/"), "/gn/1/");
+  assert.match(html, /url=\/gn\/1\//);
+});
+
+test("chapter pages carry the verse panel and Fontes the optional packs", () => {
+  assert.match(readFileSync(join(dist, "lc/1/index.html"), "utf8"), /<aside class="locus"/);
+  const fontes = readFileSync(join(dist, "fontes/index.html"), "utf8");
+  assert.match(fontes, /data-fasciculus="wujek"/);
+  assert.doesNotMatch(fontes, /data-fasciculus="vulgata"/);
+});

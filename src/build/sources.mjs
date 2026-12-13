@@ -22,7 +22,8 @@ export function validateSources(sources, enabledTexts) {
   }
 }
 
-export function renderFontes(sources) {
+// packs: the texts that are not precached, with their size in bytes.
+export function renderFontes(sources, packs) {
   const entries = sources.map(
     (source) => `<section class="fons">
 <h2>${escapeHtml(source.name)}</h2>
@@ -34,5 +35,13 @@ export function renderFontes(sources) {
 </dl>
 </section>`,
   );
-  return `<article class="fontes"><h1>Fontes</h1>\n${entries.join("\n")}\n</article>`;
+  const rows = packs.map(
+    ({ id, name, bytes }) =>
+      `<li><span>${escapeHtml(name)} <small>${(bytes / 1e6).toFixed(1)} MB</small></span><button class="pill" type="button" data-fasciculus="${id}">Depone</button></li>`,
+  );
+  return `<article class="fontes"><h1>Fontes</h1>
+<section class="fasciculi"><h2>Ad usum sine rete</h2>
+<p>Vulgata Clementina iam sine rete legitur. Ceteri textus hic deponi possunt.</p>
+<ul>${rows.join("")}</ul></section>
+${entries.join("\n")}\n</article>`;
 }
