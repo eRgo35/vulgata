@@ -1,6 +1,7 @@
 import { wireFasciculi } from "./fasciculi.mjs";
 import { wireSearchForms } from "./locus.mjs";
 import { wireNav } from "./nav.mjs";
+import { wireNexus } from "./nexus.mjs";
 import { openNotae } from "./notae.mjs";
 import { wireQuaere } from "./quaere.mjs";
 import { register } from "./register-sw.mjs";
@@ -18,6 +19,7 @@ theme.wireControls();
 wireNav({ document, window });
 wireSearchForms({ document, location });
 wireTextus({ document, location, storage });
+wireNexus({ document, window });
 const describeWord = wireStrata({ document, location, storage });
 wireQuaere({ document, location, history });
 wireFasciculi({ document, navigator, caches: window.caches });

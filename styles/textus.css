@@ -88,3 +88,8 @@
     color: inherit;
   }
 }
+
+::highlight(nexus) {
+  background-color: var(--color-active);
+  color: var(--color-accent);
+}
