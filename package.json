@@ -1,31 +1,40 @@
 {
   "name": "vulgata",
-  "private": true,
   "version": "0.1.0",
+  "private": true,
   "type": "module",
-  "scripts": {
-    "dev": "vite",
-    "build": "tsc && vite build",
-    "preview": "vite preview",
-    "tauri": "tauri"
+  "engines": {
+    "node": "24.18.0"
   },
-  "dependencies": {
-    "@emotion/react": "^11.13.3",
-    "@emotion/styled": "^11.13.0",
-    "@fontsource/roboto": "^5.0.14",
-    "@mui/icons-material": "^6.0.1",
-    "@mui/material": "^6.0.1",
-    "@tauri-apps/api": ">=2.0.0-rc.0",
-    "@tauri-apps/plugin-shell": ">=2.0.0-rc.0",
-    "react": "^18.2.0",
-    "react-dom": "^18.2.0"
+  "packageManager": "npm@11.16.0",
+  "scripts": {
+    "format:check": "biome check --formatter-enabled=true --linter-enabled=false --assist-enabled=false package.json biome.json .markdownlint.json scripts src styles templates tests",
+    "lint": "biome lint --error-on-warnings package.json biome.json .markdownlint.json scripts src styles tests",
+    "docs:check": "markdownlint --config .markdownlint.json README.md AGENTS.md \"docs/**/*.md\"",
+    "audit": "npm audit --audit-level=high",
+    "test": "node --test",
+    "build": "node src/build/build.mjs",
+    "start": "node scripts/serve.mjs",
+    "build:icons": "node scripts/build-icons.mjs",
+    "import:clementine": "node scripts/import-clementine.mjs",
+    "check": "npm run format:check && npm run lint && npm run docs:check && npm run test && npm run build && npm run audit"
   },
   "devDependencies": {
-    "@tauri-apps/cli": ">=2.0.0-rc.0",
-    "@types/react": "^18.2.15",
-    "@types/react-dom": "^18.2.7",
-    "@vitejs/plugin-react": "^4.2.1",
-    "typescript": "^5.2.2",
-    "vite": "^5.3.1"
+    "@biomejs/biome": "2.5.15",
+    "markdownlint-cli": "0.49.1"
+  },
+  "dependencies": {
+    "js-yaml": "4.3.2",
+    "sharp": "0.35.5"
+  },
+  "overrides": {
+    "markdownlint-cli": {
+      "js-yaml": "5.4.3",
+      "markdown-it": "15.0.3",
+      "smol-toml": "1.9.1"
+    },
+    "micromark-extension-math": {
+      "katex": "0.18.2"
+    }
   }
 }
