@@ -1,5 +1,5 @@
 import { readFileSync } from "node:fs";
-import yaml from "js-yaml";
+import * as yaml from "js-yaml";
 
 const REQUIRED = ["id", "abbr", "name", "namePl", "abbrPl", "section"];
 

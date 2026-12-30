@@ -2,7 +2,7 @@
 // A verse becomes { g: words, w: links }: w has one entry per Latin word (indices into g,
 // "·" uncertain, "—" no counterpart) and is absent where only whole verses correspond.
 import { existsSync, readFileSync } from "node:fs";
-import yaml from "js-yaml";
+import * as yaml from "js-yaml";
 import { loadText } from "./clementine.mjs";
 
 const FOLDER = new URL("../../data/alignments/", import.meta.url);

@@ -1,5 +1,5 @@
 import { readFileSync } from "node:fs";
-import yaml from "js-yaml";
+import * as yaml from "js-yaml";
 import { escapeHtml } from "./html.mjs";
 
 const REQUIRED = ["id", "name", "edition", "url", "license", "attribution", "texts"];

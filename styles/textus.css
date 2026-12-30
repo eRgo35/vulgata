@@ -53,6 +53,7 @@
   text-align: start;
 }
 
+/* biome-ignore lint/style/noDescendingSpecificity: applies to another data-textus value than the rule above. */
 [data-textus="parallelus"] .verse {
   display: grid;
   grid-template-columns: 2.1em minmax(0, 1fr);
